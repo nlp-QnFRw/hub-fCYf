@@ -1,0 +1,130 @@
+{
+  "created_at": "2026-12-16T13:32:45.934416+00:00",
+  "records": {
+    "sys_herb": 10806,
+    "sys_prescription": 16608,
+    "sys_dictionary": 20607,
+    "sys_book_item": 37730,
+    "sys_consilia": 17060,
+    "sys_typhoid_article": 1247,
+    "sys_typhoid_medicine": 172,
+    "sys_typhoid_prescription": 275,
+    "sys_foods": 120,
+    "sys_medicineddiets": 120,
+    "sys_medicines": 120
+  },
+  "total": 104865,
+  "sha256": "c326883f0e77b248629f19f17da6d5ab16be85327893ce057be8469893a10fa1",
+  "sample": false,
+  "limit_per_table": 0,
+  "database": "zyzydev",
+  "sources": {
+    "sys_herb": {
+      "title": "name",
+      "fields": {
+        "alias": "别名",
+        "meridian1": "性味归经",
+        "effect1": "功效",
+        "clinical1": "主治",
+        "dosage1": "用法用量",
+        "precautions1": "注意事项",
+        "ssource1": "出处",
+        "origin1": "来源",
+        "processing1": "炮制",
+        "compatibility1": "配伍",
+        "intro": "简介",
+        "taste": "本草原文",
+        "meridian": "归经原文",
+        "formula": "方剂",
+        "caution": "禁忌",
+        "related_discussion": "相关论述"
+      }
+    },
+    "sys_prescription": {
+      "title": "name",
+      "fields": {
+        "source": "出处",
+        "zcomposition": "组成",
+        "usage": "用法",
+        "zfunction": "功用",
+        "zattending": "主治",
+        "fangyi": "方义",
+        "apply": "应用",
+        "cut": "加减",
+        "identification": "鉴别",
+        "useAttention": "使用注意",
+        "abstracts": "原文摘要",
+        "intro": "简介"
+      }
+    },
+    "sys_dictionary": {
+      "title": "name",
+      "fields": {
+        "content": "释义"
+      }
+    },
+    "sys_book_item": {
+      "title": "title",
+      "fields": {
+        "content": "原文"
+      },
+      "book_join": true
+    },
+    "sys_consilia": {
+      "title": "disease",
+      "fields": {
+        "doctor": "医家",
+        "symptoms": "症状",
+        "content": "医案原文"
+      }
+    },
+    "sys_typhoid_article": {
+      "title": "header",
+      "fields": {
+        "origin_text": "条文原文"
+      }
+    },
+    "sys_typhoid_medicine": {
+      "title": "name",
+      "fields": {
+        "origin_text": "本草原文"
+      }
+    },
+    "sys_typhoid_prescription": {
+      "title": "name",
+      "fields": {
+        "origin_text": "方剂原文",
+        "composition": "组成",
+        "process": "煎服法"
+      }
+    },
+    "sys_foods": {
+      "title": "name",
+      "fields": {
+        "content": "食疗原文"
+      }
+    },
+    "sys_medicineddiets": {
+      "title": "name",
+      "fields": {
+        "provenance": "出处",
+        "foods": "组成",
+        "manufacture": "制作",
+        "indications": "主治",
+        "content": "原文"
+      }
+    },
+    "sys_medicines": {
+      "title": "name",
+      "fields": {
+        "recipe": "处方",
+        "manufacture": "制法",
+        "characters": "性状",
+        "usages": "用法",
+        "cautions": "注意",
+        "indications": "功能主治",
+        "specification": "规格"
+      }
+    }
+  }
+}
