@@ -1,0 +1,5 @@
+requests>=2.31.0
+numpy>=1.26
+torch>=2.2
+transformers>=4.51.0
+sentencepiece>=0.1.99

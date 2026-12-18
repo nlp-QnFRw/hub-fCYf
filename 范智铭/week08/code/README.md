@@ -60,6 +60,9 @@ powershell -ExecutionPolicy Bypass -File code\run_evals.ps1
 
 # 4) 域迁移（S1 / S2 / S3）
 powershell -ExecutionPolicy Bypass -File code\lora\run_transfer.ps1
+
+# 5) 网页：输入任意语句，一次看到 9 个技术栈的真实分数与判定
+python code\web\server.py            # 默认 http://127.0.0.1:8765，自动开浏览器
 ```
 
 所有脚本都支持 `--tag`，产物按 `<method>_<tag>_*` 命名，互不覆盖。
@@ -93,6 +96,7 @@ week08/
    ├─ tools/                    ← 新增：FAQ 校验、混合数据
    ├─ lora/run_transfer.ps1     ← 新增：S1/S2/S3
    ├─ run_evals.ps1             ← 新增：评测流水线
+   ├─ web/                      ← 新增：可视化页面（任意语句 × 9 技术栈，见 web/README.md）
    ├─ data/                     ← 课程提供的数据集（未改动）
    └─ outputs/
        ├─ logs/                 ← 只有我跑出来的结果（2026-12-01 之后）

@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Mini Harness：用 Web 页面观察火山方舟联网搜索与个人知识库 Agent 的每一步。">
+  <title>Mini Harness · 火山方舟联网搜索与知识库</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark">MH</div>
+        <div>
+          <h1>Mini Harness</h1>
+          <p>火山方舟 · 联网搜索 · 知识库</p>
+        </div>
+      </div>
+
+      <button id="newChatBtn" class="new-chat" type="button">
+        <span aria-hidden="true">＋</span> 新对话
+      </button>
+
+      <div class="side-card">
+        <div class="side-label">运行环境</div>
+        <span id="modeBadge" class="badge">加载中…</span>
+        <div class="side-row"><span>模型</span><code id="modelName">-</code></div>
+        <div class="side-row"><span>联网</span><code id="searchName">-</code></div>
+        <div class="side-row"><span>工具</span><code id="toolName">-</code></div>
+        <div class="side-row"><span>Key</span><code id="keySourceName">-</code></div>
+        <div class="side-row"><span>搜索Key</span><code id="searchKeyName">-</code></div>
+      </div>
+
+      <div class="side-card legend-card">
+        <div class="side-label">页面展示什么</div>
+        <ol class="legend">
+          <li><span class="legend-dot dot-request"></span>模型请求</li>
+          <li><span class="legend-dot dot-search"></span>联网搜索</li>
+          <li><span class="legend-dot dot-response"></span>模型响应</li>
+          <li><span class="legend-dot dot-tool"></span>本地工具</li>
+          <li><span class="legend-dot dot-answer"></span>最终回答</li>
+        </ol>
+      </div>
+
+      <div class="side-footer">
+        <span class="status-dot" id="statusDot"></span>
+        <span id="statusText">空闲</span>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div>
+          <div class="eyebrow">AGENT LOOP · LIVE EVENTS</div>
+          <h2>每一步都看得见</h2>
+        </div>
+        <div class="topbar-actions">
+          <button id="reloadBtn" class="ghost" type="button">重载事件</button>
+          <button id="topNewChatBtn" class="ghost primary" type="button">新对话</button>
+        </div>
+      </header>
+
+      <div id="banner" class="banner" hidden></div>
+
+      <section id="chat" class="chat" aria-live="polite">
+        <div id="emptyState" class="empty">
+          <div class="empty-mark">⌕</div>
+          <h3>问一个问题，或查查个人知识库</h3>
+          <p>
+            正式模式会按需调用 knowledge_search（个人知识库，双塔召回 + 精排）或
+            web_search（DeepSeek 官方联网搜索），把每一步和来源展示出来；
+            离线演示模式则用本地 web_search 工具演示完整 Harness 循环。
+          </p>
+          <div class="examples">
+            <button class="example" type="button" data-example="DeepSeek V4.1 Flash 最近发布了哪些更新？">
+              DeepSeek V4.1 Flash 最近发布了哪些更新？
+            </button>
+            <button class="example" type="button" data-example="帮我搜索今天的 AI 领域热点新闻">
+              搜索今天的 AI 领域热点新闻
+            </button>
+            <button class="example" type="button" data-example="LoRA 和 QLoRA 有什么区别？">
+              LoRA 和 QLoRA 有什么区别？
+            </button>
+            <button class="example" type="button" data-example="RAG 为什么要做双塔召回和精排？">
+              RAG 为什么要做双塔召回和精排？
+            </button>
+            <button class="example" type="button" data-example="火山方舟的内置联网搜索怎么使用？">
+              火山方舟的内置联网搜索怎么使用？
+            </button>
+          </div>
+        </div>
+        <div id="messages" class="messages"></div>
+      </section>
+
+      <form id="composer" class="composer">
+        <textarea
+          id="input"
+          rows="1"
+          maxlength="8000"
+          placeholder="输入问题，Enter 发送，Shift+Enter 换行"
+          autocomplete="off"
+        ></textarea>
+        <button id="sendBtn" type="submit">发送</button>
+      </form>
+      <div class="composer-hint">
+        后端每 250ms 返回一次增量事件；每个步骤都来自 Harness 的事件日志，而不是前端猜测。
+      </div>
+    </main>
+  </div>
+
+  <div id="toast" class="toast" hidden></div>
+  <script src="/static/app.js"></script>
+</body>
+</html>
