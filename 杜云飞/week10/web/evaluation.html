@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Agent 评测 · 汇川应用助手</title>
+  <link rel="stylesheet" href="/assets/style.css">
+  <link rel="stylesheet" href="/assets/vendor/katex/katex.min.css">
+  <script defer src="/assets/vendor/katex/katex.min.js"></script>
+  <script type="module" src="/assets/evaluation.js"></script>
+</head>
+<body>
+  <header class="top"><a class="brand" href="/lab">汇川应用助手</a><a class="top-link" href="/lab">返回检索实验台</a></header>
+  <main class="eval-page">
+    <header class="eval-head">
+      <div><h1>Agent 评测</h1><p>查看工具调用、检索证据、模型回答与失败归因。</p></div>
+      <div class="eval-actions"><button class="secondary" id="retrieval-run">运行检索与轨迹</button><button class="primary" id="full-run">运行端到端评测</button></div>
+    </header>
+    <div id="eval-status" role="status"></div>
+    <label class="eval-history" hidden id="history-label">评测记录 <select id="eval-history"></select></label>
+    <section id="eval-report"></section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,10 @@
+.venv/
+.tooling/
+.runtime/
+__pycache__/
+dist/
+node_modules/
+.env*
+资料/
+汇川官方文档/
+ai学习技术栈/

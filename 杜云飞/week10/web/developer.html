@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>检索与资料后台 · 汇川应用助手</title>
+<link rel="stylesheet" href="/assets/style.css">
+<script type="module" src="/assets/developer.js"></script></head>
+<body>
+<header class="top"><a class="brand" href="/lab">汇川应用助手</a><div class="top-actions"><a class="top-link" href="/lab">检索实验台</a><a class="top-link" href="/dev/eval">Agent 评测</a></div></header>
+<main class="eval-page dev-page">
+<h1>检索与资料后台</h1>
+<nav class="dev-tabs"><button class="secondary" data-tab="search">检索策略与实测</button><button class="secondary" data-tab="library">官网文档库</button></nav>
+<section id="search" class="dev-panel">
+<form id="retrieval-options" class="form-grid">
+<label>首阶段检索<select name="strategy"><option value="bm25">BM25 · 关键词</option><option value="vector">Bi-Encoder · 向量</option><option value="hybrid">混合检索 · RRF</option></select></label>
+<label>Embedding 模型<select name="embedding"></select></label>
+<label class="dev-check"><input type="checkbox" name="rerank">开启第二阶段 Cross-Encoder 精排</label>
+<div class="dev-buttons"><button class="primary" type="submit">应用到新对话</button><button class="secondary" type="button" id="build-embedding">构建所选向量</button><button class="secondary" type="button" id="run-benchmark">运行对照实测</button></div>
+</form>
+<p id="search-state" role="status"></p>
+<div id="benchmark"></div>
+</section>
+<section id="library" class="dev-panel" hidden>
+<div id="coverage"></div>
+<div class="dev-library">
+<aside><label>搜索手册<input type="text" id="doc-search" placeholder="中文标题 / 英文文件名"></label><div id="docs"></div></aside>
+<section id="doc-detail"><p class="catalog-empty">选择一份手册查看原件、文本切片和配图。</p></section>
+</div></section>
+</main>
+</body>
+</html>
