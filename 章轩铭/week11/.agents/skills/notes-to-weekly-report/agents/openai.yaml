@@ -1,0 +1,4 @@
+interface:
+  display_name: "工作笔记转周报"
+  short_description: "把零散工作笔记整理为可追溯的中文周报，区分成果、问题与计划"
+  default_prompt: "使用 $notes-to-weekly-report，根据我提供的真实工作笔记生成中文周报。"
