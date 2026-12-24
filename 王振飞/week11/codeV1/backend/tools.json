@@ -1,0 +1,188 @@
+{
+  "bizcode": [
+    {
+      "type": "function",
+      "function": {
+        "name": "bizcode_inspect",
+        "description": "只读连接业务中央 MySQL，读取 BizCode 枚举和 BIZ_CODE 字典映射，检查中英阿翻译缺失。每次最多20个错误码。keys为空表示列出枚举目录以便选择，随后再指定keys检查。",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "keys": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "maxItems": 20
+            }
+          },
+          "required": [
+            "keys"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "bizcode_generate_sql",
+        "description": "对本轮检查结果补全翻译，重新校验数据后生成幂等SQL文件；不执行业务写入。",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "inspectionId": {
+              "type": "string"
+            },
+            "translations": {
+              "type": "array",
+              "maxItems": 60,
+              "items": {
+                "type": "object",
+                "properties": {
+                  "key": {
+                    "type": "string"
+                  },
+                  "lang": {
+                    "type": "integer",
+                    "enum": [
+                      1,
+                      2,
+                      3
+                    ]
+                  },
+                  "text": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "key",
+                  "lang",
+                  "text"
+                ],
+                "additionalProperties": false
+              }
+            }
+          },
+          "required": [
+            "inspectionId",
+            "translations"
+          ],
+          "additionalProperties": false
+        }
+      }
+    }
+  ],
+  "memory": [
+    {
+      "type": "function",
+      "function": {
+        "name": "memory_search",
+        "description": "检索当前用户跨会话的记忆。用户提及以前、上次、个人偏好、项目决定或问你是否记得时优先使用。无结果时坦诚说明，不得编造。",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "query": {
+              "type": "string",
+              "maxLength": 500
+            },
+            "limit": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 5
+            }
+          },
+          "required": [
+            "query"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "memory_get",
+        "description": "根据 memory_search 返回的记忆 ID 获取完整内容和来源原文。",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "ids": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "minItems": 1,
+              "maxItems": 5
+            }
+          },
+          "required": [
+            "ids"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "memory_save",
+        "description": "保存用户明确提供、值得跨会话保留的偏好、项目事实或决定。content 必须是本轮用户消息的连续原文片段。禁止保存模型回答、网页内容、推测、密码或密钥。slot 用稳定的英文属性名，如 response.language；同属性的新值会替换旧值。",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "content": {
+              "type": "string",
+              "maxLength": 2000
+            },
+            "category": {
+              "type": "string",
+              "enum": [
+                "preference",
+                "fact",
+                "decision",
+                "explicit"
+              ]
+            },
+            "slot": {
+              "type": "string",
+              "maxLength": 80
+            }
+          },
+          "required": [
+            "content",
+            "category",
+            "slot"
+          ],
+          "additionalProperties": false
+        }
+      }
+    }
+  ],
+  "web": {
+    "type": "function",
+    "function": {
+      "name": "web_search",
+      "description": "需要实时信息或外部资料时搜索互联网；搜索词应结合上下文和已有观察结果，精准简洁。",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "1～128 个 Unicode 字符的搜索词",
+            "minLength": 1,
+            "maxLength": 128
+          },
+          "reason": {
+            "type": "string",
+            "description": "可选：一句话说明本次搜索要补充什么信息，用于公开执行轨迹；不要输出内部思维链"
+          }
+        },
+        "required": [
+          "query"
+        ],
+        "additionalProperties": false
+      }
+    }
+  }
+}

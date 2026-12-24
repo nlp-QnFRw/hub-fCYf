@@ -1,0 +1,7 @@
+fastapi==0.165.2
+uvicorn==0.56.0
+httpx==0.29.0
+psycopg[binary,pool]==3.3.11
+PyMySQL==1.2.4
+python-dotenv>=1.0,<2
+psutil>=7,<8
