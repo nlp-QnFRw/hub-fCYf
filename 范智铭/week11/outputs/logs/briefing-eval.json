@@ -1,0 +1,68 @@
+{
+  "metric": "每日新闻简报结构合规 + 可追溯性（确定性规则）",
+  "note": "两次独立真实运行，各运行 1 次（非多次取均值）；实时新闻数据，日期 2026-12-24；结构指标为脚本自动检查。",
+  "runs": [
+    {
+      "name": "带技能（daily_news）",
+      "file": "outputs/news/2026-12-24.md",
+      "trace": "outputs/logs/live-daily-news-2026-12-24.json",
+      "chars": 3787,
+      "lines": 93,
+      "canonical_sections": 5,
+      "sections": {
+        "国内要闻": true,
+        "国际动态": true,
+        "财经商业": true,
+        "科技与AI": true,
+        "生活与体育": true
+      },
+      "has_overview": true,
+      "has_sources_section": true,
+      "numbered_items": 16,
+      "items_with_full_citation": 16,
+      "items_with_url": 16,
+      "full_citation_rate": 1.0,
+      "links_total": 21,
+      "unique_urls": 16,
+      "urls_in_tool_results": 16,
+      "provenance_rate": 1.0,
+      "unmatched_urls": [],
+      "rounds": 4,
+      "tool_calls": 4,
+      "web_search_calls": 2,
+      "skill_loaded": true,
+      "elapsed_seconds": 36.0
+    },
+    {
+      "name": "无技能基线（仅 web_search）",
+      "file": "outputs/logs/baseline-no-skill-2026-12-24.md",
+      "trace": "outputs/logs/baseline-no-skill-2026-12-24.json",
+      "chars": 7694,
+      "lines": 117,
+      "canonical_sections": 1,
+      "sections": {
+        "国内要闻": true,
+        "国际动态": false,
+        "财经商业": false,
+        "科技与AI": false,
+        "生活与体育": false
+      },
+      "has_overview": true,
+      "has_sources_section": false,
+      "numbered_items": 13,
+      "items_with_full_citation": 0,
+      "items_with_url": 13,
+      "full_citation_rate": 0.0,
+      "links_total": 49,
+      "unique_urls": 23,
+      "urls_in_tool_results": 23,
+      "provenance_rate": 1.0,
+      "unmatched_urls": [],
+      "rounds": 3,
+      "tool_calls": 4,
+      "web_search_calls": 4,
+      "skill_loaded": false,
+      "elapsed_seconds": 34.2
+    }
+  ]
+}
