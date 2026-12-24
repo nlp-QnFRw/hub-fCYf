@@ -1,0 +1,130 @@
+[
+  {
+    "id": "cn-china",
+    "name": "中新网·国内",
+    "url": "https://www.chinanews.com.cn/rss/china.xml",
+    "category": "国内要闻",
+    "weight": 10,
+    "lang": "zh"
+  },
+  {
+    "id": "cn-scroll",
+    "name": "中新网·即时",
+    "url": "https://www.chinanews.com.cn/rss/scroll-news.xml",
+    "category": "国内要闻",
+    "weight": 9,
+    "lang": "zh"
+  },
+  {
+    "id": "cn-world",
+    "name": "中新网·国际",
+    "url": "https://www.chinanews.com.cn/rss/world.xml",
+    "category": "国际动态",
+    "weight": 10,
+    "lang": "zh"
+  },
+  {
+    "id": "cn-finance",
+    "name": "中新网·财经",
+    "url": "https://www.chinanews.com.cn/rss/finance.xml",
+    "category": "财经商业",
+    "weight": 9,
+    "lang": "zh"
+  },
+  {
+    "id": "huxiu",
+    "name": "虎嗅",
+    "url": "https://www.huxiu.com/rss/0.xml",
+    "category": "财经商业",
+    "weight": 9,
+    "lang": "zh"
+  },
+  {
+    "id": "tmtpost",
+    "name": "钛媒体",
+    "url": "https://www.tmtpost.com/rss.xml",
+    "category": "财经商业",
+    "weight": 9,
+    "lang": "zh"
+  },
+  {
+    "id": "sspai",
+    "name": "少数派",
+    "url": "https://sspai.com/feed",
+    "category": "科技与AI",
+    "weight": 10,
+    "lang": "zh"
+  },
+  {
+    "id": "ifanr",
+    "name": "爱范儿",
+    "url": "https://www.ifanr.com/feed",
+    "category": "科技与AI",
+    "weight": 10,
+    "lang": "zh"
+  },
+  {
+    "id": "solidot",
+    "name": "Solidot",
+    "url": "https://www.solidot.org/index.rss",
+    "category": "科技与AI",
+    "weight": 10,
+    "lang": "zh"
+  },
+  {
+    "id": "ithome",
+    "name": "IT之家",
+    "url": "https://www.ithome.com/rss/",
+    "category": "科技与AI",
+    "weight": 9,
+    "lang": "zh"
+  },
+  {
+    "id": "theverge",
+    "name": "The Verge",
+    "url": "https://www.theverge.com/rss/index.xml",
+    "category": "科技与AI",
+    "weight": 9,
+    "lang": "en"
+  },
+  {
+    "id": "arstechnica",
+    "name": "Ars Technica",
+    "url": "https://feeds.arstechnica.com/arstechnica/index",
+    "category": "科技与AI",
+    "weight": 9,
+    "lang": "en"
+  },
+  {
+    "id": "hnrss",
+    "name": "Hacker News",
+    "url": "https://hnrss.org/frontpage",
+    "category": "科技与AI",
+    "weight": 8,
+    "lang": "en"
+  },
+  {
+    "id": "cn-society",
+    "name": "中新网·社会",
+    "url": "https://www.chinanews.com.cn/rss/society.xml",
+    "category": "生活与体育",
+    "weight": 10,
+    "lang": "zh"
+  },
+  {
+    "id": "cn-sports",
+    "name": "中新网·体育",
+    "url": "https://www.chinanews.com.cn/rss/sports.xml",
+    "category": "生活与体育",
+    "weight": 10,
+    "lang": "zh"
+  },
+  {
+    "id": "huanqiu-sports",
+    "name": "环球网·体育",
+    "url": "https://sports.huanqiu.com/rss",
+    "category": "生活与体育",
+    "weight": 10,
+    "lang": "zh"
+  }
+]
