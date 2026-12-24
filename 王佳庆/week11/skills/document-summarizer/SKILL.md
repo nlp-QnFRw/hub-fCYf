@@ -1,36 +1,9 @@
 ---
 name: document-summarizer
-description:
-  将长文档（PDF、DOCX、Markdown、TXT）压缩成结构化摘要，提取核心内容而不进行分析或评估。
-  Use when the user wants to summarize, extract key points, generate a report-ready abstract, or compress long documents into a concise overview.
-  触发场景：总结文档内容、提炼核心要点、生成汇报摘要、压缩长文为摘要、提取文档核心信息、生成执行摘要。
-  不触发：分析文档逻辑、评估论证质量、提出改进建议、翻译文档、改写内容、全文问答、复杂决策分析、文档编辑、内容创作。
-triggers:
-  - 帮我总结这份文档
-  - 提炼这篇文章的要点
-  - 生成汇报摘要
-  - summarize this document
-  - extract key points from
-  - 压缩成摘要
-  - 总结一下主要内容
-  - 生成执行摘要
-  - 提取文档核心信息
-  - 帮我做个文档摘要
-  - 这份文档的核心内容是什么
-  - 请概括一下这篇文章
-non_triggers:
-  - 分析这篇文档的论证逻辑并提出改进建议
-  - 评估这个文档的质量
-  - 帮我翻译这段话
-  - 改写这篇文章
-  - 这份文档里有没有提到 X
-  - 分析这个数据集
-  - 帮我做决策
-  - 编辑这个文档
-  - 基于这个文档创作新内容
-  - 批判性分析这篇文档
-  - 这篇文档有哪些优缺点
-  - 如何改进这个文档
+description: 将长文档（PDF、DOCX、Markdown、TXT）压缩成结构化摘要，提取核心内容而不进行分析或评估；Use when the user wants to summarize, extract key points, generate a report-ready abstract, or compress long documents；触发场景：总结文档内容、提炼核心要点、生成汇报摘要、压缩长文为摘要、提取文档核心信息、生成执行摘要；不触发：分析文档逻辑、评估论证质量、提出改进建议、翻译文档、改写内容、全文问答、复杂决策分析、文档编辑、内容创作
+when_to_use: 用户想对文档或记录做内容总结、提炼要点、生成摘要或压缩长文时
+triggers: 总结,内容总结,摘要,提炼要点,概括,总结一下,总结一下主要内容,文档摘要,汇报摘要,执行摘要,核心要点,压缩成摘要,帮我总结这份文档,提炼这篇文章的要点,生成汇报摘要,生成执行摘要,提取文档核心信息,帮我做个文档摘要,请概括一下这篇文章,这份文档的核心内容是什么
+non_triggers: 分析文档逻辑,评估论证质量,提出改进建议,翻译文档,改写内容,全文问答,复杂决策分析,文档编辑,内容创作
 version: "2.0"
 paradigm: operator
 ---
