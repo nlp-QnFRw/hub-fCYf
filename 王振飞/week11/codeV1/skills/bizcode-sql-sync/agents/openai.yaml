@@ -1,0 +1,4 @@
+interface:
+  display_name: "BizCode 三语言翻译补全"
+  short_description: "检查中央 MySQL 字典，补全中英阿翻译并生成幂等 SQL"
+  default_prompt: "使用 $bizcode-sql-sync 检查指定 BizCode 的字典映射，保留已有翻译，补全中文、英文和阿拉伯文，生成待审核的 SQL。"

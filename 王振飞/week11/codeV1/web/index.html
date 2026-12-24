@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>寻知 · Python Agent</title><link rel="stylesheet" href="./style.css"><script type="module" src="./app.js"></script></head>
+<body>
+<div class="shell">
+  <aside class="sidebar"><a class="brand" href="/">✳ <span>寻知<small>SEEK</small></span></a><button id="new-chat" class="new-chat">＋ 开启新对话 <span>↗</span></button><p class="overline">最近对话</p><nav id="chats" aria-label="对话历史"></nav><div class="sidebar-bottom"><span class="dot"></span> 对话与记忆，随时找回<p>Python Agent · 本地多语言记忆</p></div></aside>
+  <main><header><div class="header-title"><button class="mobile-only" id="menu" aria-label="切换会话侧栏">☰</button><b>寻知对话</b><span id="model" class="badge">Python Agent</span></div><div class="header-actions"><button id="memory-toggle">记忆管理</button><span id="connection">连接中…</span></div></header>
+    <div id="auth" class="notice" hidden><label>访问口令 <input id="password" type="password" autocomplete="off" placeholder="填写后按 Enter 连接"></label><button id="connect">连接</button></div>
+    <div id="error" class="notice error" role="alert" hidden></div>
+    <div id="legacy" class="notice" hidden>检测到旧浏览器对话。<button id="import">导入旧对话</button> 原始备份保留。</div>
+    <div class="workspace"><section class="conversation"><div id="messages" class="message-scroll" aria-live="polite"></div><div class="composer-area"><form id="composer"><textarea id="question" rows="2" maxlength="4000" aria-label="输入问题" placeholder="问点什么，让好奇发生…"></textarea><div class="composer-bottom"><span class="chip">✧ 记忆 · 技能 · 按需联网</span><span id="count">0/4000</span><button id="send" type="submit" aria-label="发送问题">↑</button><button id="stop" type="button" hidden>■ 停止</button></div></form><div class="footnote">内容由 AI 生成，请结合来源核实 <span>Enter 发送 · Shift + Enter 换行</span></div></div></section>
+    <aside id="panel" class="panel" hidden><div class="panel-header"><div><span class="overline">WORKSPACE</span><h2 id="panel-title">执行详情</h2></div><button id="panel-close" aria-label="关闭面板">×</button></div><div id="panel-body"></div></aside></div>
+  </main>
+</div>
+</body></html>
