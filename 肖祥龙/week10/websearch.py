@@ -11,6 +11,7 @@ TOOL_NAME = "websearch"
 DEFAULT_COUNT = 10
 MAX_COUNT = 50
 MAX_QUERY_LENGTH = 10_000
+MAX_ORIGINAL_QUESTION_LENGTH = 128
 REQUEST_TIMEOUT = 30
 
 TOOLS = [
@@ -39,6 +40,12 @@ TOOLS = [
                         "description": "是否同时返回网页正文。",
                         "default": False,
                     },
+                    "ori_question": {
+                        "type": ["string", "null"],
+                        "description": "生成搜索词之前的用户原始问题。",
+                        "minLength": 1,
+                        "maxLength": MAX_ORIGINAL_QUESTION_LENGTH,
+                    },
                 },
                 "required": ["query"],
                 "additionalProperties": False,
@@ -62,7 +69,11 @@ class SearchError(RuntimeError):
 
 
 def websearch(
-    query: str, count: int = DEFAULT_COUNT, need_content: bool = False
+    query: str,
+    count: int = DEFAULT_COUNT,
+    need_content: bool = False,
+    *,
+    ori_question: str | None = None,
 ) -> dict[str, Any]:
     """请求 DeepSeek Search 并返回包含 results 的 JSON 对象。"""
     if not isinstance(query, str) or not query.strip() or len(query) > MAX_QUERY_LENGTH:
@@ -71,10 +82,20 @@ def websearch(
         raise ValueError(f"count 必须是 1～{MAX_COUNT} 之间的整数")
     if not isinstance(need_content, bool):
         raise ValueError("need_content 必须是布尔值")
+    if ori_question is not None and (
+        not isinstance(ori_question, str)
+        or not ori_question.strip()
+        or len(ori_question) > MAX_ORIGINAL_QUESTION_LENGTH
+    ):
+        raise ValueError(f"ori_question 必须是 1～{MAX_ORIGINAL_QUESTION_LENGTH} 字符的非空文本")
 
     api_key = os.environ.get("DEEPSEEK_API_KEY", "").strip()
     if not api_key:
         raise SearchError("请先设置 DEEPSEEK_API_KEY 环境变量")
+
+    request_body = {"query": query, "count": count, "need_content": need_content}
+    if ori_question is not None:
+        request_body["ori_question"] = ori_question
 
     try:
         response = requests.post(
@@ -83,7 +104,7 @@ def websearch(
                 "Authorization": f"Bearer {api_key}",
                 "Content-Type": "application/json",
             },
-            json={"query": query, "count": count, "need_content": need_content},
+            json=request_body,
             timeout=REQUEST_TIMEOUT,
         )
         response.raise_for_status()
@@ -134,10 +155,10 @@ def dispatch_tool_calls(tool_calls: object) -> list[dict[str, str]]:
         if (
             not isinstance(arguments, dict)
             or "query" not in arguments
-            or arguments.keys() - {"query", "count", "need_content"}
+            or arguments.keys() - {"query", "count", "need_content", "ori_question"}
         ):
             raise ValueError(
-                f"第 {index} 条工具调用必须提供 query，可选参数为 count 和 need_content"
+                f"第 {index} 条工具调用必须提供 query，可选参数为 count、need_content 和 ori_question"
             )
 
         result = websearch(**arguments)
