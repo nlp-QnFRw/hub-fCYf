@@ -1,0 +1,22 @@
+{
+  "elapsed_s": 10.1,
+  "parent_tools": [
+    "load_skill",
+    "load_skill",
+    "api_delegate"
+  ],
+  "subagent_stats": {
+    "n_messages": 7,
+    "n_tool_calls": 2,
+    "final_chars": 1310,
+    "chars": 6521,
+    "tools": [
+      "load_skill",
+      "load_skill",
+      "api_invoice_check"
+    ]
+  },
+  "parent_messages": 8,
+  "parent_chars": 5914,
+  "answer_chars": 1232
+}
