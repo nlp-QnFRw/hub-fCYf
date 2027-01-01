@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>设备拓扑工作台 · 汇川应用助手</title>
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="stylesheet" href="/assets/topology.css">
+<script type="module" src="/assets/topology.js"></script>
+</head>
+<body>
+<header class="bar">
+<a href="/" id="home">← 工作台</a>
+<h1>设备拓扑</h1>
+<button id="reports">导入报告</button>
+<button id="open">已保存</button>
+<button class="primary" id="save">保存</button>
+<select id="role" aria-label="快捷切换身份">
+<option value="customer">客户</option><option value="engineer">应用工程师</option><option value="presales">售前工程师</option>
+</select>
+</header>
+<section class="toolbar">
+<strong id="title"></strong>
+<button id="new">新建</button>
+<button id="undo">撤销</button>
+<button id="less" aria-label="缩小">−</button><button id="fit">适配</button><button id="more" aria-label="放大">＋</button>
+<button id="panel-toggle">产品栏</button>
+</section>
+<main>
+<section class="board">
+<div id="viewport"><div id="paper"><div id="canvas">
+<svg id="wires" xmlns="http://www.w3.org/2000/svg"></svg><div id="nodes"></div>
+</div></div></div>
+<div id="empty"><h2>搭建第一台设备</h2><p>从产品栏拖入设备，或先放置一个通用上位机。</p>
+<button class="primary" id="start">添加通用上位机</button><button id="examples">从调试报告开始</button></div>
+<footer id="status" role="status"></footer>
+</section>
+<aside id="panel">
+<nav><button data-tab="catalog">产品</button><button data-tab="edit">属性</button><button data-tab="review">核对</button><button id="close-panel">×</button></nav>
+<div id="body"></div>
+</aside>
+</main>
+<dialog id="modal"><button class="close" id="exit">×</button><section id="content"></section></dialog>
+</body></html>

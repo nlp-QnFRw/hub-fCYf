@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#112743">
+  <title>汇川应用助手 · 通用自动化工作台</title>
+  <link rel="stylesheet" href="/assets/style.css">
+  <link rel="stylesheet" href="/assets/workspace.css">
+  <link rel="stylesheet" href="/assets/ops.css">
+  <link rel="stylesheet" href="/assets/vendor/katex/katex.min.css">
+  <script defer src="/assets/vendor/katex/katex.min.js"></script>
+  <script type="module" src="/assets/app.js"></script>
+</head>
+<body>
+  <header class="top">
+    <button id="brand" class="brand"><span class="logo" aria-hidden="true"><i></i><i></i><i></i></span><span>汇川应用助手<small>通用自动化工作台</small></span></button>
+    <div class="top-actions"><span id="status" class="status"><i></i> 本地服务连接中</span><a id="eval-link" class="top-link" href="/dev" hidden>开发后台 ↗</a><a id="lab-link" class="top-link" href="/lab">检索实验台 ↗</a><button id="profile" class="top-link" hidden>切换身份</button></div>
+  </header>
+  <div id="root" aria-busy="true"><div class="loading">正在载入工作台…</div></div>
+  <footer class="foot"><span>求职演示 · 仅限指定人员在本地查看</span><span>官方产品与方案资料来自汇川技术<span class="foot-extra">，另含标注的本地与学习参考</span></span></footer>
+  <dialog id="dialog"><form method="dialog"><button class="icon close" aria-label="关闭">×</button></form><div id="dialog-body"></div></dialog>
+  <dialog id="equipment-dialog" aria-labelledby="equipment-title"></dialog>
+  <div id="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>

@@ -1,0 +1,5 @@
+[
+  {"id":"R-01","question":"AM600-PS2 的铭牌和型号如何解读？","model":"AM600-PS2","gold":"am600-ps2-power-supply-user-manual.pdf","pages":[1]},
+  {"id":"R-02","question":"AM600-4DA 模拟量输出模块的规格和接线","model":"AM600-4DA","gold":"am600-4da-analog-output-user-manual.pdf","pages":[1,2]},
+  {"id":"R-03","question":"AM600-RTU-COP 通讯模块有哪些接口","model":"AM600-RTU-COP","gold":"am600-rtu-cop-canopen-module-user-manual.pdf","pages":[1,2]}
+]
