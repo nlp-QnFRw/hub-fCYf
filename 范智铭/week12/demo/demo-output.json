@@ -1,0 +1,230 @@
+{
+  "generated_at": "2027-01-01T04:58:07.907Z",
+  "command": "python -X utf8 demo/demo_subagents.py",
+  "mode": "offline deterministic mock LLM + fake tools (no API key)",
+  "cities_demo": {
+    "name": "三城调研（V1/V2/V3/V4）",
+    "wall_ms": 609.0,
+    "answer": "三城调研汇总：北京（活动/交通/展会）、上海（活动/交通/展会）、广州（活动/交通/展会）。",
+    "agents": [
+      {
+        "id": "demo-cities-agent-001",
+        "name": "beijing",
+        "task": "调研北京最近三天的新闻，用 mock_search 查证后给出 3 条要点",
+        "depth": 1,
+        "parent_id": null,
+        "status": "completed",
+        "steps": 2,
+        "max_steps": 4,
+        "timeout": 10.0,
+        "model": null,
+        "created_at": "2027-01-01T04:58:06.687Z",
+        "started_at": "2027-01-01T04:58:06.687Z",
+        "finished_at": "2027-01-01T04:58:07.295Z",
+        "elapsed_ms": 608,
+        "delivered": true,
+        "result": {
+          "id": "demo-cities-agent-001",
+          "status": "completed",
+          "summary": "北京调研完成：3 条要点（活动/交通/展会），原始片段未回传。",
+          "steps": 2,
+          "elapsed_ms": 608
+        },
+        "error": null
+      },
+      {
+        "id": "demo-cities-agent-002",
+        "name": "shanghai",
+        "task": "调研上海最近三天的新闻，用 mock_search 查证后给出 3 条要点",
+        "depth": 1,
+        "parent_id": null,
+        "status": "completed",
+        "steps": 2,
+        "max_steps": 4,
+        "timeout": 10.0,
+        "model": null,
+        "created_at": "2027-01-01T04:58:06.688Z",
+        "started_at": "2027-01-01T04:58:06.689Z",
+        "finished_at": "2027-01-01T04:58:07.295Z",
+        "elapsed_ms": 606,
+        "delivered": true,
+        "result": {
+          "id": "demo-cities-agent-002",
+          "status": "completed",
+          "summary": "上海调研完成：3 条要点（活动/交通/展会），原始片段未回传。",
+          "steps": 2,
+          "elapsed_ms": 606
+        },
+        "error": null
+      },
+      {
+        "id": "demo-cities-agent-003",
+        "name": "guangzhou",
+        "task": "调研广州最近三天的新闻，用 mock_search 查证后给出 3 条要点",
+        "depth": 1,
+        "parent_id": null,
+        "status": "completed",
+        "steps": 2,
+        "max_steps": 4,
+        "timeout": 10.0,
+        "model": null,
+        "created_at": "2027-01-01T04:58:06.689Z",
+        "started_at": "2027-01-01T04:58:06.689Z",
+        "finished_at": "2027-01-01T04:58:07.295Z",
+        "elapsed_ms": 606,
+        "delivered": true,
+        "result": {
+          "id": "demo-cities-agent-003",
+          "status": "completed",
+          "summary": "广州调研完成：3 条要点（活动/交通/展会），原始片段未回传。",
+          "steps": 2,
+          "elapsed_ms": 606
+        },
+        "error": null
+      }
+    ],
+    "outbox_files": [
+      "demo-cities-agent-001.jsonl",
+      "demo-cities-agent-002.jsonl",
+      "demo-cities-agent-003.jsonl"
+    ],
+    "raw_marker_only_in_outbox": true,
+    "main_messages_have_notification": true,
+    "delivered_events": 3,
+    "timeline": [
+      {
+        "ts": "2027-01-01T04:58:06.687Z",
+        "type": "tool.call",
+        "detail": "spawn_agent"
+      },
+      {
+        "ts": "2027-01-01T04:58:06.687Z",
+        "type": "subagent.spawned",
+        "detail": "beijing"
+      },
+      {
+        "ts": "2027-01-01T04:58:06.688Z",
+        "type": "subagent.started",
+        "detail": "beijing"
+      },
+      {
+        "ts": "2027-01-01T04:58:06.688Z",
+        "type": "tool.result",
+        "detail": "spawn_agent"
+      },
+      {
+        "ts": "2027-01-01T04:58:06.688Z",
+        "type": "tool.call",
+        "detail": "spawn_agent"
+      },
+      {
+        "ts": "2027-01-01T04:58:06.689Z",
+        "type": "subagent.spawned",
+        "detail": "shanghai"
+      },
+      {
+        "ts": "2027-01-01T04:58:06.689Z",
+        "type": "subagent.started",
+        "detail": "shanghai"
+      },
+      {
+        "ts": "2027-01-01T04:58:06.689Z",
+        "type": "tool.result",
+        "detail": "spawn_agent"
+      },
+      {
+        "ts": "2027-01-01T04:58:06.689Z",
+        "type": "tool.call",
+        "detail": "spawn_agent"
+      },
+      {
+        "ts": "2027-01-01T04:58:06.689Z",
+        "type": "subagent.spawned",
+        "detail": "guangzhou"
+      },
+      {
+        "ts": "2027-01-01T04:58:06.690Z",
+        "type": "subagent.started",
+        "detail": "guangzhou"
+      },
+      {
+        "ts": "2027-01-01T04:58:06.690Z",
+        "type": "tool.result",
+        "detail": "spawn_agent"
+      },
+      {
+        "ts": "2027-01-01T04:58:06.690Z",
+        "type": "tool.call",
+        "detail": "note"
+      },
+      {
+        "ts": "2027-01-01T04:58:06.690Z",
+        "type": "tool.result",
+        "detail": "note"
+      },
+      {
+        "ts": "2027-01-01T04:58:06.691Z",
+        "type": "tool.call",
+        "detail": "note"
+      },
+      {
+        "ts": "2027-01-01T04:58:06.691Z",
+        "type": "tool.result",
+        "detail": "note"
+      },
+      {
+        "ts": "2027-01-01T04:58:07.295Z",
+        "type": "subagent.completed",
+        "detail": "beijing"
+      },
+      {
+        "ts": "2027-01-01T04:58:07.295Z",
+        "type": "subagent.completed",
+        "detail": "shanghai"
+      },
+      {
+        "ts": "2027-01-01T04:58:07.295Z",
+        "type": "subagent.completed",
+        "detail": "guangzhou"
+      },
+      {
+        "ts": "2027-01-01T04:58:07.296Z",
+        "type": "subagent.delivered",
+        "detail": "beijing"
+      },
+      {
+        "ts": "2027-01-01T04:58:07.296Z",
+        "type": "subagent.delivered",
+        "detail": "shanghai"
+      },
+      {
+        "ts": "2027-01-01T04:58:07.296Z",
+        "type": "subagent.delivered",
+        "detail": "guangzhou"
+      },
+      {
+        "ts": "2027-01-01T04:58:07.296Z",
+        "type": "subagent.injected",
+        "detail": 5
+      },
+      {
+        "ts": "2027-01-01T04:58:07.296Z",
+        "type": "assistant.message",
+        "detail": null
+      }
+    ]
+  },
+  "stop_resume_demo": {
+    "name": "主停子不停 / 恢复收件箱（加分项）",
+    "first_answer": "主会话先返回（不等待子代理）；后台子代理继续运行。",
+    "first_return_ms": 16.0,
+    "agent_status_right_after_main_return": "running",
+    "status_after_wait": "completed",
+    "wait_ok": true,
+    "second_answer": "恢复后汇总：收到杭州后台子代理的完成通知，2 条要点已到齐。",
+    "injected_events": 1,
+    "delivered_events": 1,
+    "bonus_passed": true
+  },
+  "all_passed": true
+}

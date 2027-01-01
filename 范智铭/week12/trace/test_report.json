@@ -1,0 +1,412 @@
+{
+  "generated_at": "2027-01-01T04:58:05.892Z",
+  "command": "python -X utf8 scripts/eval_subagents.py",
+  "python": "3.12.7",
+  "mode": "offline deterministic mock LLM + fake tools (no API key, no real tokens)",
+  "timeout_per_scenario_seconds": 25.0,
+  "scenarios": [
+    {
+      "id": "S1",
+      "name": "V1 非阻塞 + V2 并行",
+      "passed": true,
+      "covers": [
+        "V1",
+        "V2"
+      ],
+      "checks": {
+        "V1_spawn_returns_immediately (<100ms each)": true,
+        "V1_spawn_reports_running": true,
+        "V1_main_does_2_tools_before_children_finish": true,
+        "V1_timeline_spawn_tool_tool_then_completion": true,
+        "V2_three_children_overlap (max>=2)": true,
+        "V2_wall_clock_under_5s": true,
+        "V2_faster_than_serial_sum": true,
+        "V4_each_agent_delivered_exactly_once": true,
+        "V4_notification_injected_before_final_tool": true,
+        "final_answer_aggregates": true
+      },
+      "metrics": {
+        "wall_ms": 3125.0,
+        "serial_baseline_sum_child_elapsed_ms": 9384,
+        "spawn_latencies_ms": [
+          0.0,
+          1.0,
+          1.0
+        ],
+        "spawn_statuses": [
+          "running",
+          "running",
+          "running"
+        ],
+        "max_simultaneous_running": 3,
+        "child_elapsed_ms": [
+          3129,
+          3128,
+          3127
+        ],
+        "injected_rounds": [
+          5
+        ],
+        "final_answer": "三地调研汇总：北京、上海、广州各 3 条要点（mock）。"
+      },
+      "trace_file": "s1_nonblocking_parallel.json",
+      "prefix": "v1"
+    },
+    {
+      "id": "S2",
+      "name": "V3 隔离交付 + V4 完成注入/幂等",
+      "passed": true,
+      "covers": [
+        "V3",
+        "V4"
+      ],
+      "checks": {
+        "V3_secret_only_in_child_outbox": true,
+        "V3_child_intermediate_tool_not_in_main": true,
+        "V3_main_receives_only_structured_result": true,
+        "V3_result_has_no_transcript": true,
+        "V4_notification_injected_as_user_input": true,
+        "V4_main_continues_after_notification": true,
+        "V4_delivered_exactly_once": true,
+        "V4_second_drain_empty": true,
+        "V4_duplicate_finalize_ignored": true,
+        "V4_second_run_does_not_reinject": true,
+        "V4_second_run_ok": true,
+        "V3_outbox_records_child_tool_results": true
+      },
+      "metrics": {
+        "agent_id": "v3-agent-001",
+        "result": {
+          "id": "v3-agent-001",
+          "status": "completed",
+          "summary": "结论：共有 3 条内部事实，已归纳；原始资料未回传。",
+          "steps": 2,
+          "elapsed_ms": 4
+        },
+        "main_message_count": 11,
+        "main_messages_contain_secret": false,
+        "outbox_path": "outbox/v3-agent-001.jsonl",
+        "outbox_event_types": [
+          "subagent.child.start",
+          "llm.request",
+          "llm.response",
+          "tool.call",
+          "tool.result",
+          "llm.request",
+          "llm.response",
+          "assistant.message"
+        ],
+        "delivered_events": 1,
+        "injected_total_after_second_run": 1
+      },
+      "trace_file": "s2_isolation_delivery.json",
+      "prefix": "v3"
+    },
+    {
+      "id": "S3",
+      "name": "V5 深度与预算（含故意超时/超步）+ V7 超时",
+      "passed": true,
+      "covers": [
+        "V5",
+        "V7"
+      ],
+      "checks": {
+        "V5_child_registry_excludes_spawn_agent": true,
+        "V5_child_registry_excludes_orchestration_tools": true,
+        "V5_forced_nested_call_denied_structured": true,
+        "V5_manager_rejects_depth_plus_one": true,
+        "V5_timeout_terminal_not_lost": true,
+        "V5_timeout_fast (<1500ms)": true,
+        "V5_max_steps_exceeded": true,
+        "V5_all_three_delivered_once": true,
+        "V5_nested_child_completed_after_denial": true,
+        "final_answer_present": true
+      },
+      "metrics": {
+        "wall_ms": 359.0,
+        "statuses": {
+          "v5-agent-001": "completed",
+          "v5-agent-002": "timeout",
+          "v5-agent-003": "exceeded"
+        },
+        "steps": {
+          "v5-agent-001": 2,
+          "v5-agent-002": 1,
+          "v5-agent-003": 2
+        },
+        "elapsed_ms": {
+          "v5-agent-001": 8,
+          "v5-agent-002": 357,
+          "v5-agent-003": 7
+        },
+        "timeout_result": {
+          "id": "v5-agent-002",
+          "status": "timeout",
+          "summary": "子代理超时（0.35s 未完成）；已标记 timeout 并投递收件箱，不会静默丢失",
+          "steps": 1,
+          "elapsed_ms": 357
+        },
+        "exceeded_result": {
+          "id": "v5-agent-003",
+          "status": "exceeded",
+          "summary": "子代理达到 max_steps=2 仍未自然结束；已保留其最后输出：(达到最大工具调用轮次 2，仍未得到最终回答。可以缩小问题范围，或提高 HARNESS_MAX_ROUNDS / max_rounds 后重试)",
+          "steps": 2,
+          "elapsed_ms": 7
+        },
+        "nested_result": {
+          "id": "v5-agent-001",
+          "status": "completed",
+          "summary": "已收到 depth_exceeded 拒绝，改为直接作答。",
+          "steps": 2,
+          "elapsed_ms": 8
+        },
+        "direct_reject": {
+          "ok": false,
+          "error": {
+            "code": "depth_exceeded",
+            "message": "子代理不能再派发子代理：请求 depth=2，max_depth=1"
+          },
+          "depth": 2,
+          "max_depth": 1
+        },
+        "child_registries": [
+          [
+            "sleep_tool",
+            "echo"
+          ],
+          [
+            "sleep_tool",
+            "echo"
+          ],
+          [
+            "sleep_tool",
+            "echo"
+          ]
+        ],
+        "delivered_ids": [
+          "v5-agent-001",
+          "v5-agent-002",
+          "v5-agent-003"
+        ]
+      },
+      "trace_file": "s3_depth_budget.json",
+      "prefix": "v5"
+    },
+    {
+      "id": "S4",
+      "name": "V6 并发上限与取消",
+      "passed": true,
+      "covers": [
+        "V6"
+      ],
+      "checks": {
+        "V6_first_three_running_rest_queued": true,
+        "V6_max_simultaneous_never_exceeds_3": true,
+        "V6_queued_agent5_started_after_slot_freed": true,
+        "V6_cancelled_queued_agent4_never_started": true,
+        "V6_cancel_only_targets": true,
+        "V6_target_completed": true,
+        "V6_targets_cancelled": true,
+        "V6_main_gets_explicit_statuses": true,
+        "V6_all_five_delivered_once": true,
+        "V6_finishes_promptly (<3000ms)": true,
+        "final_answer_present": true
+      },
+      "metrics": {
+        "wall_ms": 1204.0,
+        "spawn_statuses": [
+          "running",
+          "running",
+          "running",
+          "queued",
+          "queued"
+        ],
+        "cancel_order": [
+          [
+            "v6-agent-004",
+            "cancelled"
+          ],
+          [
+            "v6-agent-002",
+            "cancelled"
+          ]
+        ],
+        "started_ids": [
+          "v6-agent-001",
+          "v6-agent-002",
+          "v6-agent-003",
+          "v6-agent-005"
+        ],
+        "max_simultaneous_running": 3,
+        "statuses": {
+          "v6-agent-001": "completed",
+          "v6-agent-002": "cancelled",
+          "v6-agent-003": "completed",
+          "v6-agent-004": "cancelled",
+          "v6-agent-005": "completed"
+        },
+        "elapsed_ms": {
+          "v6-agent-001": 1207,
+          "v6-agent-002": 2,
+          "v6-agent-003": 1206,
+          "v6-agent-004": 0,
+          "v6-agent-005": 1206
+        },
+        "delivered_ids": [
+          "v6-agent-001",
+          "v6-agent-002",
+          "v6-agent-003",
+          "v6-agent-004",
+          "v6-agent-005"
+        ]
+      },
+      "trace_file": "s4_concurrency_cancel.json",
+      "prefix": "v6"
+    },
+    {
+      "id": "S5",
+      "name": "V7 容错（工具报错/LLM 崩溃）+ Hook 加分项",
+      "passed": true,
+      "covers": [
+        "V7"
+      ],
+      "checks": {
+        "V7_tool_exception_kept_child_alive": true,
+        "V7_llm_crash_becomes_failed_not_hang": true,
+        "V7_failed_result_delivered": true,
+        "V7_main_completes_despite_child_failures": true,
+        "V7_wall_clock_under_3s": true,
+        "bonus_hook_blocks_invalid_D": true,
+        "bonus_hook_returns_structured_error": true,
+        "bonus_hook_allows_valid_B": true,
+        "bonus_hook_child_completed": true,
+        "all_three_delivered_once": true
+      },
+      "metrics": {
+        "wall_ms": 15.0,
+        "statuses": {
+          "v7-agent-001": "completed",
+          "v7-agent-002": "failed",
+          "v7-agent-003": "completed"
+        },
+        "elapsed_ms": {
+          "v7-agent-001": 7,
+          "v7-agent-002": 3,
+          "v7-agent-003": 7
+        },
+        "results": {
+          "v7-agent-001": {
+            "id": "v7-agent-001",
+            "status": "completed",
+            "summary": "已捕获工具错误并继续完成总结。",
+            "steps": 2,
+            "elapsed_ms": 7
+          },
+          "v7-agent-002": {
+            "id": "v7-agent-002",
+            "status": "failed",
+            "summary": "子代理执行异常: RuntimeError: mock LLM 崩溃（V7 故意异常）",
+            "steps": 1,
+            "elapsed_ms": 3
+          },
+          "v7-agent-003": {
+            "id": "v7-agent-003",
+            "status": "completed",
+            "summary": "Hook 已拦截 D，B 通过。",
+            "steps": 3,
+            "elapsed_ms": 7
+          }
+        },
+        "hook_blocked_count": 1,
+        "hook_blocked_events": [
+          {
+            "ts": "2027-01-01T04:58:05.868Z",
+            "agent_id": "v7-agent-003",
+            "type": "hook.blocked",
+            "data": {
+              "round": 1,
+              "id": "hook-1",
+              "name": "classify_item",
+              "arguments": {
+                "level": "D"
+              },
+              "reason": "参数 level 只允许 A/B/C，收到 'D'；本次 classify_item 调用未执行，请修正参数后重试"
+            }
+          }
+        ],
+        "hook_classify_results_ok": 1,
+        "child_crash_outbox_event_types": [
+          "subagent.child.start",
+          "llm.request"
+        ]
+      },
+      "trace_file": "s5_fault_tolerance_hook.json",
+      "prefix": "v7"
+    }
+  ],
+  "criteria": {
+    "V1": {
+      "passed": true,
+      "scenarios": [
+        "S1"
+      ]
+    },
+    "V2": {
+      "passed": true,
+      "scenarios": [
+        "S1"
+      ]
+    },
+    "V3": {
+      "passed": true,
+      "scenarios": [
+        "S2"
+      ]
+    },
+    "V4": {
+      "passed": true,
+      "scenarios": [
+        "S2"
+      ]
+    },
+    "V5": {
+      "passed": true,
+      "scenarios": [
+        "S3"
+      ]
+    },
+    "V6": {
+      "passed": true,
+      "scenarios": [
+        "S4"
+      ]
+    },
+    "V7": {
+      "passed": true,
+      "scenarios": [
+        "S3",
+        "S5"
+      ]
+    }
+  },
+  "summary": {
+    "scenarios_total": 5,
+    "scenarios_passed": 5,
+    "scenarios_failed": 0,
+    "criteria_passed": 7,
+    "criteria_total": 7,
+    "verdict": "PASS",
+    "duration_ms": 5594.0
+  },
+  "artifacts": {
+    "traces": [
+      "trace/s1_nonblocking_parallel.json",
+      "trace/s2_isolation_delivery.json",
+      "trace/s3_depth_budget.json",
+      "trace/s4_concurrency_cancel.json",
+      "trace/s5_fault_tolerance_hook.json"
+    ],
+    "outbox": "outbox/<prefix>-agent-NNN.jsonl",
+    "report": "trace/test_report.json"
+  }
+}

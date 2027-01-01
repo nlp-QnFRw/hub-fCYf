@@ -1,0 +1,535 @@
+{
+  "events": [
+    {
+      "seq": 1,
+      "ts": "2027-01-01T04:58:03.427Z",
+      "type": "llm.request",
+      "data": {
+        "round": 1,
+        "message_count": 2,
+        "tools": [
+          "echo",
+          "spawn_agent",
+          "wait_agent",
+          "cancel_agent",
+          "list_agents"
+        ],
+        "model": "mock-main",
+        "web_search": false,
+        "skills": [],
+        "system_chars": 31,
+        "skill_index_chars": 0
+      }
+    },
+    {
+      "seq": 2,
+      "ts": "2027-01-01T04:58:03.427Z",
+      "type": "llm.response",
+      "data": {
+        "round": 1,
+        "content": "",
+        "tool_calls": [
+          {
+            "id": "spawn-1",
+            "name": "spawn_agent",
+            "arguments": {
+              "task": "隔离测试：读取内部资料后只给出归纳结论",
+              "name": "isolated"
+            },
+            "arguments_raw": "{\"task\": \"隔离测试：读取内部资料后只给出归纳结论\", \"name\": \"isolated\"}",
+            "parse_error": null
+          }
+        ],
+        "finish_reason": "tool_calls",
+        "usage": {},
+        "annotations": [],
+        "web_search_count": 0
+      }
+    },
+    {
+      "seq": 3,
+      "ts": "2027-01-01T04:58:03.427Z",
+      "type": "tool.call",
+      "data": {
+        "round": 1,
+        "id": "spawn-1",
+        "name": "spawn_agent",
+        "arguments": {
+          "task": "隔离测试：读取内部资料后只给出归纳结论",
+          "name": "isolated"
+        },
+        "parse_error": null
+      }
+    },
+    {
+      "seq": 4,
+      "ts": "2027-01-01T04:58:03.427Z",
+      "type": "subagent.spawned",
+      "data": {
+        "agent_id": "v3-agent-001",
+        "name": "isolated",
+        "depth": 1,
+        "max_steps": 4,
+        "timeout": 10.0,
+        "model": null,
+        "task_preview": "隔离测试：读取内部资料后只给出归纳结论"
+      }
+    },
+    {
+      "seq": 5,
+      "ts": "2027-01-01T04:58:03.428Z",
+      "type": "subagent.started",
+      "data": {
+        "agent_id": "v3-agent-001",
+        "name": "isolated",
+        "depth": 1,
+        "max_steps": 4,
+        "timeout": 10.0,
+        "active": 1,
+        "queued": 0
+      }
+    },
+    {
+      "seq": 6,
+      "ts": "2027-01-01T04:58:03.428Z",
+      "type": "tool.result",
+      "data": {
+        "round": 1,
+        "id": "spawn-1",
+        "name": "spawn_agent",
+        "ok": true,
+        "content": "{\"ok\": true, \"agent_id\": \"v3-agent-001\", \"name\": \"isolated\", \"status\": \"running\", \"depth\": 1, \"max_steps\": 4, \"timeout\": 10.0, \"message\": \"已派发；不要等待结果，继续做别的事，完成通知会在后续轮次自动注入\"}",
+        "metadata": {
+          "ok": true,
+          "agent_id": "v3-agent-001",
+          "name": "isolated",
+          "status": "running",
+          "depth": 1,
+          "max_steps": 4,
+          "timeout": 10.0,
+          "message": "已派发；不要等待结果，继续做别的事，完成通知会在后续轮次自动注入"
+        },
+        "error": null
+      }
+    },
+    {
+      "seq": 7,
+      "ts": "2027-01-01T04:58:03.428Z",
+      "type": "llm.request",
+      "data": {
+        "round": 2,
+        "message_count": 4,
+        "tools": [
+          "echo",
+          "spawn_agent",
+          "wait_agent",
+          "cancel_agent",
+          "list_agents"
+        ],
+        "model": "mock-main",
+        "web_search": false,
+        "skills": [],
+        "system_chars": 31,
+        "skill_index_chars": 0
+      }
+    },
+    {
+      "seq": 8,
+      "ts": "2027-01-01T04:58:03.428Z",
+      "type": "llm.response",
+      "data": {
+        "round": 2,
+        "content": "",
+        "tool_calls": [
+          {
+            "id": "progress-1",
+            "name": "echo",
+            "arguments": {
+              "text": "main-progress"
+            },
+            "arguments_raw": "{\"text\": \"main-progress\"}",
+            "parse_error": null
+          }
+        ],
+        "finish_reason": "tool_calls",
+        "usage": {},
+        "annotations": [],
+        "web_search_count": 0
+      }
+    },
+    {
+      "seq": 9,
+      "ts": "2027-01-01T04:58:03.428Z",
+      "type": "tool.call",
+      "data": {
+        "round": 2,
+        "id": "progress-1",
+        "name": "echo",
+        "arguments": {
+          "text": "main-progress"
+        },
+        "parse_error": null
+      }
+    },
+    {
+      "seq": 10,
+      "ts": "2027-01-01T04:58:03.428Z",
+      "type": "tool.result",
+      "data": {
+        "round": 2,
+        "id": "progress-1",
+        "name": "echo",
+        "ok": true,
+        "content": "echo:main-progress",
+        "metadata": {},
+        "error": null
+      }
+    },
+    {
+      "seq": 11,
+      "ts": "2027-01-01T04:58:03.428Z",
+      "type": "llm.request",
+      "data": {
+        "round": 3,
+        "message_count": 6,
+        "tools": [
+          "echo",
+          "spawn_agent",
+          "wait_agent",
+          "cancel_agent",
+          "list_agents"
+        ],
+        "model": "mock-main",
+        "web_search": false,
+        "skills": [],
+        "system_chars": 31,
+        "skill_index_chars": 0
+      }
+    },
+    {
+      "seq": 12,
+      "ts": "2027-01-01T04:58:03.428Z",
+      "type": "llm.response",
+      "data": {
+        "round": 3,
+        "content": "汇总：收到 1 条子代理结论，主上下文只有结构化结果。",
+        "tool_calls": [],
+        "finish_reason": "stop",
+        "usage": {},
+        "annotations": [],
+        "web_search_count": 0
+      }
+    },
+    {
+      "seq": 13,
+      "ts": "2027-01-01T04:58:03.428Z",
+      "type": "subagent.wait",
+      "data": {
+        "round": 3,
+        "active": [
+          "v3-agent-001"
+        ],
+        "reason": "main_final_deferred_until_subagents_done"
+      }
+    },
+    {
+      "seq": 14,
+      "ts": "2027-01-01T04:58:03.431Z",
+      "type": "subagent.completed",
+      "data": {
+        "agent_id": "v3-agent-001",
+        "name": "isolated",
+        "status": "completed",
+        "depth": 1,
+        "steps": 2,
+        "elapsed_ms": 4,
+        "result": {
+          "id": "v3-agent-001",
+          "status": "completed",
+          "summary": "结论：共有 3 条内部事实，已归纳；原始资料未回传。",
+          "steps": 2,
+          "elapsed_ms": 4
+        }
+      }
+    },
+    {
+      "seq": 15,
+      "ts": "2027-01-01T04:58:03.431Z",
+      "type": "subagent.delivered",
+      "data": {
+        "agent_id": "v3-agent-001",
+        "name": "isolated",
+        "status": "completed",
+        "result": {
+          "id": "v3-agent-001",
+          "status": "completed",
+          "summary": "结论：共有 3 条内部事实，已归纳；原始资料未回传。",
+          "steps": 2,
+          "elapsed_ms": 4
+        }
+      }
+    },
+    {
+      "seq": 16,
+      "ts": "2027-01-01T04:58:03.431Z",
+      "type": "subagent.injected",
+      "data": {
+        "round": 4,
+        "count": 1,
+        "agent_ids": [
+          "v3-agent-001"
+        ],
+        "statuses": [
+          "completed"
+        ],
+        "content": "[子代理完成通知]\n有 1 个子代理结束。以下是 Harness 注入的结构化结果（子代理的中间工具调用与工具结果没有进入主上下文）：\n{\"agent_id\": \"v3-agent-001\", \"name\": \"isolated\", \"status\": \"completed\", \"task\": \"隔离测试：读取内部资料后只给出归纳结论\", \"result\": {\"id\": \"v3-agent-001\", \"status\": \"completed\", \"summary\": \"结论：共有 3 条内部事实，已归纳；原始资料未回传。\", \"steps\": 2, \"elapsed_ms\": 4}}\n请根据这些结果继续当前任务；如果全部子代理都已结束，请向用户汇总。"
+      }
+    },
+    {
+      "seq": 17,
+      "ts": "2027-01-01T04:58:03.431Z",
+      "type": "llm.request",
+      "data": {
+        "round": 4,
+        "message_count": 8,
+        "tools": [
+          "echo",
+          "spawn_agent",
+          "wait_agent",
+          "cancel_agent",
+          "list_agents"
+        ],
+        "model": "mock-main",
+        "web_search": false,
+        "skills": [],
+        "system_chars": 31,
+        "skill_index_chars": 0
+      }
+    },
+    {
+      "seq": 18,
+      "ts": "2027-01-01T04:58:03.431Z",
+      "type": "llm.response",
+      "data": {
+        "round": 4,
+        "content": "汇总：收到 1 条子代理结论（补充确认，无重复通知）。",
+        "tool_calls": [],
+        "finish_reason": "stop",
+        "usage": {},
+        "annotations": [],
+        "web_search_count": 0
+      }
+    },
+    {
+      "seq": 19,
+      "ts": "2027-01-01T04:58:03.431Z",
+      "type": "assistant.message",
+      "data": {
+        "content": "汇总：收到 1 条子代理结论（补充确认，无重复通知）。",
+        "rounds": 4,
+        "tool_calls": 2,
+        "skills": []
+      }
+    },
+    {
+      "seq": 20,
+      "ts": "2027-01-01T04:58:03.437Z",
+      "type": "subagent.duplicate_ignored",
+      "data": {
+        "agent_id": "v3-agent-001",
+        "existing_status": "completed",
+        "incoming_status": "completed"
+      }
+    },
+    {
+      "seq": 21,
+      "ts": "2027-01-01T04:58:03.438Z",
+      "type": "llm.request",
+      "data": {
+        "round": 1,
+        "message_count": 10,
+        "tools": [
+          "echo",
+          "spawn_agent",
+          "wait_agent",
+          "cancel_agent",
+          "list_agents"
+        ],
+        "model": "mock-main",
+        "web_search": false,
+        "skills": [],
+        "system_chars": 31,
+        "skill_index_chars": 0
+      }
+    },
+    {
+      "seq": 22,
+      "ts": "2027-01-01T04:58:03.438Z",
+      "type": "llm.response",
+      "data": {
+        "round": 1,
+        "content": "再次汇总：没有新的完成通知。",
+        "tool_calls": [],
+        "finish_reason": "stop",
+        "usage": {},
+        "annotations": [],
+        "web_search_count": 0
+      }
+    },
+    {
+      "seq": 23,
+      "ts": "2027-01-01T04:58:03.438Z",
+      "type": "assistant.message",
+      "data": {
+        "content": "再次汇总：没有新的完成通知。",
+        "rounds": 1,
+        "tool_calls": 0,
+        "skills": []
+      }
+    }
+  ],
+  "agents": [
+    {
+      "id": "v3-agent-001",
+      "name": "isolated",
+      "task": "隔离测试：读取内部资料后只给出归纳结论",
+      "depth": 1,
+      "parent_id": null,
+      "status": "completed",
+      "steps": 2,
+      "max_steps": 4,
+      "timeout": 10.0,
+      "model": null,
+      "created_at": "2027-01-01T04:58:03.427Z",
+      "started_at": "2027-01-01T04:58:03.427Z",
+      "finished_at": "2027-01-01T04:58:03.431Z",
+      "elapsed_ms": 4,
+      "delivered": true,
+      "result": {
+        "id": "v3-agent-001",
+        "status": "completed",
+        "summary": "结论：共有 3 条内部事实，已归纳；原始资料未回传。",
+        "steps": 2,
+        "elapsed_ms": 4
+      },
+      "error": null
+    }
+  ],
+  "main_messages": [
+    {
+      "role": "system",
+      "content": "你是主代理；需要并行子任务时用 spawn_agent 派发。"
+    },
+    {
+      "role": "user",
+      "content": "做一次隔离测试"
+    },
+    {
+      "role": "assistant",
+      "content": null,
+      "tool_calls": [
+        {
+          "id": "spawn-1",
+          "type": "function",
+          "function": {
+            "name": "spawn_agent",
+            "arguments": "{\"task\": \"隔离测试：读取内部资料后只给出归纳结论\", \"name\": \"isolated\"}"
+          }
+        }
+      ]
+    },
+    {
+      "role": "tool",
+      "tool_call_id": "spawn-1",
+      "content": "{\"ok\": true, \"agent_id\": \"v3-agent-001\", \"name\": \"isolated\", \"status\": \"running\", \"depth\": 1, \"max_steps\": 4, \"timeout\": 10.0, \"message\": \"已派发；不要等待结果，继续做别的事，完成通知会在后续轮次自动注入\"}"
+    },
+    {
+      "role": "assistant",
+      "content": null,
+      "tool_calls": [
+        {
+          "id": "progress-1",
+          "type": "function",
+          "function": {
+            "name": "echo",
+            "arguments": "{\"text\": \"main-progress\"}"
+          }
+        }
+      ]
+    },
+    {
+      "role": "tool",
+      "tool_call_id": "progress-1",
+      "content": "echo:main-progress"
+    },
+    {
+      "role": "assistant",
+      "content": "汇总：收到 1 条子代理结论，主上下文只有结构化结果。"
+    },
+    {
+      "role": "user",
+      "content": "[子代理完成通知]\n有 1 个子代理结束。以下是 Harness 注入的结构化结果（子代理的中间工具调用与工具结果没有进入主上下文）：\n{\"agent_id\": \"v3-agent-001\", \"name\": \"isolated\", \"status\": \"completed\", \"task\": \"隔离测试：读取内部资料后只给出归纳结论\", \"result\": {\"id\": \"v3-agent-001\", \"status\": \"completed\", \"summary\": \"结论：共有 3 条内部事实，已归纳；原始资料未回传。\", \"steps\": 2, \"elapsed_ms\": 4}}\n请根据这些结果继续当前任务；如果全部子代理都已结束，请向用户汇总。"
+    },
+    {
+      "role": "assistant",
+      "content": "汇总：收到 1 条子代理结论（补充确认，无重复通知）。"
+    },
+    {
+      "role": "user",
+      "content": "再汇总一次"
+    },
+    {
+      "role": "assistant",
+      "content": "再次汇总：没有新的完成通知。"
+    }
+  ],
+  "outbox_files": [
+    "v3-agent-001.jsonl"
+  ],
+  "scenario": "S2",
+  "name": "V3 隔离交付 + V4 完成注入/幂等",
+  "passed": true,
+  "covers": [
+    "V3",
+    "V4"
+  ],
+  "checks": {
+    "V3_secret_only_in_child_outbox": true,
+    "V3_child_intermediate_tool_not_in_main": true,
+    "V3_main_receives_only_structured_result": true,
+    "V3_result_has_no_transcript": true,
+    "V4_notification_injected_as_user_input": true,
+    "V4_main_continues_after_notification": true,
+    "V4_delivered_exactly_once": true,
+    "V4_second_drain_empty": true,
+    "V4_duplicate_finalize_ignored": true,
+    "V4_second_run_does_not_reinject": true,
+    "V4_second_run_ok": true,
+    "V3_outbox_records_child_tool_results": true
+  },
+  "metrics": {
+    "agent_id": "v3-agent-001",
+    "result": {
+      "id": "v3-agent-001",
+      "status": "completed",
+      "summary": "结论：共有 3 条内部事实，已归纳；原始资料未回传。",
+      "steps": 2,
+      "elapsed_ms": 4
+    },
+    "main_message_count": 11,
+    "main_messages_contain_secret": false,
+    "outbox_path": "outbox/v3-agent-001.jsonl",
+    "outbox_event_types": [
+      "subagent.child.start",
+      "llm.request",
+      "llm.response",
+      "tool.call",
+      "tool.result",
+      "llm.request",
+      "llm.response",
+      "assistant.message"
+    ],
+    "delivered_events": 1,
+    "injected_total_after_second_run": 1
+  }
+}

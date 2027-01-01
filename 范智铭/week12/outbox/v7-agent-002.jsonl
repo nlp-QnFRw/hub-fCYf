@@ -1,0 +1,2 @@
+{"ts": "2027-01-01T04:58:05.865Z", "agent_id": "v7-agent-002", "type": "subagent.child.start", "data": {"task": "崩溃测试：模型调用直接异常", "depth": 1, "max_steps": 4, "timeout": 10.0, "model": null}}
+{"ts": "2027-01-01T04:58:05.866Z", "agent_id": "v7-agent-002", "type": "llm.request", "data": {"round": 1, "message_count": 2, "tools": ["sleep_tool", "echo", "failing_tool", "classify_item"], "model": "mock-child", "web_search": false, "skills": [], "system_chars": 3, "skill_index_chars": 0}}

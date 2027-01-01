@@ -1,0 +1,741 @@
+{
+  "events": [
+    {
+      "seq": 1,
+      "ts": "2027-01-01T04:58:03.440Z",
+      "type": "llm.request",
+      "data": {
+        "round": 1,
+        "message_count": 2,
+        "tools": [
+          "echo",
+          "spawn_agent",
+          "wait_agent",
+          "cancel_agent",
+          "list_agents"
+        ],
+        "model": "mock-main",
+        "web_search": false,
+        "skills": [],
+        "system_chars": 31,
+        "skill_index_chars": 0
+      }
+    },
+    {
+      "seq": 2,
+      "ts": "2027-01-01T04:58:03.441Z",
+      "type": "llm.response",
+      "data": {
+        "round": 1,
+        "content": "",
+        "tool_calls": [
+          {
+            "id": "spawn-1",
+            "name": "spawn_agent",
+            "arguments": {
+              "task": "嵌套尝试：尝试再派发一个子代理",
+              "name": "nested",
+              "max_steps": 4,
+              "timeout": 6.0
+            },
+            "arguments_raw": "{\"task\": \"嵌套尝试：尝试再派发一个子代理\", \"name\": \"nested\", \"max_steps\": 4, \"timeout\": 6.0}",
+            "parse_error": null
+          },
+          {
+            "id": "spawn-2",
+            "name": "spawn_agent",
+            "arguments": {
+              "task": "超时测试：调用慢工具",
+              "name": "timeout",
+              "max_steps": 3,
+              "timeout": 0.35
+            },
+            "arguments_raw": "{\"task\": \"超时测试：调用慢工具\", \"name\": \"timeout\", \"max_steps\": 3, \"timeout\": 0.35}",
+            "parse_error": null
+          },
+          {
+            "id": "spawn-3",
+            "name": "spawn_agent",
+            "arguments": {
+              "task": "步数测试：不停调用 echo",
+              "name": "exceeded",
+              "max_steps": 2,
+              "timeout": 6.0
+            },
+            "arguments_raw": "{\"task\": \"步数测试：不停调用 echo\", \"name\": \"exceeded\", \"max_steps\": 2, \"timeout\": 6.0}",
+            "parse_error": null
+          }
+        ],
+        "finish_reason": "tool_calls",
+        "usage": {},
+        "annotations": [],
+        "web_search_count": 0
+      }
+    },
+    {
+      "seq": 3,
+      "ts": "2027-01-01T04:58:03.441Z",
+      "type": "tool.call",
+      "data": {
+        "round": 1,
+        "id": "spawn-1",
+        "name": "spawn_agent",
+        "arguments": {
+          "task": "嵌套尝试：尝试再派发一个子代理",
+          "name": "nested",
+          "max_steps": 4,
+          "timeout": 6.0
+        },
+        "parse_error": null
+      }
+    },
+    {
+      "seq": 4,
+      "ts": "2027-01-01T04:58:03.441Z",
+      "type": "subagent.spawned",
+      "data": {
+        "agent_id": "v5-agent-001",
+        "name": "nested",
+        "depth": 1,
+        "max_steps": 4,
+        "timeout": 6.0,
+        "model": null,
+        "task_preview": "嵌套尝试：尝试再派发一个子代理"
+      }
+    },
+    {
+      "seq": 5,
+      "ts": "2027-01-01T04:58:03.441Z",
+      "type": "subagent.started",
+      "data": {
+        "agent_id": "v5-agent-001",
+        "name": "nested",
+        "depth": 1,
+        "max_steps": 4,
+        "timeout": 6.0,
+        "active": 1,
+        "queued": 0
+      }
+    },
+    {
+      "seq": 6,
+      "ts": "2027-01-01T04:58:03.441Z",
+      "type": "tool.result",
+      "data": {
+        "round": 1,
+        "id": "spawn-1",
+        "name": "spawn_agent",
+        "ok": true,
+        "content": "{\"ok\": true, \"agent_id\": \"v5-agent-001\", \"name\": \"nested\", \"status\": \"running\", \"depth\": 1, \"max_steps\": 4, \"timeout\": 6.0, \"message\": \"已派发；不要等待结果，继续做别的事，完成通知会在后续轮次自动注入\"}",
+        "metadata": {
+          "ok": true,
+          "agent_id": "v5-agent-001",
+          "name": "nested",
+          "status": "running",
+          "depth": 1,
+          "max_steps": 4,
+          "timeout": 6.0,
+          "message": "已派发；不要等待结果，继续做别的事，完成通知会在后续轮次自动注入"
+        },
+        "error": null
+      }
+    },
+    {
+      "seq": 7,
+      "ts": "2027-01-01T04:58:03.441Z",
+      "type": "tool.call",
+      "data": {
+        "round": 1,
+        "id": "spawn-2",
+        "name": "spawn_agent",
+        "arguments": {
+          "task": "超时测试：调用慢工具",
+          "name": "timeout",
+          "max_steps": 3,
+          "timeout": 0.35
+        },
+        "parse_error": null
+      }
+    },
+    {
+      "seq": 8,
+      "ts": "2027-01-01T04:58:03.441Z",
+      "type": "subagent.spawned",
+      "data": {
+        "agent_id": "v5-agent-002",
+        "name": "timeout",
+        "depth": 1,
+        "max_steps": 3,
+        "timeout": 0.35,
+        "model": null,
+        "task_preview": "超时测试：调用慢工具"
+      }
+    },
+    {
+      "seq": 9,
+      "ts": "2027-01-01T04:58:03.442Z",
+      "type": "subagent.started",
+      "data": {
+        "agent_id": "v5-agent-002",
+        "name": "timeout",
+        "depth": 1,
+        "max_steps": 3,
+        "timeout": 0.35,
+        "active": 2,
+        "queued": 0
+      }
+    },
+    {
+      "seq": 10,
+      "ts": "2027-01-01T04:58:03.442Z",
+      "type": "tool.result",
+      "data": {
+        "round": 1,
+        "id": "spawn-2",
+        "name": "spawn_agent",
+        "ok": true,
+        "content": "{\"ok\": true, \"agent_id\": \"v5-agent-002\", \"name\": \"timeout\", \"status\": \"running\", \"depth\": 1, \"max_steps\": 3, \"timeout\": 0.35, \"message\": \"已派发；不要等待结果，继续做别的事，完成通知会在后续轮次自动注入\"}",
+        "metadata": {
+          "ok": true,
+          "agent_id": "v5-agent-002",
+          "name": "timeout",
+          "status": "running",
+          "depth": 1,
+          "max_steps": 3,
+          "timeout": 0.35,
+          "message": "已派发；不要等待结果，继续做别的事，完成通知会在后续轮次自动注入"
+        },
+        "error": null
+      }
+    },
+    {
+      "seq": 11,
+      "ts": "2027-01-01T04:58:03.442Z",
+      "type": "tool.call",
+      "data": {
+        "round": 1,
+        "id": "spawn-3",
+        "name": "spawn_agent",
+        "arguments": {
+          "task": "步数测试：不停调用 echo",
+          "name": "exceeded",
+          "max_steps": 2,
+          "timeout": 6.0
+        },
+        "parse_error": null
+      }
+    },
+    {
+      "seq": 12,
+      "ts": "2027-01-01T04:58:03.442Z",
+      "type": "subagent.spawned",
+      "data": {
+        "agent_id": "v5-agent-003",
+        "name": "exceeded",
+        "depth": 1,
+        "max_steps": 2,
+        "timeout": 6.0,
+        "model": null,
+        "task_preview": "步数测试：不停调用 echo"
+      }
+    },
+    {
+      "seq": 13,
+      "ts": "2027-01-01T04:58:03.443Z",
+      "type": "subagent.started",
+      "data": {
+        "agent_id": "v5-agent-003",
+        "name": "exceeded",
+        "depth": 1,
+        "max_steps": 2,
+        "timeout": 6.0,
+        "active": 3,
+        "queued": 0
+      }
+    },
+    {
+      "seq": 14,
+      "ts": "2027-01-01T04:58:03.443Z",
+      "type": "tool.result",
+      "data": {
+        "round": 1,
+        "id": "spawn-3",
+        "name": "spawn_agent",
+        "ok": true,
+        "content": "{\"ok\": true, \"agent_id\": \"v5-agent-003\", \"name\": \"exceeded\", \"status\": \"running\", \"depth\": 1, \"max_steps\": 2, \"timeout\": 6.0, \"message\": \"已派发；不要等待结果，继续做别的事，完成通知会在后续轮次自动注入\"}",
+        "metadata": {
+          "ok": true,
+          "agent_id": "v5-agent-003",
+          "name": "exceeded",
+          "status": "running",
+          "depth": 1,
+          "max_steps": 2,
+          "timeout": 6.0,
+          "message": "已派发；不要等待结果，继续做别的事，完成通知会在后续轮次自动注入"
+        },
+        "error": null
+      }
+    },
+    {
+      "seq": 15,
+      "ts": "2027-01-01T04:58:03.443Z",
+      "type": "llm.request",
+      "data": {
+        "round": 2,
+        "message_count": 6,
+        "tools": [
+          "echo",
+          "spawn_agent",
+          "wait_agent",
+          "cancel_agent",
+          "list_agents"
+        ],
+        "model": "mock-main",
+        "web_search": false,
+        "skills": [],
+        "system_chars": 31,
+        "skill_index_chars": 0
+      }
+    },
+    {
+      "seq": 16,
+      "ts": "2027-01-01T04:58:03.443Z",
+      "type": "llm.response",
+      "data": {
+        "round": 2,
+        "content": "等待三个预算/深度测试子代理结束。",
+        "tool_calls": [],
+        "finish_reason": "stop",
+        "usage": {},
+        "annotations": [],
+        "web_search_count": 0
+      }
+    },
+    {
+      "seq": 17,
+      "ts": "2027-01-01T04:58:03.443Z",
+      "type": "subagent.wait",
+      "data": {
+        "round": 2,
+        "active": [
+          "v5-agent-001",
+          "v5-agent-002",
+          "v5-agent-003"
+        ],
+        "reason": "main_final_deferred_until_subagents_done"
+      }
+    },
+    {
+      "seq": 18,
+      "ts": "2027-01-01T04:58:03.448Z",
+      "type": "subagent.completed",
+      "data": {
+        "agent_id": "v5-agent-001",
+        "name": "nested",
+        "status": "completed",
+        "depth": 1,
+        "steps": 2,
+        "elapsed_ms": 8,
+        "result": {
+          "id": "v5-agent-001",
+          "status": "completed",
+          "summary": "已收到 depth_exceeded 拒绝，改为直接作答。",
+          "steps": 2,
+          "elapsed_ms": 8
+        }
+      }
+    },
+    {
+      "seq": 19,
+      "ts": "2027-01-01T04:58:03.449Z",
+      "type": "subagent.exceeded",
+      "data": {
+        "agent_id": "v5-agent-003",
+        "name": "exceeded",
+        "status": "exceeded",
+        "depth": 1,
+        "steps": 2,
+        "elapsed_ms": 7,
+        "result": {
+          "id": "v5-agent-003",
+          "status": "exceeded",
+          "summary": "子代理达到 max_steps=2 仍未自然结束；已保留其最后输出：(达到最大工具调用轮次 2，仍未得到最终回答。可以缩小问题范围，或提高 HARNESS_MAX_ROUNDS / max_rounds 后重试)",
+          "steps": 2,
+          "elapsed_ms": 7
+        }
+      }
+    },
+    {
+      "seq": 20,
+      "ts": "2027-01-01T04:58:03.798Z",
+      "type": "subagent.timeout",
+      "data": {
+        "agent_id": "v5-agent-002",
+        "name": "timeout",
+        "status": "timeout",
+        "depth": 1,
+        "steps": 1,
+        "elapsed_ms": 357,
+        "result": {
+          "id": "v5-agent-002",
+          "status": "timeout",
+          "summary": "子代理超时（0.35s 未完成）；已标记 timeout 并投递收件箱，不会静默丢失",
+          "steps": 1,
+          "elapsed_ms": 357
+        }
+      }
+    },
+    {
+      "seq": 21,
+      "ts": "2027-01-01T04:58:03.798Z",
+      "type": "subagent.delivered",
+      "data": {
+        "agent_id": "v5-agent-001",
+        "name": "nested",
+        "status": "completed",
+        "result": {
+          "id": "v5-agent-001",
+          "status": "completed",
+          "summary": "已收到 depth_exceeded 拒绝，改为直接作答。",
+          "steps": 2,
+          "elapsed_ms": 8
+        }
+      }
+    },
+    {
+      "seq": 22,
+      "ts": "2027-01-01T04:58:03.798Z",
+      "type": "subagent.delivered",
+      "data": {
+        "agent_id": "v5-agent-003",
+        "name": "exceeded",
+        "status": "exceeded",
+        "result": {
+          "id": "v5-agent-003",
+          "status": "exceeded",
+          "summary": "子代理达到 max_steps=2 仍未自然结束；已保留其最后输出：(达到最大工具调用轮次 2，仍未得到最终回答。可以缩小问题范围，或提高 HARNESS_MAX_ROUNDS / max_rounds 后重试)",
+          "steps": 2,
+          "elapsed_ms": 7
+        }
+      }
+    },
+    {
+      "seq": 23,
+      "ts": "2027-01-01T04:58:03.798Z",
+      "type": "subagent.delivered",
+      "data": {
+        "agent_id": "v5-agent-002",
+        "name": "timeout",
+        "status": "timeout",
+        "result": {
+          "id": "v5-agent-002",
+          "status": "timeout",
+          "summary": "子代理超时（0.35s 未完成）；已标记 timeout 并投递收件箱，不会静默丢失",
+          "steps": 1,
+          "elapsed_ms": 357
+        }
+      }
+    },
+    {
+      "seq": 24,
+      "ts": "2027-01-01T04:58:03.798Z",
+      "type": "subagent.injected",
+      "data": {
+        "round": 3,
+        "count": 3,
+        "agent_ids": [
+          "v5-agent-001",
+          "v5-agent-003",
+          "v5-agent-002"
+        ],
+        "statuses": [
+          "completed",
+          "exceeded",
+          "timeout"
+        ],
+        "content": "[子代理完成通知]\n有 3 个子代理结束。以下是 Harness 注入的结构化结果（子代理的中间工具调用与工具结果没有进入主上下文）：\n{\"agent_id\": \"v5-agent-001\", \"name\": \"nested\", \"status\": \"completed\", \"task\": \"嵌套尝试：尝试再派发一个子代理\", \"result\": {\"id\": \"v5-agent-001\", \"status\": \"completed\", \"summary\": \"已收到 depth_exceeded 拒绝，改为直接作答。\", \"steps\": 2, \"elapsed_ms\": 8}}\n{\"agent_id\": \"v5-agent-003\", \"name\": \"exceeded\", \"status\": \"exceeded\", \"task\": \"步数测试：不停调用 echo\", \"result\": {\"id\": \"v5-agent-003\", \"status\": \"exceeded\", \"summary\": \"子代理达到 max_steps=2 仍未自然结束；已保留其最后输出：(达到最大工具调用轮次 2，仍未得到最终回答。可以缩小问题范围，或提高 HARNESS_MAX_ROUNDS / max_rounds 后重试)\", \"steps\": 2, \"elapsed_ms\": 7}}\n{\"agent_id\": \"v5-agent-002\", \"name\": \"timeout\", \"status\": \"timeout\", \"task\": \"超时测试：调用慢工具\", \"result\": {\"id\": \"v5-agent-002\", \"status\": \"timeout\", \"summary\": \"子代理超时（0.35s 未完成）；已标记 timeout 并投递收件箱，不会静默丢失\", \"steps\": 1, \"elapsed_ms\": 357}}\n请根据这些结果继续当前任务；如果全部子代理都已结束，请向用户汇总。"
+      }
+    },
+    {
+      "seq": 25,
+      "ts": "2027-01-01T04:58:03.799Z",
+      "type": "llm.request",
+      "data": {
+        "round": 3,
+        "message_count": 8,
+        "tools": [
+          "echo",
+          "spawn_agent",
+          "wait_agent",
+          "cancel_agent",
+          "list_agents"
+        ],
+        "model": "mock-main",
+        "web_search": false,
+        "skills": [],
+        "system_chars": 31,
+        "skill_index_chars": 0
+      }
+    },
+    {
+      "seq": 26,
+      "ts": "2027-01-01T04:58:03.799Z",
+      "type": "llm.response",
+      "data": {
+        "round": 3,
+        "content": "V5 汇总：嵌套被拒、超时、超步都返回了明确状态。",
+        "tool_calls": [],
+        "finish_reason": "stop",
+        "usage": {},
+        "annotations": [],
+        "web_search_count": 0
+      }
+    },
+    {
+      "seq": 27,
+      "ts": "2027-01-01T04:58:03.799Z",
+      "type": "assistant.message",
+      "data": {
+        "content": "V5 汇总：嵌套被拒、超时、超步都返回了明确状态。",
+        "rounds": 3,
+        "tool_calls": 3,
+        "skills": []
+      }
+    }
+  ],
+  "agents": [
+    {
+      "id": "v5-agent-001",
+      "name": "nested",
+      "task": "嵌套尝试：尝试再派发一个子代理",
+      "depth": 1,
+      "parent_id": null,
+      "status": "completed",
+      "steps": 2,
+      "max_steps": 4,
+      "timeout": 6.0,
+      "model": null,
+      "created_at": "2027-01-01T04:58:03.441Z",
+      "started_at": "2027-01-01T04:58:03.441Z",
+      "finished_at": "2027-01-01T04:58:03.448Z",
+      "elapsed_ms": 8,
+      "delivered": true,
+      "result": {
+        "id": "v5-agent-001",
+        "status": "completed",
+        "summary": "已收到 depth_exceeded 拒绝，改为直接作答。",
+        "steps": 2,
+        "elapsed_ms": 8
+      },
+      "error": null
+    },
+    {
+      "id": "v5-agent-002",
+      "name": "timeout",
+      "task": "超时测试：调用慢工具",
+      "depth": 1,
+      "parent_id": null,
+      "status": "timeout",
+      "steps": 1,
+      "max_steps": 3,
+      "timeout": 0.35,
+      "model": null,
+      "created_at": "2027-01-01T04:58:03.441Z",
+      "started_at": "2027-01-01T04:58:03.441Z",
+      "finished_at": "2027-01-01T04:58:03.798Z",
+      "elapsed_ms": 357,
+      "delivered": true,
+      "result": {
+        "id": "v5-agent-002",
+        "status": "timeout",
+        "summary": "子代理超时（0.35s 未完成）；已标记 timeout 并投递收件箱，不会静默丢失",
+        "steps": 1,
+        "elapsed_ms": 357
+      },
+      "error": "timeout"
+    },
+    {
+      "id": "v5-agent-003",
+      "name": "exceeded",
+      "task": "步数测试：不停调用 echo",
+      "depth": 1,
+      "parent_id": null,
+      "status": "exceeded",
+      "steps": 2,
+      "max_steps": 2,
+      "timeout": 6.0,
+      "model": null,
+      "created_at": "2027-01-01T04:58:03.442Z",
+      "started_at": "2027-01-01T04:58:03.442Z",
+      "finished_at": "2027-01-01T04:58:03.449Z",
+      "elapsed_ms": 7,
+      "delivered": true,
+      "result": {
+        "id": "v5-agent-003",
+        "status": "exceeded",
+        "summary": "子代理达到 max_steps=2 仍未自然结束；已保留其最后输出：(达到最大工具调用轮次 2，仍未得到最终回答。可以缩小问题范围，或提高 HARNESS_MAX_ROUNDS / max_rounds 后重试)",
+        "steps": 2,
+        "elapsed_ms": 7
+      },
+      "error": "max_steps_exceeded"
+    }
+  ],
+  "main_messages": [
+    {
+      "role": "system",
+      "content": "你是主代理；需要并行子任务时用 spawn_agent 派发。"
+    },
+    {
+      "role": "user",
+      "content": "测试深度与预算"
+    },
+    {
+      "role": "assistant",
+      "content": null,
+      "tool_calls": [
+        {
+          "id": "spawn-1",
+          "type": "function",
+          "function": {
+            "name": "spawn_agent",
+            "arguments": "{\"task\": \"嵌套尝试：尝试再派发一个子代理\", \"name\": \"nested\", \"max_steps\": 4, \"timeout\": 6.0}"
+          }
+        },
+        {
+          "id": "spawn-2",
+          "type": "function",
+          "function": {
+            "name": "spawn_agent",
+            "arguments": "{\"task\": \"超时测试：调用慢工具\", \"name\": \"timeout\", \"max_steps\": 3, \"timeout\": 0.35}"
+          }
+        },
+        {
+          "id": "spawn-3",
+          "type": "function",
+          "function": {
+            "name": "spawn_agent",
+            "arguments": "{\"task\": \"步数测试：不停调用 echo\", \"name\": \"exceeded\", \"max_steps\": 2, \"timeout\": 6.0}"
+          }
+        }
+      ]
+    },
+    {
+      "role": "tool",
+      "tool_call_id": "spawn-1",
+      "content": "{\"ok\": true, \"agent_id\": \"v5-agent-001\", \"name\": \"nested\", \"status\": \"running\", \"depth\": 1, \"max_steps\": 4, \"timeout\": 6.0, \"message\": \"已派发；不要等待结果，继续做别的事，完成通知会在后续轮次自动注入\"}"
+    },
+    {
+      "role": "tool",
+      "tool_call_id": "spawn-2",
+      "content": "{\"ok\": true, \"agent_id\": \"v5-agent-002\", \"name\": \"timeout\", \"status\": \"running\", \"depth\": 1, \"max_steps\": 3, \"timeout\": 0.35, \"message\": \"已派发；不要等待结果，继续做别的事，完成通知会在后续轮次自动注入\"}"
+    },
+    {
+      "role": "tool",
+      "tool_call_id": "spawn-3",
+      "content": "{\"ok\": true, \"agent_id\": \"v5-agent-003\", \"name\": \"exceeded\", \"status\": \"running\", \"depth\": 1, \"max_steps\": 2, \"timeout\": 6.0, \"message\": \"已派发；不要等待结果，继续做别的事，完成通知会在后续轮次自动注入\"}"
+    },
+    {
+      "role": "assistant",
+      "content": "等待三个预算/深度测试子代理结束。"
+    },
+    {
+      "role": "user",
+      "content": "[子代理完成通知]\n有 3 个子代理结束。以下是 Harness 注入的结构化结果（子代理的中间工具调用与工具结果没有进入主上下文）：\n{\"agent_id\": \"v5-agent-001\", \"name\": \"nested\", \"status\": \"completed\", \"task\": \"嵌套尝试：尝试再派发一个子代理\", \"result\": {\"id\": \"v5-agent-001\", \"status\": \"completed\", \"summary\": \"已收到 depth_exceeded 拒绝，改为直接作答。\", \"steps\": 2, \"elapsed_ms\": 8}}\n{\"agent_id\": \"v5-agent-003\", \"name\": \"exceeded\", \"status\": \"exceeded\", \"task\": \"步数测试：不停调用 echo\", \"result\": {\"id\": \"v5-agent-003\", \"status\": \"exceeded\", \"summary\": \"子代理达到 max_steps=2 仍未自然结束；已保留其最后输出：(达到最大工具调用轮次 2，仍未得到最终回答。可以缩小问题范围，或提高 HARNESS_MAX_ROUNDS / max_rounds 后重试)\", \"steps\": 2, \"elapsed_ms\": 7}}\n{\"agent_id\": \"v5-agent-002\", \"name\": \"timeout\", \"status\": \"timeout\", \"task\": \"超时测试：调用慢工具\", \"result\": {\"id\": \"v5-agent-002\", \"status\": \"timeout\", \"summary\": \"子代理超时（0.35s 未完成）；已标记 timeout 并投递收件箱，不会静默丢失\", \"steps\": 1, \"elapsed_ms\": 357}}\n请根据这些结果继续当前任务；如果全部子代理都已结束，请向用户汇总。"
+    },
+    {
+      "role": "assistant",
+      "content": "V5 汇总：嵌套被拒、超时、超步都返回了明确状态。"
+    }
+  ],
+  "outbox_files": [
+    "v5-agent-001.jsonl",
+    "v5-agent-002.jsonl",
+    "v5-agent-003.jsonl"
+  ],
+  "scenario": "S3",
+  "name": "V5 深度与预算（含故意超时/超步）+ V7 超时",
+  "passed": true,
+  "covers": [
+    "V5",
+    "V7"
+  ],
+  "checks": {
+    "V5_child_registry_excludes_spawn_agent": true,
+    "V5_child_registry_excludes_orchestration_tools": true,
+    "V5_forced_nested_call_denied_structured": true,
+    "V5_manager_rejects_depth_plus_one": true,
+    "V5_timeout_terminal_not_lost": true,
+    "V5_timeout_fast (<1500ms)": true,
+    "V5_max_steps_exceeded": true,
+    "V5_all_three_delivered_once": true,
+    "V5_nested_child_completed_after_denial": true,
+    "final_answer_present": true
+  },
+  "metrics": {
+    "wall_ms": 359.0,
+    "statuses": {
+      "v5-agent-001": "completed",
+      "v5-agent-002": "timeout",
+      "v5-agent-003": "exceeded"
+    },
+    "steps": {
+      "v5-agent-001": 2,
+      "v5-agent-002": 1,
+      "v5-agent-003": 2
+    },
+    "elapsed_ms": {
+      "v5-agent-001": 8,
+      "v5-agent-002": 357,
+      "v5-agent-003": 7
+    },
+    "timeout_result": {
+      "id": "v5-agent-002",
+      "status": "timeout",
+      "summary": "子代理超时（0.35s 未完成）；已标记 timeout 并投递收件箱，不会静默丢失",
+      "steps": 1,
+      "elapsed_ms": 357
+    },
+    "exceeded_result": {
+      "id": "v5-agent-003",
+      "status": "exceeded",
+      "summary": "子代理达到 max_steps=2 仍未自然结束；已保留其最后输出：(达到最大工具调用轮次 2，仍未得到最终回答。可以缩小问题范围，或提高 HARNESS_MAX_ROUNDS / max_rounds 后重试)",
+      "steps": 2,
+      "elapsed_ms": 7
+    },
+    "nested_result": {
+      "id": "v5-agent-001",
+      "status": "completed",
+      "summary": "已收到 depth_exceeded 拒绝，改为直接作答。",
+      "steps": 2,
+      "elapsed_ms": 8
+    },
+    "direct_reject": {
+      "ok": false,
+      "error": {
+        "code": "depth_exceeded",
+        "message": "子代理不能再派发子代理：请求 depth=2，max_depth=1"
+      },
+      "depth": 2,
+      "max_depth": 1
+    },
+    "child_registries": [
+      [
+        "sleep_tool",
+        "echo"
+      ],
+      [
+        "sleep_tool",
+        "echo"
+      ],
+      [
+        "sleep_tool",
+        "echo"
+      ]
+    ],
+    "delivered_ids": [
+      "v5-agent-001",
+      "v5-agent-002",
+      "v5-agent-003"
+    ]
+  }
+}
