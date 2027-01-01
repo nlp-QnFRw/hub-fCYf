@@ -1,0 +1,817 @@
+{
+  "events": [
+    {
+      "seq": 1,
+      "ts": "2027-01-01T04:58:05.863Z",
+      "type": "llm.request",
+      "data": {
+        "round": 1,
+        "message_count": 2,
+        "tools": [
+          "echo",
+          "spawn_agent",
+          "wait_agent",
+          "cancel_agent",
+          "list_agents"
+        ],
+        "model": "mock-main",
+        "web_search": false,
+        "skills": [],
+        "system_chars": 31,
+        "skill_index_chars": 0
+      }
+    },
+    {
+      "seq": 2,
+      "ts": "2027-01-01T04:58:05.863Z",
+      "type": "llm.response",
+      "data": {
+        "round": 1,
+        "content": "",
+        "tool_calls": [
+          {
+            "id": "spawn-1",
+            "name": "spawn_agent",
+            "arguments": {
+              "task": "工具报错恢复：先调用会失败的工具再总结",
+              "name": "tool_error",
+              "max_steps": 4
+            },
+            "arguments_raw": "{\"task\": \"工具报错恢复：先调用会失败的工具再总结\", \"name\": \"tool_error\", \"max_steps\": 4}",
+            "parse_error": null
+          },
+          {
+            "id": "spawn-2",
+            "name": "spawn_agent",
+            "arguments": {
+              "task": "崩溃测试：模型调用直接异常",
+              "name": "crash",
+              "max_steps": 4
+            },
+            "arguments_raw": "{\"task\": \"崩溃测试：模型调用直接异常\", \"name\": \"crash\", \"max_steps\": 4}",
+            "parse_error": null
+          },
+          {
+            "id": "spawn-3",
+            "name": "spawn_agent",
+            "arguments": {
+              "task": "Hook 校验：先传非法 D 再传合法 B",
+              "name": "hook",
+              "max_steps": 4
+            },
+            "arguments_raw": "{\"task\": \"Hook 校验：先传非法 D 再传合法 B\", \"name\": \"hook\", \"max_steps\": 4}",
+            "parse_error": null
+          }
+        ],
+        "finish_reason": "tool_calls",
+        "usage": {},
+        "annotations": [],
+        "web_search_count": 0
+      }
+    },
+    {
+      "seq": 3,
+      "ts": "2027-01-01T04:58:05.863Z",
+      "type": "tool.call",
+      "data": {
+        "round": 1,
+        "id": "spawn-1",
+        "name": "spawn_agent",
+        "arguments": {
+          "task": "工具报错恢复：先调用会失败的工具再总结",
+          "name": "tool_error",
+          "max_steps": 4
+        },
+        "parse_error": null
+      }
+    },
+    {
+      "seq": 4,
+      "ts": "2027-01-01T04:58:05.863Z",
+      "type": "subagent.spawned",
+      "data": {
+        "agent_id": "v7-agent-001",
+        "name": "tool_error",
+        "depth": 1,
+        "max_steps": 4,
+        "timeout": 10.0,
+        "model": null,
+        "task_preview": "工具报错恢复：先调用会失败的工具再总结"
+      }
+    },
+    {
+      "seq": 5,
+      "ts": "2027-01-01T04:58:05.864Z",
+      "type": "subagent.started",
+      "data": {
+        "agent_id": "v7-agent-001",
+        "name": "tool_error",
+        "depth": 1,
+        "max_steps": 4,
+        "timeout": 10.0,
+        "active": 1,
+        "queued": 0
+      }
+    },
+    {
+      "seq": 6,
+      "ts": "2027-01-01T04:58:05.864Z",
+      "type": "tool.result",
+      "data": {
+        "round": 1,
+        "id": "spawn-1",
+        "name": "spawn_agent",
+        "ok": true,
+        "content": "{\"ok\": true, \"agent_id\": \"v7-agent-001\", \"name\": \"tool_error\", \"status\": \"running\", \"depth\": 1, \"max_steps\": 4, \"timeout\": 10.0, \"message\": \"已派发；不要等待结果，继续做别的事，完成通知会在后续轮次自动注入\"}",
+        "metadata": {
+          "ok": true,
+          "agent_id": "v7-agent-001",
+          "name": "tool_error",
+          "status": "running",
+          "depth": 1,
+          "max_steps": 4,
+          "timeout": 10.0,
+          "message": "已派发；不要等待结果，继续做别的事，完成通知会在后续轮次自动注入"
+        },
+        "error": null
+      }
+    },
+    {
+      "seq": 7,
+      "ts": "2027-01-01T04:58:05.864Z",
+      "type": "tool.call",
+      "data": {
+        "round": 1,
+        "id": "spawn-2",
+        "name": "spawn_agent",
+        "arguments": {
+          "task": "崩溃测试：模型调用直接异常",
+          "name": "crash",
+          "max_steps": 4
+        },
+        "parse_error": null
+      }
+    },
+    {
+      "seq": 8,
+      "ts": "2027-01-01T04:58:05.864Z",
+      "type": "subagent.spawned",
+      "data": {
+        "agent_id": "v7-agent-002",
+        "name": "crash",
+        "depth": 1,
+        "max_steps": 4,
+        "timeout": 10.0,
+        "model": null,
+        "task_preview": "崩溃测试：模型调用直接异常"
+      }
+    },
+    {
+      "seq": 9,
+      "ts": "2027-01-01T04:58:05.864Z",
+      "type": "subagent.started",
+      "data": {
+        "agent_id": "v7-agent-002",
+        "name": "crash",
+        "depth": 1,
+        "max_steps": 4,
+        "timeout": 10.0,
+        "active": 2,
+        "queued": 0
+      }
+    },
+    {
+      "seq": 10,
+      "ts": "2027-01-01T04:58:05.864Z",
+      "type": "tool.result",
+      "data": {
+        "round": 1,
+        "id": "spawn-2",
+        "name": "spawn_agent",
+        "ok": true,
+        "content": "{\"ok\": true, \"agent_id\": \"v7-agent-002\", \"name\": \"crash\", \"status\": \"running\", \"depth\": 1, \"max_steps\": 4, \"timeout\": 10.0, \"message\": \"已派发；不要等待结果，继续做别的事，完成通知会在后续轮次自动注入\"}",
+        "metadata": {
+          "ok": true,
+          "agent_id": "v7-agent-002",
+          "name": "crash",
+          "status": "running",
+          "depth": 1,
+          "max_steps": 4,
+          "timeout": 10.0,
+          "message": "已派发；不要等待结果，继续做别的事，完成通知会在后续轮次自动注入"
+        },
+        "error": null
+      }
+    },
+    {
+      "seq": 11,
+      "ts": "2027-01-01T04:58:05.864Z",
+      "type": "tool.call",
+      "data": {
+        "round": 1,
+        "id": "spawn-3",
+        "name": "spawn_agent",
+        "arguments": {
+          "task": "Hook 校验：先传非法 D 再传合法 B",
+          "name": "hook",
+          "max_steps": 4
+        },
+        "parse_error": null
+      }
+    },
+    {
+      "seq": 12,
+      "ts": "2027-01-01T04:58:05.865Z",
+      "type": "subagent.spawned",
+      "data": {
+        "agent_id": "v7-agent-003",
+        "name": "hook",
+        "depth": 1,
+        "max_steps": 4,
+        "timeout": 10.0,
+        "model": null,
+        "task_preview": "Hook 校验：先传非法 D 再传合法 B"
+      }
+    },
+    {
+      "seq": 13,
+      "ts": "2027-01-01T04:58:05.865Z",
+      "type": "subagent.started",
+      "data": {
+        "agent_id": "v7-agent-003",
+        "name": "hook",
+        "depth": 1,
+        "max_steps": 4,
+        "timeout": 10.0,
+        "active": 3,
+        "queued": 0
+      }
+    },
+    {
+      "seq": 14,
+      "ts": "2027-01-01T04:58:05.865Z",
+      "type": "tool.result",
+      "data": {
+        "round": 1,
+        "id": "spawn-3",
+        "name": "spawn_agent",
+        "ok": true,
+        "content": "{\"ok\": true, \"agent_id\": \"v7-agent-003\", \"name\": \"hook\", \"status\": \"running\", \"depth\": 1, \"max_steps\": 4, \"timeout\": 10.0, \"message\": \"已派发；不要等待结果，继续做别的事，完成通知会在后续轮次自动注入\"}",
+        "metadata": {
+          "ok": true,
+          "agent_id": "v7-agent-003",
+          "name": "hook",
+          "status": "running",
+          "depth": 1,
+          "max_steps": 4,
+          "timeout": 10.0,
+          "message": "已派发；不要等待结果，继续做别的事，完成通知会在后续轮次自动注入"
+        },
+        "error": null
+      }
+    },
+    {
+      "seq": 15,
+      "ts": "2027-01-01T04:58:05.865Z",
+      "type": "llm.request",
+      "data": {
+        "round": 2,
+        "message_count": 6,
+        "tools": [
+          "echo",
+          "spawn_agent",
+          "wait_agent",
+          "cancel_agent",
+          "list_agents"
+        ],
+        "model": "mock-main",
+        "web_search": false,
+        "skills": [],
+        "system_chars": 31,
+        "skill_index_chars": 0
+      }
+    },
+    {
+      "seq": 16,
+      "ts": "2027-01-01T04:58:05.865Z",
+      "type": "llm.response",
+      "data": {
+        "round": 2,
+        "content": "",
+        "tool_calls": [
+          {
+            "id": "progress-1",
+            "name": "echo",
+            "arguments": {
+              "text": "main-progress"
+            },
+            "arguments_raw": "{\"text\": \"main-progress\"}",
+            "parse_error": null
+          }
+        ],
+        "finish_reason": "tool_calls",
+        "usage": {},
+        "annotations": [],
+        "web_search_count": 0
+      }
+    },
+    {
+      "seq": 17,
+      "ts": "2027-01-01T04:58:05.865Z",
+      "type": "tool.call",
+      "data": {
+        "round": 2,
+        "id": "progress-1",
+        "name": "echo",
+        "arguments": {
+          "text": "main-progress"
+        },
+        "parse_error": null
+      }
+    },
+    {
+      "seq": 18,
+      "ts": "2027-01-01T04:58:05.865Z",
+      "type": "tool.result",
+      "data": {
+        "round": 2,
+        "id": "progress-1",
+        "name": "echo",
+        "ok": true,
+        "content": "echo:main-progress",
+        "metadata": {},
+        "error": null
+      }
+    },
+    {
+      "seq": 19,
+      "ts": "2027-01-01T04:58:05.865Z",
+      "type": "llm.request",
+      "data": {
+        "round": 3,
+        "message_count": 8,
+        "tools": [
+          "echo",
+          "spawn_agent",
+          "wait_agent",
+          "cancel_agent",
+          "list_agents"
+        ],
+        "model": "mock-main",
+        "web_search": false,
+        "skills": [],
+        "system_chars": 31,
+        "skill_index_chars": 0
+      }
+    },
+    {
+      "seq": 20,
+      "ts": "2027-01-01T04:58:05.865Z",
+      "type": "llm.response",
+      "data": {
+        "round": 3,
+        "content": "容错汇总：工具错误已恢复、LLM 崩溃→failed、Hook 拦截 D 放行 B。",
+        "tool_calls": [],
+        "finish_reason": "stop",
+        "usage": {},
+        "annotations": [],
+        "web_search_count": 0
+      }
+    },
+    {
+      "seq": 21,
+      "ts": "2027-01-01T04:58:05.865Z",
+      "type": "subagent.wait",
+      "data": {
+        "round": 3,
+        "active": [
+          "v7-agent-001",
+          "v7-agent-002",
+          "v7-agent-003"
+        ],
+        "reason": "main_final_deferred_until_subagents_done"
+      }
+    },
+    {
+      "seq": 22,
+      "ts": "2027-01-01T04:58:05.866Z",
+      "type": "subagent.failed",
+      "data": {
+        "agent_id": "v7-agent-002",
+        "name": "crash",
+        "status": "failed",
+        "depth": 1,
+        "steps": 1,
+        "elapsed_ms": 3,
+        "result": {
+          "id": "v7-agent-002",
+          "status": "failed",
+          "summary": "子代理执行异常: RuntimeError: mock LLM 崩溃（V7 故意异常）",
+          "steps": 1,
+          "elapsed_ms": 3
+        }
+      }
+    },
+    {
+      "seq": 23,
+      "ts": "2027-01-01T04:58:05.870Z",
+      "type": "subagent.completed",
+      "data": {
+        "agent_id": "v7-agent-001",
+        "name": "tool_error",
+        "status": "completed",
+        "depth": 1,
+        "steps": 2,
+        "elapsed_ms": 7,
+        "result": {
+          "id": "v7-agent-001",
+          "status": "completed",
+          "summary": "已捕获工具错误并继续完成总结。",
+          "steps": 2,
+          "elapsed_ms": 7
+        }
+      }
+    },
+    {
+      "seq": 24,
+      "ts": "2027-01-01T04:58:05.872Z",
+      "type": "subagent.completed",
+      "data": {
+        "agent_id": "v7-agent-003",
+        "name": "hook",
+        "status": "completed",
+        "depth": 1,
+        "steps": 3,
+        "elapsed_ms": 7,
+        "result": {
+          "id": "v7-agent-003",
+          "status": "completed",
+          "summary": "Hook 已拦截 D，B 通过。",
+          "steps": 3,
+          "elapsed_ms": 7
+        }
+      }
+    },
+    {
+      "seq": 25,
+      "ts": "2027-01-01T04:58:05.872Z",
+      "type": "subagent.delivered",
+      "data": {
+        "agent_id": "v7-agent-002",
+        "name": "crash",
+        "status": "failed",
+        "result": {
+          "id": "v7-agent-002",
+          "status": "failed",
+          "summary": "子代理执行异常: RuntimeError: mock LLM 崩溃（V7 故意异常）",
+          "steps": 1,
+          "elapsed_ms": 3
+        }
+      }
+    },
+    {
+      "seq": 26,
+      "ts": "2027-01-01T04:58:05.872Z",
+      "type": "subagent.delivered",
+      "data": {
+        "agent_id": "v7-agent-001",
+        "name": "tool_error",
+        "status": "completed",
+        "result": {
+          "id": "v7-agent-001",
+          "status": "completed",
+          "summary": "已捕获工具错误并继续完成总结。",
+          "steps": 2,
+          "elapsed_ms": 7
+        }
+      }
+    },
+    {
+      "seq": 27,
+      "ts": "2027-01-01T04:58:05.872Z",
+      "type": "subagent.delivered",
+      "data": {
+        "agent_id": "v7-agent-003",
+        "name": "hook",
+        "status": "completed",
+        "result": {
+          "id": "v7-agent-003",
+          "status": "completed",
+          "summary": "Hook 已拦截 D，B 通过。",
+          "steps": 3,
+          "elapsed_ms": 7
+        }
+      }
+    },
+    {
+      "seq": 28,
+      "ts": "2027-01-01T04:58:05.872Z",
+      "type": "subagent.injected",
+      "data": {
+        "round": 4,
+        "count": 3,
+        "agent_ids": [
+          "v7-agent-002",
+          "v7-agent-001",
+          "v7-agent-003"
+        ],
+        "statuses": [
+          "failed",
+          "completed",
+          "completed"
+        ],
+        "content": "[子代理完成通知]\n有 3 个子代理结束。以下是 Harness 注入的结构化结果（子代理的中间工具调用与工具结果没有进入主上下文）：\n{\"agent_id\": \"v7-agent-002\", \"name\": \"crash\", \"status\": \"failed\", \"task\": \"崩溃测试：模型调用直接异常\", \"result\": {\"id\": \"v7-agent-002\", \"status\": \"failed\", \"summary\": \"子代理执行异常: RuntimeError: mock LLM 崩溃（V7 故意异常）\", \"steps\": 1, \"elapsed_ms\": 3}}\n{\"agent_id\": \"v7-agent-001\", \"name\": \"tool_error\", \"status\": \"completed\", \"task\": \"工具报错恢复：先调用会失败的工具再总结\", \"result\": {\"id\": \"v7-agent-001\", \"status\": \"completed\", \"summary\": \"已捕获工具错误并继续完成总结。\", \"steps\": 2, \"elapsed_ms\": 7}}\n{\"agent_id\": \"v7-agent-003\", \"name\": \"hook\", \"status\": \"completed\", \"task\": \"Hook 校验：先传非法 D 再传合法 B\", \"result\": {\"id\": \"v7-agent-003\", \"status\": \"completed\", \"summary\": \"Hook 已拦截 D，B 通过。\", \"steps\": 3, \"elapsed_ms\": 7}}\n请根据这些结果继续当前任务；如果全部子代理都已结束，请向用户汇总。"
+      }
+    },
+    {
+      "seq": 29,
+      "ts": "2027-01-01T04:58:05.872Z",
+      "type": "llm.request",
+      "data": {
+        "round": 4,
+        "message_count": 10,
+        "tools": [
+          "echo",
+          "spawn_agent",
+          "wait_agent",
+          "cancel_agent",
+          "list_agents"
+        ],
+        "model": "mock-main",
+        "web_search": false,
+        "skills": [],
+        "system_chars": 31,
+        "skill_index_chars": 0
+      }
+    },
+    {
+      "seq": 30,
+      "ts": "2027-01-01T04:58:05.872Z",
+      "type": "llm.response",
+      "data": {
+        "round": 4,
+        "content": "容错汇总（补充）：全部终态已确认。",
+        "tool_calls": [],
+        "finish_reason": "stop",
+        "usage": {},
+        "annotations": [],
+        "web_search_count": 0
+      }
+    },
+    {
+      "seq": 31,
+      "ts": "2027-01-01T04:58:05.872Z",
+      "type": "assistant.message",
+      "data": {
+        "content": "容错汇总（补充）：全部终态已确认。",
+        "rounds": 4,
+        "tool_calls": 4,
+        "skills": []
+      }
+    }
+  ],
+  "agents": [
+    {
+      "id": "v7-agent-001",
+      "name": "tool_error",
+      "task": "工具报错恢复：先调用会失败的工具再总结",
+      "depth": 1,
+      "parent_id": null,
+      "status": "completed",
+      "steps": 2,
+      "max_steps": 4,
+      "timeout": 10.0,
+      "model": null,
+      "created_at": "2027-01-01T04:58:05.863Z",
+      "started_at": "2027-01-01T04:58:05.863Z",
+      "finished_at": "2027-01-01T04:58:05.870Z",
+      "elapsed_ms": 7,
+      "delivered": true,
+      "result": {
+        "id": "v7-agent-001",
+        "status": "completed",
+        "summary": "已捕获工具错误并继续完成总结。",
+        "steps": 2,
+        "elapsed_ms": 7
+      },
+      "error": null
+    },
+    {
+      "id": "v7-agent-002",
+      "name": "crash",
+      "task": "崩溃测试：模型调用直接异常",
+      "depth": 1,
+      "parent_id": null,
+      "status": "failed",
+      "steps": 1,
+      "max_steps": 4,
+      "timeout": 10.0,
+      "model": null,
+      "created_at": "2027-01-01T04:58:05.864Z",
+      "started_at": "2027-01-01T04:58:05.864Z",
+      "finished_at": "2027-01-01T04:58:05.866Z",
+      "elapsed_ms": 3,
+      "delivered": true,
+      "result": {
+        "id": "v7-agent-002",
+        "status": "failed",
+        "summary": "子代理执行异常: RuntimeError: mock LLM 崩溃（V7 故意异常）",
+        "steps": 1,
+        "elapsed_ms": 3
+      },
+      "error": "RuntimeError: mock LLM 崩溃（V7 故意异常）"
+    },
+    {
+      "id": "v7-agent-003",
+      "name": "hook",
+      "task": "Hook 校验：先传非法 D 再传合法 B",
+      "depth": 1,
+      "parent_id": null,
+      "status": "completed",
+      "steps": 3,
+      "max_steps": 4,
+      "timeout": 10.0,
+      "model": null,
+      "created_at": "2027-01-01T04:58:05.864Z",
+      "started_at": "2027-01-01T04:58:05.865Z",
+      "finished_at": "2027-01-01T04:58:05.872Z",
+      "elapsed_ms": 7,
+      "delivered": true,
+      "result": {
+        "id": "v7-agent-003",
+        "status": "completed",
+        "summary": "Hook 已拦截 D，B 通过。",
+        "steps": 3,
+        "elapsed_ms": 7
+      },
+      "error": null
+    }
+  ],
+  "main_messages": [
+    {
+      "role": "system",
+      "content": "你是主代理；需要并行子任务时用 spawn_agent 派发。"
+    },
+    {
+      "role": "user",
+      "content": "测试容错与 Hook"
+    },
+    {
+      "role": "assistant",
+      "content": null,
+      "tool_calls": [
+        {
+          "id": "spawn-1",
+          "type": "function",
+          "function": {
+            "name": "spawn_agent",
+            "arguments": "{\"task\": \"工具报错恢复：先调用会失败的工具再总结\", \"name\": \"tool_error\", \"max_steps\": 4}"
+          }
+        },
+        {
+          "id": "spawn-2",
+          "type": "function",
+          "function": {
+            "name": "spawn_agent",
+            "arguments": "{\"task\": \"崩溃测试：模型调用直接异常\", \"name\": \"crash\", \"max_steps\": 4}"
+          }
+        },
+        {
+          "id": "spawn-3",
+          "type": "function",
+          "function": {
+            "name": "spawn_agent",
+            "arguments": "{\"task\": \"Hook 校验：先传非法 D 再传合法 B\", \"name\": \"hook\", \"max_steps\": 4}"
+          }
+        }
+      ]
+    },
+    {
+      "role": "tool",
+      "tool_call_id": "spawn-1",
+      "content": "{\"ok\": true, \"agent_id\": \"v7-agent-001\", \"name\": \"tool_error\", \"status\": \"running\", \"depth\": 1, \"max_steps\": 4, \"timeout\": 10.0, \"message\": \"已派发；不要等待结果，继续做别的事，完成通知会在后续轮次自动注入\"}"
+    },
+    {
+      "role": "tool",
+      "tool_call_id": "spawn-2",
+      "content": "{\"ok\": true, \"agent_id\": \"v7-agent-002\", \"name\": \"crash\", \"status\": \"running\", \"depth\": 1, \"max_steps\": 4, \"timeout\": 10.0, \"message\": \"已派发；不要等待结果，继续做别的事，完成通知会在后续轮次自动注入\"}"
+    },
+    {
+      "role": "tool",
+      "tool_call_id": "spawn-3",
+      "content": "{\"ok\": true, \"agent_id\": \"v7-agent-003\", \"name\": \"hook\", \"status\": \"running\", \"depth\": 1, \"max_steps\": 4, \"timeout\": 10.0, \"message\": \"已派发；不要等待结果，继续做别的事，完成通知会在后续轮次自动注入\"}"
+    },
+    {
+      "role": "assistant",
+      "content": null,
+      "tool_calls": [
+        {
+          "id": "progress-1",
+          "type": "function",
+          "function": {
+            "name": "echo",
+            "arguments": "{\"text\": \"main-progress\"}"
+          }
+        }
+      ]
+    },
+    {
+      "role": "tool",
+      "tool_call_id": "progress-1",
+      "content": "echo:main-progress"
+    },
+    {
+      "role": "assistant",
+      "content": "容错汇总：工具错误已恢复、LLM 崩溃→failed、Hook 拦截 D 放行 B。"
+    },
+    {
+      "role": "user",
+      "content": "[子代理完成通知]\n有 3 个子代理结束。以下是 Harness 注入的结构化结果（子代理的中间工具调用与工具结果没有进入主上下文）：\n{\"agent_id\": \"v7-agent-002\", \"name\": \"crash\", \"status\": \"failed\", \"task\": \"崩溃测试：模型调用直接异常\", \"result\": {\"id\": \"v7-agent-002\", \"status\": \"failed\", \"summary\": \"子代理执行异常: RuntimeError: mock LLM 崩溃（V7 故意异常）\", \"steps\": 1, \"elapsed_ms\": 3}}\n{\"agent_id\": \"v7-agent-001\", \"name\": \"tool_error\", \"status\": \"completed\", \"task\": \"工具报错恢复：先调用会失败的工具再总结\", \"result\": {\"id\": \"v7-agent-001\", \"status\": \"completed\", \"summary\": \"已捕获工具错误并继续完成总结。\", \"steps\": 2, \"elapsed_ms\": 7}}\n{\"agent_id\": \"v7-agent-003\", \"name\": \"hook\", \"status\": \"completed\", \"task\": \"Hook 校验：先传非法 D 再传合法 B\", \"result\": {\"id\": \"v7-agent-003\", \"status\": \"completed\", \"summary\": \"Hook 已拦截 D，B 通过。\", \"steps\": 3, \"elapsed_ms\": 7}}\n请根据这些结果继续当前任务；如果全部子代理都已结束，请向用户汇总。"
+    },
+    {
+      "role": "assistant",
+      "content": "容错汇总（补充）：全部终态已确认。"
+    }
+  ],
+  "outbox_files": [
+    "v7-agent-001.jsonl",
+    "v7-agent-002.jsonl",
+    "v7-agent-003.jsonl"
+  ],
+  "scenario": "S5",
+  "name": "V7 容错（工具报错/LLM 崩溃）+ Hook 加分项",
+  "passed": true,
+  "covers": [
+    "V7"
+  ],
+  "checks": {
+    "V7_tool_exception_kept_child_alive": true,
+    "V7_llm_crash_becomes_failed_not_hang": true,
+    "V7_failed_result_delivered": true,
+    "V7_main_completes_despite_child_failures": true,
+    "V7_wall_clock_under_3s": true,
+    "bonus_hook_blocks_invalid_D": true,
+    "bonus_hook_returns_structured_error": true,
+    "bonus_hook_allows_valid_B": true,
+    "bonus_hook_child_completed": true,
+    "all_three_delivered_once": true
+  },
+  "metrics": {
+    "wall_ms": 15.0,
+    "statuses": {
+      "v7-agent-001": "completed",
+      "v7-agent-002": "failed",
+      "v7-agent-003": "completed"
+    },
+    "elapsed_ms": {
+      "v7-agent-001": 7,
+      "v7-agent-002": 3,
+      "v7-agent-003": 7
+    },
+    "results": {
+      "v7-agent-001": {
+        "id": "v7-agent-001",
+        "status": "completed",
+        "summary": "已捕获工具错误并继续完成总结。",
+        "steps": 2,
+        "elapsed_ms": 7
+      },
+      "v7-agent-002": {
+        "id": "v7-agent-002",
+        "status": "failed",
+        "summary": "子代理执行异常: RuntimeError: mock LLM 崩溃（V7 故意异常）",
+        "steps": 1,
+        "elapsed_ms": 3
+      },
+      "v7-agent-003": {
+        "id": "v7-agent-003",
+        "status": "completed",
+        "summary": "Hook 已拦截 D，B 通过。",
+        "steps": 3,
+        "elapsed_ms": 7
+      }
+    },
+    "hook_blocked_count": 1,
+    "hook_blocked_events": [
+      {
+        "ts": "2027-01-01T04:58:05.868Z",
+        "agent_id": "v7-agent-003",
+        "type": "hook.blocked",
+        "data": {
+          "round": 1,
+          "id": "hook-1",
+          "name": "classify_item",
+          "arguments": {
+            "level": "D"
+          },
+          "reason": "参数 level 只允许 A/B/C，收到 'D'；本次 classify_item 调用未执行，请修正参数后重试"
+        }
+      }
+    ],
+    "hook_classify_results_ok": 1,
+    "child_crash_outbox_event_types": [
+      "subagent.child.start",
+      "llm.request"
+    ]
+  }
+}

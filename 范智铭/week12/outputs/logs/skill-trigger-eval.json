@@ -1,0 +1,212 @@
+{
+  "metric": "daily_news 触发词规则匹配",
+  "dataset": {
+    "positive": 12,
+    "negative": 12,
+    "total": 24,
+    "note": "人工构造回归集，非公开基准；规则确定性，单次运行"
+  },
+  "tp": 12,
+  "fn": 0,
+  "fp": 0,
+  "tn": 12,
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "rows": [
+    {
+      "query": "今天有什么新闻？",
+      "expected": "触发",
+      "triggered": true,
+      "matched": [
+        "今天有什么新闻"
+      ],
+      "ok": true
+    },
+    {
+      "query": "来一份今天的每日新闻简报",
+      "expected": "触发",
+      "triggered": true,
+      "matched": [
+        "每日新闻",
+        "新闻简报"
+      ],
+      "ok": true
+    },
+    {
+      "query": "今天 AI 与科技领域有什么大事？",
+      "expected": "触发",
+      "triggered": true,
+      "matched": [
+        "今天 AI"
+      ],
+      "ok": true
+    },
+    {
+      "query": "今天财经领域有什么值得关注的？",
+      "expected": "触发",
+      "triggered": true,
+      "matched": [
+        "今天财经"
+      ],
+      "ok": true
+    },
+    {
+      "query": "用 daily_news 技能生成今天的新闻简报",
+      "expected": "触发",
+      "triggered": true,
+      "matched": [
+        "新闻简报"
+      ],
+      "ok": true
+    },
+    {
+      "query": "昨天有什么新闻？",
+      "expected": "触发",
+      "triggered": true,
+      "matched": [
+        "昨天有什么新闻"
+      ],
+      "ok": true
+    },
+    {
+      "query": "来份早报",
+      "expected": "触发",
+      "triggered": true,
+      "matched": [
+        "早报"
+      ],
+      "ok": true
+    },
+    {
+      "query": "帮我汇总一下今天的科技新闻",
+      "expected": "触发",
+      "triggered": true,
+      "matched": [
+        "科技新闻"
+      ],
+      "ok": true
+    },
+    {
+      "query": "最近新闻速览",
+      "expected": "触发",
+      "triggered": true,
+      "matched": [
+        "最近新闻",
+        "新闻速览"
+      ],
+      "ok": true
+    },
+    {
+      "query": "今日要闻有哪些",
+      "expected": "触发",
+      "triggered": true,
+      "matched": [
+        "今日要闻"
+      ],
+      "ok": true
+    },
+    {
+      "query": "今天发生了什么",
+      "expected": "触发",
+      "triggered": true,
+      "matched": [
+        "今天发生了什么"
+      ],
+      "ok": true
+    },
+    {
+      "query": "给我看下今天的 AI 新闻",
+      "expected": "触发",
+      "triggered": true,
+      "matched": [
+        "AI 新闻"
+      ],
+      "ok": true
+    },
+    {
+      "query": "今天天气怎么样？",
+      "expected": "不触发",
+      "triggered": false,
+      "matched": [],
+      "ok": true
+    },
+    {
+      "query": "帮我写一段快速排序的 Python 代码",
+      "expected": "不触发",
+      "triggered": false,
+      "matched": [],
+      "ok": true
+    },
+    {
+      "query": "解释一下 Transformer 的注意力机制",
+      "expected": "不触发",
+      "triggered": false,
+      "matched": [],
+      "ok": true
+    },
+    {
+      "query": "把这段会议纪要总结成三条待办",
+      "expected": "不触发",
+      "triggered": false,
+      "matched": [],
+      "ok": true
+    },
+    {
+      "query": "怎么给微信公众号文章起标题？",
+      "expected": "不触发",
+      "triggered": false,
+      "matched": [],
+      "ok": true
+    },
+    {
+      "query": "推荐几本机器学习入门书",
+      "expected": "不触发",
+      "triggered": false,
+      "matched": [],
+      "ok": true
+    },
+    {
+      "query": "帮我写一封请假邮件",
+      "expected": "不触发",
+      "triggered": false,
+      "matched": [],
+      "ok": true
+    },
+    {
+      "query": "这道数学题怎么解？",
+      "expected": "不触发",
+      "triggered": false,
+      "matched": [],
+      "ok": true
+    },
+    {
+      "query": "明天适合去爬山吗？",
+      "expected": "不触发",
+      "triggered": false,
+      "matched": [],
+      "ok": true
+    },
+    {
+      "query": "翻译这句话成英文：今天天气很好",
+      "expected": "不触发",
+      "triggered": false,
+      "matched": [],
+      "ok": true
+    },
+    {
+      "query": "今天股市怎么样？",
+      "expected": "不触发",
+      "triggered": false,
+      "matched": [],
+      "ok": true
+    },
+    {
+      "query": "帮我优化这段 SQL",
+      "expected": "不触发",
+      "triggered": false,
+      "matched": [],
+      "ok": true
+    }
+  ]
+}

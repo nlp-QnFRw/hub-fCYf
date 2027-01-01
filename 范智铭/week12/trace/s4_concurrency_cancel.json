@@ -1,0 +1,1205 @@
+{
+  "events": [
+    {
+      "seq": 1,
+      "ts": "2027-01-01T04:58:04.650Z",
+      "type": "llm.request",
+      "data": {
+        "round": 1,
+        "message_count": 2,
+        "tools": [
+          "echo",
+          "spawn_agent",
+          "wait_agent",
+          "cancel_agent",
+          "list_agents"
+        ],
+        "model": "mock-main",
+        "web_search": false,
+        "skills": [],
+        "system_chars": 31,
+        "skill_index_chars": 0
+      }
+    },
+    {
+      "seq": 2,
+      "ts": "2027-01-01T04:58:04.650Z",
+      "type": "llm.response",
+      "data": {
+        "round": 1,
+        "content": "",
+        "tool_calls": [
+          {
+            "id": "spawn-1",
+            "name": "spawn_agent",
+            "arguments": {
+              "task": "并发任务-1：sleep 1.2 秒后完成",
+              "name": "job1",
+              "max_steps": 4,
+              "timeout": 6.0
+            },
+            "arguments_raw": "{\"task\": \"并发任务-1：sleep 1.2 秒后完成\", \"name\": \"job1\", \"max_steps\": 4, \"timeout\": 6.0}",
+            "parse_error": null
+          },
+          {
+            "id": "spawn-2",
+            "name": "spawn_agent",
+            "arguments": {
+              "task": "并发任务-2：sleep 1.2 秒后完成",
+              "name": "job2",
+              "max_steps": 4,
+              "timeout": 6.0
+            },
+            "arguments_raw": "{\"task\": \"并发任务-2：sleep 1.2 秒后完成\", \"name\": \"job2\", \"max_steps\": 4, \"timeout\": 6.0}",
+            "parse_error": null
+          },
+          {
+            "id": "spawn-3",
+            "name": "spawn_agent",
+            "arguments": {
+              "task": "并发任务-3：sleep 1.2 秒后完成",
+              "name": "job3",
+              "max_steps": 4,
+              "timeout": 6.0
+            },
+            "arguments_raw": "{\"task\": \"并发任务-3：sleep 1.2 秒后完成\", \"name\": \"job3\", \"max_steps\": 4, \"timeout\": 6.0}",
+            "parse_error": null
+          },
+          {
+            "id": "spawn-4",
+            "name": "spawn_agent",
+            "arguments": {
+              "task": "并发任务-4：sleep 1.2 秒后完成",
+              "name": "job4",
+              "max_steps": 4,
+              "timeout": 6.0
+            },
+            "arguments_raw": "{\"task\": \"并发任务-4：sleep 1.2 秒后完成\", \"name\": \"job4\", \"max_steps\": 4, \"timeout\": 6.0}",
+            "parse_error": null
+          },
+          {
+            "id": "spawn-5",
+            "name": "spawn_agent",
+            "arguments": {
+              "task": "并发任务-5：sleep 1.2 秒后完成",
+              "name": "job5",
+              "max_steps": 4,
+              "timeout": 6.0
+            },
+            "arguments_raw": "{\"task\": \"并发任务-5：sleep 1.2 秒后完成\", \"name\": \"job5\", \"max_steps\": 4, \"timeout\": 6.0}",
+            "parse_error": null
+          }
+        ],
+        "finish_reason": "tool_calls",
+        "usage": {},
+        "annotations": [],
+        "web_search_count": 0
+      }
+    },
+    {
+      "seq": 3,
+      "ts": "2027-01-01T04:58:04.650Z",
+      "type": "tool.call",
+      "data": {
+        "round": 1,
+        "id": "spawn-1",
+        "name": "spawn_agent",
+        "arguments": {
+          "task": "并发任务-1：sleep 1.2 秒后完成",
+          "name": "job1",
+          "max_steps": 4,
+          "timeout": 6.0
+        },
+        "parse_error": null
+      }
+    },
+    {
+      "seq": 4,
+      "ts": "2027-01-01T04:58:04.650Z",
+      "type": "subagent.spawned",
+      "data": {
+        "agent_id": "v6-agent-001",
+        "name": "job1",
+        "depth": 1,
+        "max_steps": 4,
+        "timeout": 6.0,
+        "model": null,
+        "task_preview": "并发任务-1：sleep 1.2 秒后完成"
+      }
+    },
+    {
+      "seq": 5,
+      "ts": "2027-01-01T04:58:04.650Z",
+      "type": "subagent.started",
+      "data": {
+        "agent_id": "v6-agent-001",
+        "name": "job1",
+        "depth": 1,
+        "max_steps": 4,
+        "timeout": 6.0,
+        "active": 1,
+        "queued": 0
+      }
+    },
+    {
+      "seq": 6,
+      "ts": "2027-01-01T04:58:04.650Z",
+      "type": "tool.result",
+      "data": {
+        "round": 1,
+        "id": "spawn-1",
+        "name": "spawn_agent",
+        "ok": true,
+        "content": "{\"ok\": true, \"agent_id\": \"v6-agent-001\", \"name\": \"job1\", \"status\": \"running\", \"depth\": 1, \"max_steps\": 4, \"timeout\": 6.0, \"message\": \"已派发；不要等待结果，继续做别的事，完成通知会在后续轮次自动注入\"}",
+        "metadata": {
+          "ok": true,
+          "agent_id": "v6-agent-001",
+          "name": "job1",
+          "status": "running",
+          "depth": 1,
+          "max_steps": 4,
+          "timeout": 6.0,
+          "message": "已派发；不要等待结果，继续做别的事，完成通知会在后续轮次自动注入"
+        },
+        "error": null
+      }
+    },
+    {
+      "seq": 7,
+      "ts": "2027-01-01T04:58:04.650Z",
+      "type": "tool.call",
+      "data": {
+        "round": 1,
+        "id": "spawn-2",
+        "name": "spawn_agent",
+        "arguments": {
+          "task": "并发任务-2：sleep 1.2 秒后完成",
+          "name": "job2",
+          "max_steps": 4,
+          "timeout": 6.0
+        },
+        "parse_error": null
+      }
+    },
+    {
+      "seq": 8,
+      "ts": "2027-01-01T04:58:04.650Z",
+      "type": "subagent.spawned",
+      "data": {
+        "agent_id": "v6-agent-002",
+        "name": "job2",
+        "depth": 1,
+        "max_steps": 4,
+        "timeout": 6.0,
+        "model": null,
+        "task_preview": "并发任务-2：sleep 1.2 秒后完成"
+      }
+    },
+    {
+      "seq": 9,
+      "ts": "2027-01-01T04:58:04.651Z",
+      "type": "subagent.started",
+      "data": {
+        "agent_id": "v6-agent-002",
+        "name": "job2",
+        "depth": 1,
+        "max_steps": 4,
+        "timeout": 6.0,
+        "active": 2,
+        "queued": 0
+      }
+    },
+    {
+      "seq": 10,
+      "ts": "2027-01-01T04:58:04.651Z",
+      "type": "tool.result",
+      "data": {
+        "round": 1,
+        "id": "spawn-2",
+        "name": "spawn_agent",
+        "ok": true,
+        "content": "{\"ok\": true, \"agent_id\": \"v6-agent-002\", \"name\": \"job2\", \"status\": \"running\", \"depth\": 1, \"max_steps\": 4, \"timeout\": 6.0, \"message\": \"已派发；不要等待结果，继续做别的事，完成通知会在后续轮次自动注入\"}",
+        "metadata": {
+          "ok": true,
+          "agent_id": "v6-agent-002",
+          "name": "job2",
+          "status": "running",
+          "depth": 1,
+          "max_steps": 4,
+          "timeout": 6.0,
+          "message": "已派发；不要等待结果，继续做别的事，完成通知会在后续轮次自动注入"
+        },
+        "error": null
+      }
+    },
+    {
+      "seq": 11,
+      "ts": "2027-01-01T04:58:04.651Z",
+      "type": "tool.call",
+      "data": {
+        "round": 1,
+        "id": "spawn-3",
+        "name": "spawn_agent",
+        "arguments": {
+          "task": "并发任务-3：sleep 1.2 秒后完成",
+          "name": "job3",
+          "max_steps": 4,
+          "timeout": 6.0
+        },
+        "parse_error": null
+      }
+    },
+    {
+      "seq": 12,
+      "ts": "2027-01-01T04:58:04.651Z",
+      "type": "subagent.spawned",
+      "data": {
+        "agent_id": "v6-agent-003",
+        "name": "job3",
+        "depth": 1,
+        "max_steps": 4,
+        "timeout": 6.0,
+        "model": null,
+        "task_preview": "并发任务-3：sleep 1.2 秒后完成"
+      }
+    },
+    {
+      "seq": 13,
+      "ts": "2027-01-01T04:58:04.652Z",
+      "type": "subagent.started",
+      "data": {
+        "agent_id": "v6-agent-003",
+        "name": "job3",
+        "depth": 1,
+        "max_steps": 4,
+        "timeout": 6.0,
+        "active": 3,
+        "queued": 0
+      }
+    },
+    {
+      "seq": 14,
+      "ts": "2027-01-01T04:58:04.652Z",
+      "type": "tool.result",
+      "data": {
+        "round": 1,
+        "id": "spawn-3",
+        "name": "spawn_agent",
+        "ok": true,
+        "content": "{\"ok\": true, \"agent_id\": \"v6-agent-003\", \"name\": \"job3\", \"status\": \"running\", \"depth\": 1, \"max_steps\": 4, \"timeout\": 6.0, \"message\": \"已派发；不要等待结果，继续做别的事，完成通知会在后续轮次自动注入\"}",
+        "metadata": {
+          "ok": true,
+          "agent_id": "v6-agent-003",
+          "name": "job3",
+          "status": "running",
+          "depth": 1,
+          "max_steps": 4,
+          "timeout": 6.0,
+          "message": "已派发；不要等待结果，继续做别的事，完成通知会在后续轮次自动注入"
+        },
+        "error": null
+      }
+    },
+    {
+      "seq": 15,
+      "ts": "2027-01-01T04:58:04.652Z",
+      "type": "tool.call",
+      "data": {
+        "round": 1,
+        "id": "spawn-4",
+        "name": "spawn_agent",
+        "arguments": {
+          "task": "并发任务-4：sleep 1.2 秒后完成",
+          "name": "job4",
+          "max_steps": 4,
+          "timeout": 6.0
+        },
+        "parse_error": null
+      }
+    },
+    {
+      "seq": 16,
+      "ts": "2027-01-01T04:58:04.652Z",
+      "type": "subagent.spawned",
+      "data": {
+        "agent_id": "v6-agent-004",
+        "name": "job4",
+        "depth": 1,
+        "max_steps": 4,
+        "timeout": 6.0,
+        "model": null,
+        "task_preview": "并发任务-4：sleep 1.2 秒后完成"
+      }
+    },
+    {
+      "seq": 17,
+      "ts": "2027-01-01T04:58:04.652Z",
+      "type": "tool.result",
+      "data": {
+        "round": 1,
+        "id": "spawn-4",
+        "name": "spawn_agent",
+        "ok": true,
+        "content": "{\"ok\": true, \"agent_id\": \"v6-agent-004\", \"name\": \"job4\", \"status\": \"queued\", \"depth\": 1, \"max_steps\": 4, \"timeout\": 6.0, \"message\": \"已派发；不要等待结果，继续做别的事，完成通知会在后续轮次自动注入\"}",
+        "metadata": {
+          "ok": true,
+          "agent_id": "v6-agent-004",
+          "name": "job4",
+          "status": "queued",
+          "depth": 1,
+          "max_steps": 4,
+          "timeout": 6.0,
+          "message": "已派发；不要等待结果，继续做别的事，完成通知会在后续轮次自动注入"
+        },
+        "error": null
+      }
+    },
+    {
+      "seq": 18,
+      "ts": "2027-01-01T04:58:04.652Z",
+      "type": "tool.call",
+      "data": {
+        "round": 1,
+        "id": "spawn-5",
+        "name": "spawn_agent",
+        "arguments": {
+          "task": "并发任务-5：sleep 1.2 秒后完成",
+          "name": "job5",
+          "max_steps": 4,
+          "timeout": 6.0
+        },
+        "parse_error": null
+      }
+    },
+    {
+      "seq": 19,
+      "ts": "2027-01-01T04:58:04.652Z",
+      "type": "subagent.spawned",
+      "data": {
+        "agent_id": "v6-agent-005",
+        "name": "job5",
+        "depth": 1,
+        "max_steps": 4,
+        "timeout": 6.0,
+        "model": null,
+        "task_preview": "并发任务-5：sleep 1.2 秒后完成"
+      }
+    },
+    {
+      "seq": 20,
+      "ts": "2027-01-01T04:58:04.652Z",
+      "type": "tool.result",
+      "data": {
+        "round": 1,
+        "id": "spawn-5",
+        "name": "spawn_agent",
+        "ok": true,
+        "content": "{\"ok\": true, \"agent_id\": \"v6-agent-005\", \"name\": \"job5\", \"status\": \"queued\", \"depth\": 1, \"max_steps\": 4, \"timeout\": 6.0, \"message\": \"已派发；不要等待结果，继续做别的事，完成通知会在后续轮次自动注入\"}",
+        "metadata": {
+          "ok": true,
+          "agent_id": "v6-agent-005",
+          "name": "job5",
+          "status": "queued",
+          "depth": 1,
+          "max_steps": 4,
+          "timeout": 6.0,
+          "message": "已派发；不要等待结果，继续做别的事，完成通知会在后续轮次自动注入"
+        },
+        "error": null
+      }
+    },
+    {
+      "seq": 21,
+      "ts": "2027-01-01T04:58:04.652Z",
+      "type": "llm.request",
+      "data": {
+        "round": 2,
+        "message_count": 8,
+        "tools": [
+          "echo",
+          "spawn_agent",
+          "wait_agent",
+          "cancel_agent",
+          "list_agents"
+        ],
+        "model": "mock-main",
+        "web_search": false,
+        "skills": [],
+        "system_chars": 31,
+        "skill_index_chars": 0
+      }
+    },
+    {
+      "seq": 22,
+      "ts": "2027-01-01T04:58:04.652Z",
+      "type": "llm.response",
+      "data": {
+        "round": 2,
+        "content": "",
+        "tool_calls": [
+          {
+            "id": "cancel-1",
+            "name": "cancel_agent",
+            "arguments": {
+              "agent_id": "v6-agent-004"
+            },
+            "arguments_raw": "{\"agent_id\": \"v6-agent-004\"}",
+            "parse_error": null
+          },
+          {
+            "id": "cancel-2",
+            "name": "cancel_agent",
+            "arguments": {
+              "agent_id": "v6-agent-002"
+            },
+            "arguments_raw": "{\"agent_id\": \"v6-agent-002\"}",
+            "parse_error": null
+          }
+        ],
+        "finish_reason": "tool_calls",
+        "usage": {},
+        "annotations": [],
+        "web_search_count": 0
+      }
+    },
+    {
+      "seq": 23,
+      "ts": "2027-01-01T04:58:04.652Z",
+      "type": "tool.call",
+      "data": {
+        "round": 2,
+        "id": "cancel-1",
+        "name": "cancel_agent",
+        "arguments": {
+          "agent_id": "v6-agent-004"
+        },
+        "parse_error": null
+      }
+    },
+    {
+      "seq": 24,
+      "ts": "2027-01-01T04:58:04.652Z",
+      "type": "subagent.cancelled",
+      "data": {
+        "agent_id": "v6-agent-004",
+        "name": "job4",
+        "status": "cancelled",
+        "depth": 1,
+        "steps": 0,
+        "elapsed_ms": 0,
+        "result": {
+          "id": "v6-agent-004",
+          "status": "cancelled",
+          "summary": "子代理被 cancel_agent 取消（只影响该 agent，其它子代理继续）",
+          "steps": 0,
+          "elapsed_ms": 0
+        }
+      }
+    },
+    {
+      "seq": 25,
+      "ts": "2027-01-01T04:58:04.652Z",
+      "type": "tool.result",
+      "data": {
+        "round": 2,
+        "id": "cancel-1",
+        "name": "cancel_agent",
+        "ok": true,
+        "content": "{\"ok\": true, \"agent_id\": \"v6-agent-004\", \"status\": \"cancelled\", \"previous_status\": \"queued\", \"already_terminal\": false}",
+        "metadata": {
+          "ok": true,
+          "agent_id": "v6-agent-004",
+          "status": "cancelled",
+          "previous_status": "queued",
+          "already_terminal": false
+        },
+        "error": null
+      }
+    },
+    {
+      "seq": 26,
+      "ts": "2027-01-01T04:58:04.652Z",
+      "type": "tool.call",
+      "data": {
+        "round": 2,
+        "id": "cancel-2",
+        "name": "cancel_agent",
+        "arguments": {
+          "agent_id": "v6-agent-002"
+        },
+        "parse_error": null
+      }
+    },
+    {
+      "seq": 27,
+      "ts": "2027-01-01T04:58:04.652Z",
+      "type": "subagent.cancelled",
+      "data": {
+        "agent_id": "v6-agent-002",
+        "name": "job2",
+        "status": "cancelled",
+        "depth": 1,
+        "steps": 0,
+        "elapsed_ms": 2,
+        "result": {
+          "id": "v6-agent-002",
+          "status": "cancelled",
+          "summary": "子代理被 cancel_agent 取消（只影响该 agent，其它子代理继续）",
+          "steps": 0,
+          "elapsed_ms": 2
+        }
+      }
+    },
+    {
+      "seq": 28,
+      "ts": "2027-01-01T04:58:04.653Z",
+      "type": "subagent.started",
+      "data": {
+        "agent_id": "v6-agent-005",
+        "name": "job5",
+        "depth": 1,
+        "max_steps": 4,
+        "timeout": 6.0,
+        "active": 3,
+        "queued": 0
+      }
+    },
+    {
+      "seq": 29,
+      "ts": "2027-01-01T04:58:04.653Z",
+      "type": "tool.result",
+      "data": {
+        "round": 2,
+        "id": "cancel-2",
+        "name": "cancel_agent",
+        "ok": true,
+        "content": "{\"ok\": true, \"agent_id\": \"v6-agent-002\", \"status\": \"cancelled\", \"previous_status\": \"running\", \"already_terminal\": false}",
+        "metadata": {
+          "ok": true,
+          "agent_id": "v6-agent-002",
+          "status": "cancelled",
+          "previous_status": "running",
+          "already_terminal": false
+        },
+        "error": null
+      }
+    },
+    {
+      "seq": 30,
+      "ts": "2027-01-01T04:58:04.653Z",
+      "type": "subagent.duplicate_ignored",
+      "data": {
+        "agent_id": "v6-agent-002",
+        "existing_status": "cancelled",
+        "incoming_status": "cancelled"
+      }
+    },
+    {
+      "seq": 31,
+      "ts": "2027-01-01T04:58:04.653Z",
+      "type": "subagent.delivered",
+      "data": {
+        "agent_id": "v6-agent-002",
+        "name": "job2",
+        "status": "cancelled",
+        "result": {
+          "id": "v6-agent-002",
+          "status": "cancelled",
+          "summary": "子代理被 cancel_agent 取消（只影响该 agent，其它子代理继续）",
+          "steps": 0,
+          "elapsed_ms": 2
+        }
+      }
+    },
+    {
+      "seq": 32,
+      "ts": "2027-01-01T04:58:04.653Z",
+      "type": "subagent.delivered",
+      "data": {
+        "agent_id": "v6-agent-004",
+        "name": "job4",
+        "status": "cancelled",
+        "result": {
+          "id": "v6-agent-004",
+          "status": "cancelled",
+          "summary": "子代理被 cancel_agent 取消（只影响该 agent，其它子代理继续）",
+          "steps": 0,
+          "elapsed_ms": 0
+        }
+      }
+    },
+    {
+      "seq": 33,
+      "ts": "2027-01-01T04:58:04.653Z",
+      "type": "subagent.injected",
+      "data": {
+        "round": 3,
+        "count": 2,
+        "agent_ids": [
+          "v6-agent-002",
+          "v6-agent-004"
+        ],
+        "statuses": [
+          "cancelled",
+          "cancelled"
+        ],
+        "content": "[子代理完成通知]\n有 2 个子代理结束。以下是 Harness 注入的结构化结果（子代理的中间工具调用与工具结果没有进入主上下文）：\n{\"agent_id\": \"v6-agent-002\", \"name\": \"job2\", \"status\": \"cancelled\", \"task\": \"并发任务-2：sleep 1.2 秒后完成\", \"result\": {\"id\": \"v6-agent-002\", \"status\": \"cancelled\", \"summary\": \"子代理被 cancel_agent 取消（只影响该 agent，其它子代理继续）\", \"steps\": 0, \"elapsed_ms\": 2}}\n{\"agent_id\": \"v6-agent-004\", \"name\": \"job4\", \"status\": \"cancelled\", \"task\": \"并发任务-4：sleep 1.2 秒后完成\", \"result\": {\"id\": \"v6-agent-004\", \"status\": \"cancelled\", \"summary\": \"子代理被 cancel_agent 取消（只影响该 agent，其它子代理继续）\", \"steps\": 0, \"elapsed_ms\": 0}}\n请根据这些结果继续当前任务；如果全部子代理都已结束，请向用户汇总。"
+      }
+    },
+    {
+      "seq": 34,
+      "ts": "2027-01-01T04:58:04.653Z",
+      "type": "llm.request",
+      "data": {
+        "round": 3,
+        "message_count": 12,
+        "tools": [
+          "echo",
+          "spawn_agent",
+          "wait_agent",
+          "cancel_agent",
+          "list_agents"
+        ],
+        "model": "mock-main",
+        "web_search": false,
+        "skills": [],
+        "system_chars": 31,
+        "skill_index_chars": 0
+      }
+    },
+    {
+      "seq": 35,
+      "ts": "2027-01-01T04:58:04.653Z",
+      "type": "llm.response",
+      "data": {
+        "round": 3,
+        "content": "等待剩余子代理完成。",
+        "tool_calls": [],
+        "finish_reason": "stop",
+        "usage": {},
+        "annotations": [],
+        "web_search_count": 0
+      }
+    },
+    {
+      "seq": 36,
+      "ts": "2027-01-01T04:58:04.653Z",
+      "type": "subagent.wait",
+      "data": {
+        "round": 3,
+        "active": [
+          "v6-agent-001",
+          "v6-agent-003",
+          "v6-agent-005"
+        ],
+        "reason": "main_final_deferred_until_subagents_done"
+      }
+    },
+    {
+      "seq": 37,
+      "ts": "2027-01-01T04:58:05.857Z",
+      "type": "subagent.completed",
+      "data": {
+        "agent_id": "v6-agent-001",
+        "name": "job1",
+        "status": "completed",
+        "depth": 1,
+        "steps": 2,
+        "elapsed_ms": 1207,
+        "result": {
+          "id": "v6-agent-001",
+          "status": "completed",
+          "summary": "并发任务-1 完成",
+          "steps": 2,
+          "elapsed_ms": 1207
+        }
+      }
+    },
+    {
+      "seq": 38,
+      "ts": "2027-01-01T04:58:05.858Z",
+      "type": "subagent.completed",
+      "data": {
+        "agent_id": "v6-agent-003",
+        "name": "job3",
+        "status": "completed",
+        "depth": 1,
+        "steps": 2,
+        "elapsed_ms": 1206,
+        "result": {
+          "id": "v6-agent-003",
+          "status": "completed",
+          "summary": "并发任务-3 完成",
+          "steps": 2,
+          "elapsed_ms": 1206
+        }
+      }
+    },
+    {
+      "seq": 39,
+      "ts": "2027-01-01T04:58:05.859Z",
+      "type": "subagent.completed",
+      "data": {
+        "agent_id": "v6-agent-005",
+        "name": "job5",
+        "status": "completed",
+        "depth": 1,
+        "steps": 2,
+        "elapsed_ms": 1206,
+        "result": {
+          "id": "v6-agent-005",
+          "status": "completed",
+          "summary": "并发任务-5 完成",
+          "steps": 2,
+          "elapsed_ms": 1206
+        }
+      }
+    },
+    {
+      "seq": 40,
+      "ts": "2027-01-01T04:58:05.859Z",
+      "type": "subagent.delivered",
+      "data": {
+        "agent_id": "v6-agent-001",
+        "name": "job1",
+        "status": "completed",
+        "result": {
+          "id": "v6-agent-001",
+          "status": "completed",
+          "summary": "并发任务-1 完成",
+          "steps": 2,
+          "elapsed_ms": 1207
+        }
+      }
+    },
+    {
+      "seq": 41,
+      "ts": "2027-01-01T04:58:05.859Z",
+      "type": "subagent.delivered",
+      "data": {
+        "agent_id": "v6-agent-003",
+        "name": "job3",
+        "status": "completed",
+        "result": {
+          "id": "v6-agent-003",
+          "status": "completed",
+          "summary": "并发任务-3 完成",
+          "steps": 2,
+          "elapsed_ms": 1206
+        }
+      }
+    },
+    {
+      "seq": 42,
+      "ts": "2027-01-01T04:58:05.859Z",
+      "type": "subagent.delivered",
+      "data": {
+        "agent_id": "v6-agent-005",
+        "name": "job5",
+        "status": "completed",
+        "result": {
+          "id": "v6-agent-005",
+          "status": "completed",
+          "summary": "并发任务-5 完成",
+          "steps": 2,
+          "elapsed_ms": 1206
+        }
+      }
+    },
+    {
+      "seq": 43,
+      "ts": "2027-01-01T04:58:05.859Z",
+      "type": "subagent.injected",
+      "data": {
+        "round": 4,
+        "count": 3,
+        "agent_ids": [
+          "v6-agent-001",
+          "v6-agent-003",
+          "v6-agent-005"
+        ],
+        "statuses": [
+          "completed",
+          "completed",
+          "completed"
+        ],
+        "content": "[子代理完成通知]\n有 3 个子代理结束。以下是 Harness 注入的结构化结果（子代理的中间工具调用与工具结果没有进入主上下文）：\n{\"agent_id\": \"v6-agent-001\", \"name\": \"job1\", \"status\": \"completed\", \"task\": \"并发任务-1：sleep 1.2 秒后完成\", \"result\": {\"id\": \"v6-agent-001\", \"status\": \"completed\", \"summary\": \"并发任务-1 完成\", \"steps\": 2, \"elapsed_ms\": 1207}}\n{\"agent_id\": \"v6-agent-003\", \"name\": \"job3\", \"status\": \"completed\", \"task\": \"并发任务-3：sleep 1.2 秒后完成\", \"result\": {\"id\": \"v6-agent-003\", \"status\": \"completed\", \"summary\": \"并发任务-3 完成\", \"steps\": 2, \"elapsed_ms\": 1206}}\n{\"agent_id\": \"v6-agent-005\", \"name\": \"job5\", \"status\": \"completed\", \"task\": \"并发任务-5：sleep 1.2 秒后完成\", \"result\": {\"id\": \"v6-agent-005\", \"status\": \"completed\", \"summary\": \"并发任务-5 完成\", \"steps\": 2, \"elapsed_ms\": 1206}}\n请根据这些结果继续当前任务；如果全部子代理都已结束，请向用户汇总。"
+      }
+    },
+    {
+      "seq": 44,
+      "ts": "2027-01-01T04:58:05.859Z",
+      "type": "llm.request",
+      "data": {
+        "round": 4,
+        "message_count": 14,
+        "tools": [
+          "echo",
+          "spawn_agent",
+          "wait_agent",
+          "cancel_agent",
+          "list_agents"
+        ],
+        "model": "mock-main",
+        "web_search": false,
+        "skills": [],
+        "system_chars": 31,
+        "skill_index_chars": 0
+      }
+    },
+    {
+      "seq": 45,
+      "ts": "2027-01-01T04:58:05.859Z",
+      "type": "llm.response",
+      "data": {
+        "round": 4,
+        "content": "并发取消汇总：1/3/5 完成，2/4 取消。",
+        "tool_calls": [],
+        "finish_reason": "stop",
+        "usage": {},
+        "annotations": [],
+        "web_search_count": 0
+      }
+    },
+    {
+      "seq": 46,
+      "ts": "2027-01-01T04:58:05.859Z",
+      "type": "assistant.message",
+      "data": {
+        "content": "并发取消汇总：1/3/5 完成，2/4 取消。",
+        "rounds": 4,
+        "tool_calls": 7,
+        "skills": []
+      }
+    }
+  ],
+  "agents": [
+    {
+      "id": "v6-agent-001",
+      "name": "job1",
+      "task": "并发任务-1：sleep 1.2 秒后完成",
+      "depth": 1,
+      "parent_id": null,
+      "status": "completed",
+      "steps": 2,
+      "max_steps": 4,
+      "timeout": 6.0,
+      "model": null,
+      "created_at": "2027-01-01T04:58:04.650Z",
+      "started_at": "2027-01-01T04:58:04.650Z",
+      "finished_at": "2027-01-01T04:58:05.857Z",
+      "elapsed_ms": 1207,
+      "delivered": true,
+      "result": {
+        "id": "v6-agent-001",
+        "status": "completed",
+        "summary": "并发任务-1 完成",
+        "steps": 2,
+        "elapsed_ms": 1207
+      },
+      "error": null
+    },
+    {
+      "id": "v6-agent-002",
+      "name": "job2",
+      "task": "并发任务-2：sleep 1.2 秒后完成",
+      "depth": 1,
+      "parent_id": null,
+      "status": "cancelled",
+      "steps": 0,
+      "max_steps": 4,
+      "timeout": 6.0,
+      "model": null,
+      "created_at": "2027-01-01T04:58:04.650Z",
+      "started_at": "2027-01-01T04:58:04.650Z",
+      "finished_at": "2027-01-01T04:58:04.652Z",
+      "elapsed_ms": 2,
+      "delivered": true,
+      "result": {
+        "id": "v6-agent-002",
+        "status": "cancelled",
+        "summary": "子代理被 cancel_agent 取消（只影响该 agent，其它子代理继续）",
+        "steps": 0,
+        "elapsed_ms": 2
+      },
+      "error": "cancelled"
+    },
+    {
+      "id": "v6-agent-003",
+      "name": "job3",
+      "task": "并发任务-3：sleep 1.2 秒后完成",
+      "depth": 1,
+      "parent_id": null,
+      "status": "completed",
+      "steps": 2,
+      "max_steps": 4,
+      "timeout": 6.0,
+      "model": null,
+      "created_at": "2027-01-01T04:58:04.651Z",
+      "started_at": "2027-01-01T04:58:04.651Z",
+      "finished_at": "2027-01-01T04:58:05.858Z",
+      "elapsed_ms": 1206,
+      "delivered": true,
+      "result": {
+        "id": "v6-agent-003",
+        "status": "completed",
+        "summary": "并发任务-3 完成",
+        "steps": 2,
+        "elapsed_ms": 1206
+      },
+      "error": null
+    },
+    {
+      "id": "v6-agent-004",
+      "name": "job4",
+      "task": "并发任务-4：sleep 1.2 秒后完成",
+      "depth": 1,
+      "parent_id": null,
+      "status": "cancelled",
+      "steps": 0,
+      "max_steps": 4,
+      "timeout": 6.0,
+      "model": null,
+      "created_at": "2027-01-01T04:58:04.652Z",
+      "started_at": null,
+      "finished_at": "2027-01-01T04:58:04.652Z",
+      "elapsed_ms": 0,
+      "delivered": true,
+      "result": {
+        "id": "v6-agent-004",
+        "status": "cancelled",
+        "summary": "子代理被 cancel_agent 取消（只影响该 agent，其它子代理继续）",
+        "steps": 0,
+        "elapsed_ms": 0
+      },
+      "error": "cancelled"
+    },
+    {
+      "id": "v6-agent-005",
+      "name": "job5",
+      "task": "并发任务-5：sleep 1.2 秒后完成",
+      "depth": 1,
+      "parent_id": null,
+      "status": "completed",
+      "steps": 2,
+      "max_steps": 4,
+      "timeout": 6.0,
+      "model": null,
+      "created_at": "2027-01-01T04:58:04.652Z",
+      "started_at": "2027-01-01T04:58:04.652Z",
+      "finished_at": "2027-01-01T04:58:05.859Z",
+      "elapsed_ms": 1206,
+      "delivered": true,
+      "result": {
+        "id": "v6-agent-005",
+        "status": "completed",
+        "summary": "并发任务-5 完成",
+        "steps": 2,
+        "elapsed_ms": 1206
+      },
+      "error": null
+    }
+  ],
+  "main_messages": [
+    {
+      "role": "system",
+      "content": "你是主代理；需要并行子任务时用 spawn_agent 派发。"
+    },
+    {
+      "role": "user",
+      "content": "并发与取消测试"
+    },
+    {
+      "role": "assistant",
+      "content": null,
+      "tool_calls": [
+        {
+          "id": "spawn-1",
+          "type": "function",
+          "function": {
+            "name": "spawn_agent",
+            "arguments": "{\"task\": \"并发任务-1：sleep 1.2 秒后完成\", \"name\": \"job1\", \"max_steps\": 4, \"timeout\": 6.0}"
+          }
+        },
+        {
+          "id": "spawn-2",
+          "type": "function",
+          "function": {
+            "name": "spawn_agent",
+            "arguments": "{\"task\": \"并发任务-2：sleep 1.2 秒后完成\", \"name\": \"job2\", \"max_steps\": 4, \"timeout\": 6.0}"
+          }
+        },
+        {
+          "id": "spawn-3",
+          "type": "function",
+          "function": {
+            "name": "spawn_agent",
+            "arguments": "{\"task\": \"并发任务-3：sleep 1.2 秒后完成\", \"name\": \"job3\", \"max_steps\": 4, \"timeout\": 6.0}"
+          }
+        },
+        {
+          "id": "spawn-4",
+          "type": "function",
+          "function": {
+            "name": "spawn_agent",
+            "arguments": "{\"task\": \"并发任务-4：sleep 1.2 秒后完成\", \"name\": \"job4\", \"max_steps\": 4, \"timeout\": 6.0}"
+          }
+        },
+        {
+          "id": "spawn-5",
+          "type": "function",
+          "function": {
+            "name": "spawn_agent",
+            "arguments": "{\"task\": \"并发任务-5：sleep 1.2 秒后完成\", \"name\": \"job5\", \"max_steps\": 4, \"timeout\": 6.0}"
+          }
+        }
+      ]
+    },
+    {
+      "role": "tool",
+      "tool_call_id": "spawn-1",
+      "content": "{\"ok\": true, \"agent_id\": \"v6-agent-001\", \"name\": \"job1\", \"status\": \"running\", \"depth\": 1, \"max_steps\": 4, \"timeout\": 6.0, \"message\": \"已派发；不要等待结果，继续做别的事，完成通知会在后续轮次自动注入\"}"
+    },
+    {
+      "role": "tool",
+      "tool_call_id": "spawn-2",
+      "content": "{\"ok\": true, \"agent_id\": \"v6-agent-002\", \"name\": \"job2\", \"status\": \"running\", \"depth\": 1, \"max_steps\": 4, \"timeout\": 6.0, \"message\": \"已派发；不要等待结果，继续做别的事，完成通知会在后续轮次自动注入\"}"
+    },
+    {
+      "role": "tool",
+      "tool_call_id": "spawn-3",
+      "content": "{\"ok\": true, \"agent_id\": \"v6-agent-003\", \"name\": \"job3\", \"status\": \"running\", \"depth\": 1, \"max_steps\": 4, \"timeout\": 6.0, \"message\": \"已派发；不要等待结果，继续做别的事，完成通知会在后续轮次自动注入\"}"
+    },
+    {
+      "role": "tool",
+      "tool_call_id": "spawn-4",
+      "content": "{\"ok\": true, \"agent_id\": \"v6-agent-004\", \"name\": \"job4\", \"status\": \"queued\", \"depth\": 1, \"max_steps\": 4, \"timeout\": 6.0, \"message\": \"已派发；不要等待结果，继续做别的事，完成通知会在后续轮次自动注入\"}"
+    },
+    {
+      "role": "tool",
+      "tool_call_id": "spawn-5",
+      "content": "{\"ok\": true, \"agent_id\": \"v6-agent-005\", \"name\": \"job5\", \"status\": \"queued\", \"depth\": 1, \"max_steps\": 4, \"timeout\": 6.0, \"message\": \"已派发；不要等待结果，继续做别的事，完成通知会在后续轮次自动注入\"}"
+    },
+    {
+      "role": "assistant",
+      "content": null,
+      "tool_calls": [
+        {
+          "id": "cancel-1",
+          "type": "function",
+          "function": {
+            "name": "cancel_agent",
+            "arguments": "{\"agent_id\": \"v6-agent-004\"}"
+          }
+        },
+        {
+          "id": "cancel-2",
+          "type": "function",
+          "function": {
+            "name": "cancel_agent",
+            "arguments": "{\"agent_id\": \"v6-agent-002\"}"
+          }
+        }
+      ]
+    },
+    {
+      "role": "tool",
+      "tool_call_id": "cancel-1",
+      "content": "{\"ok\": true, \"agent_id\": \"v6-agent-004\", \"status\": \"cancelled\", \"previous_status\": \"queued\", \"already_terminal\": false}"
+    },
+    {
+      "role": "tool",
+      "tool_call_id": "cancel-2",
+      "content": "{\"ok\": true, \"agent_id\": \"v6-agent-002\", \"status\": \"cancelled\", \"previous_status\": \"running\", \"already_terminal\": false}"
+    },
+    {
+      "role": "user",
+      "content": "[子代理完成通知]\n有 2 个子代理结束。以下是 Harness 注入的结构化结果（子代理的中间工具调用与工具结果没有进入主上下文）：\n{\"agent_id\": \"v6-agent-002\", \"name\": \"job2\", \"status\": \"cancelled\", \"task\": \"并发任务-2：sleep 1.2 秒后完成\", \"result\": {\"id\": \"v6-agent-002\", \"status\": \"cancelled\", \"summary\": \"子代理被 cancel_agent 取消（只影响该 agent，其它子代理继续）\", \"steps\": 0, \"elapsed_ms\": 2}}\n{\"agent_id\": \"v6-agent-004\", \"name\": \"job4\", \"status\": \"cancelled\", \"task\": \"并发任务-4：sleep 1.2 秒后完成\", \"result\": {\"id\": \"v6-agent-004\", \"status\": \"cancelled\", \"summary\": \"子代理被 cancel_agent 取消（只影响该 agent，其它子代理继续）\", \"steps\": 0, \"elapsed_ms\": 0}}\n请根据这些结果继续当前任务；如果全部子代理都已结束，请向用户汇总。"
+    },
+    {
+      "role": "assistant",
+      "content": "等待剩余子代理完成。"
+    },
+    {
+      "role": "user",
+      "content": "[子代理完成通知]\n有 3 个子代理结束。以下是 Harness 注入的结构化结果（子代理的中间工具调用与工具结果没有进入主上下文）：\n{\"agent_id\": \"v6-agent-001\", \"name\": \"job1\", \"status\": \"completed\", \"task\": \"并发任务-1：sleep 1.2 秒后完成\", \"result\": {\"id\": \"v6-agent-001\", \"status\": \"completed\", \"summary\": \"并发任务-1 完成\", \"steps\": 2, \"elapsed_ms\": 1207}}\n{\"agent_id\": \"v6-agent-003\", \"name\": \"job3\", \"status\": \"completed\", \"task\": \"并发任务-3：sleep 1.2 秒后完成\", \"result\": {\"id\": \"v6-agent-003\", \"status\": \"completed\", \"summary\": \"并发任务-3 完成\", \"steps\": 2, \"elapsed_ms\": 1206}}\n{\"agent_id\": \"v6-agent-005\", \"name\": \"job5\", \"status\": \"completed\", \"task\": \"并发任务-5：sleep 1.2 秒后完成\", \"result\": {\"id\": \"v6-agent-005\", \"status\": \"completed\", \"summary\": \"并发任务-5 完成\", \"steps\": 2, \"elapsed_ms\": 1206}}\n请根据这些结果继续当前任务；如果全部子代理都已结束，请向用户汇总。"
+    },
+    {
+      "role": "assistant",
+      "content": "并发取消汇总：1/3/5 完成，2/4 取消。"
+    }
+  ],
+  "outbox_files": [
+    "v6-agent-001.jsonl",
+    "v6-agent-002.jsonl",
+    "v6-agent-003.jsonl",
+    "v6-agent-005.jsonl"
+  ],
+  "scenario": "S4",
+  "name": "V6 并发上限与取消",
+  "passed": true,
+  "covers": [
+    "V6"
+  ],
+  "checks": {
+    "V6_first_three_running_rest_queued": true,
+    "V6_max_simultaneous_never_exceeds_3": true,
+    "V6_queued_agent5_started_after_slot_freed": true,
+    "V6_cancelled_queued_agent4_never_started": true,
+    "V6_cancel_only_targets": true,
+    "V6_target_completed": true,
+    "V6_targets_cancelled": true,
+    "V6_main_gets_explicit_statuses": true,
+    "V6_all_five_delivered_once": true,
+    "V6_finishes_promptly (<3000ms)": true,
+    "final_answer_present": true
+  },
+  "metrics": {
+    "wall_ms": 1204.0,
+    "spawn_statuses": [
+      "running",
+      "running",
+      "running",
+      "queued",
+      "queued"
+    ],
+    "cancel_order": [
+      [
+        "v6-agent-004",
+        "cancelled"
+      ],
+      [
+        "v6-agent-002",
+        "cancelled"
+      ]
+    ],
+    "started_ids": [
+      "v6-agent-001",
+      "v6-agent-002",
+      "v6-agent-003",
+      "v6-agent-005"
+    ],
+    "max_simultaneous_running": 3,
+    "statuses": {
+      "v6-agent-001": "completed",
+      "v6-agent-002": "cancelled",
+      "v6-agent-003": "completed",
+      "v6-agent-004": "cancelled",
+      "v6-agent-005": "completed"
+    },
+    "elapsed_ms": {
+      "v6-agent-001": 1207,
+      "v6-agent-002": 2,
+      "v6-agent-003": 1206,
+      "v6-agent-004": 0,
+      "v6-agent-005": 1206
+    },
+    "delivered_ids": [
+      "v6-agent-001",
+      "v6-agent-002",
+      "v6-agent-003",
+      "v6-agent-004",
+      "v6-agent-005"
+    ]
+  }
+}

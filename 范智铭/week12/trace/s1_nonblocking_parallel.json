@@ -1,0 +1,962 @@
+{
+  "events": [
+    {
+      "seq": 1,
+      "ts": "2027-01-01T04:58:00.294Z",
+      "type": "llm.request",
+      "data": {
+        "round": 1,
+        "message_count": 2,
+        "tools": [
+          "echo",
+          "spawn_agent",
+          "wait_agent",
+          "cancel_agent",
+          "list_agents"
+        ],
+        "model": "mock-main",
+        "web_search": false,
+        "skills": [],
+        "system_chars": 31,
+        "skill_index_chars": 0
+      }
+    },
+    {
+      "seq": 2,
+      "ts": "2027-01-01T04:58:00.294Z",
+      "type": "llm.response",
+      "data": {
+        "round": 1,
+        "content": "",
+        "tool_calls": [
+          {
+            "id": "spawn-1",
+            "name": "spawn_agent",
+            "arguments": {
+              "task": "调研北京最近三天的新闻，用 sleep 工具模拟耗时后给出 3 条要点",
+              "name": "beijing"
+            },
+            "arguments_raw": "{\"task\": \"调研北京最近三天的新闻，用 sleep 工具模拟耗时后给出 3 条要点\", \"name\": \"beijing\"}",
+            "parse_error": null
+          },
+          {
+            "id": "spawn-2",
+            "name": "spawn_agent",
+            "arguments": {
+              "task": "调研上海最近三天的新闻，用 sleep 工具模拟耗时后给出 3 条要点",
+              "name": "shanghai"
+            },
+            "arguments_raw": "{\"task\": \"调研上海最近三天的新闻，用 sleep 工具模拟耗时后给出 3 条要点\", \"name\": \"shanghai\"}",
+            "parse_error": null
+          },
+          {
+            "id": "spawn-3",
+            "name": "spawn_agent",
+            "arguments": {
+              "task": "调研广州最近三天的新闻，用 sleep 工具模拟耗时后给出 3 条要点",
+              "name": "guangzhou"
+            },
+            "arguments_raw": "{\"task\": \"调研广州最近三天的新闻，用 sleep 工具模拟耗时后给出 3 条要点\", \"name\": \"guangzhou\"}",
+            "parse_error": null
+          }
+        ],
+        "finish_reason": "tool_calls",
+        "usage": {},
+        "annotations": [],
+        "web_search_count": 0
+      }
+    },
+    {
+      "seq": 3,
+      "ts": "2027-01-01T04:58:00.294Z",
+      "type": "tool.call",
+      "data": {
+        "round": 1,
+        "id": "spawn-1",
+        "name": "spawn_agent",
+        "arguments": {
+          "task": "调研北京最近三天的新闻，用 sleep 工具模拟耗时后给出 3 条要点",
+          "name": "beijing"
+        },
+        "parse_error": null
+      }
+    },
+    {
+      "seq": 4,
+      "ts": "2027-01-01T04:58:00.294Z",
+      "type": "subagent.spawned",
+      "data": {
+        "agent_id": "v1-agent-001",
+        "name": "beijing",
+        "depth": 1,
+        "max_steps": 4,
+        "timeout": 15.0,
+        "model": null,
+        "task_preview": "调研北京最近三天的新闻，用 sleep 工具模拟耗时后给出 3 条要点"
+      }
+    },
+    {
+      "seq": 5,
+      "ts": "2027-01-01T04:58:00.294Z",
+      "type": "subagent.started",
+      "data": {
+        "agent_id": "v1-agent-001",
+        "name": "beijing",
+        "depth": 1,
+        "max_steps": 4,
+        "timeout": 15.0,
+        "active": 1,
+        "queued": 0
+      }
+    },
+    {
+      "seq": 6,
+      "ts": "2027-01-01T04:58:00.294Z",
+      "type": "tool.result",
+      "data": {
+        "round": 1,
+        "id": "spawn-1",
+        "name": "spawn_agent",
+        "ok": true,
+        "content": "{\"ok\": true, \"agent_id\": \"v1-agent-001\", \"name\": \"beijing\", \"status\": \"running\", \"depth\": 1, \"max_steps\": 4, \"timeout\": 15.0, \"message\": \"已派发；不要等待结果，继续做别的事，完成通知会在后续轮次自动注入\"}",
+        "metadata": {
+          "ok": true,
+          "agent_id": "v1-agent-001",
+          "name": "beijing",
+          "status": "running",
+          "depth": 1,
+          "max_steps": 4,
+          "timeout": 15.0,
+          "message": "已派发；不要等待结果，继续做别的事，完成通知会在后续轮次自动注入"
+        },
+        "error": null
+      }
+    },
+    {
+      "seq": 7,
+      "ts": "2027-01-01T04:58:00.294Z",
+      "type": "tool.call",
+      "data": {
+        "round": 1,
+        "id": "spawn-2",
+        "name": "spawn_agent",
+        "arguments": {
+          "task": "调研上海最近三天的新闻，用 sleep 工具模拟耗时后给出 3 条要点",
+          "name": "shanghai"
+        },
+        "parse_error": null
+      }
+    },
+    {
+      "seq": 8,
+      "ts": "2027-01-01T04:58:00.295Z",
+      "type": "subagent.spawned",
+      "data": {
+        "agent_id": "v1-agent-002",
+        "name": "shanghai",
+        "depth": 1,
+        "max_steps": 4,
+        "timeout": 15.0,
+        "model": null,
+        "task_preview": "调研上海最近三天的新闻，用 sleep 工具模拟耗时后给出 3 条要点"
+      }
+    },
+    {
+      "seq": 9,
+      "ts": "2027-01-01T04:58:00.295Z",
+      "type": "subagent.started",
+      "data": {
+        "agent_id": "v1-agent-002",
+        "name": "shanghai",
+        "depth": 1,
+        "max_steps": 4,
+        "timeout": 15.0,
+        "active": 2,
+        "queued": 0
+      }
+    },
+    {
+      "seq": 10,
+      "ts": "2027-01-01T04:58:00.295Z",
+      "type": "tool.result",
+      "data": {
+        "round": 1,
+        "id": "spawn-2",
+        "name": "spawn_agent",
+        "ok": true,
+        "content": "{\"ok\": true, \"agent_id\": \"v1-agent-002\", \"name\": \"shanghai\", \"status\": \"running\", \"depth\": 1, \"max_steps\": 4, \"timeout\": 15.0, \"message\": \"已派发；不要等待结果，继续做别的事，完成通知会在后续轮次自动注入\"}",
+        "metadata": {
+          "ok": true,
+          "agent_id": "v1-agent-002",
+          "name": "shanghai",
+          "status": "running",
+          "depth": 1,
+          "max_steps": 4,
+          "timeout": 15.0,
+          "message": "已派发；不要等待结果，继续做别的事，完成通知会在后续轮次自动注入"
+        },
+        "error": null
+      }
+    },
+    {
+      "seq": 11,
+      "ts": "2027-01-01T04:58:00.295Z",
+      "type": "tool.call",
+      "data": {
+        "round": 1,
+        "id": "spawn-3",
+        "name": "spawn_agent",
+        "arguments": {
+          "task": "调研广州最近三天的新闻，用 sleep 工具模拟耗时后给出 3 条要点",
+          "name": "guangzhou"
+        },
+        "parse_error": null
+      }
+    },
+    {
+      "seq": 12,
+      "ts": "2027-01-01T04:58:00.295Z",
+      "type": "subagent.spawned",
+      "data": {
+        "agent_id": "v1-agent-003",
+        "name": "guangzhou",
+        "depth": 1,
+        "max_steps": 4,
+        "timeout": 15.0,
+        "model": null,
+        "task_preview": "调研广州最近三天的新闻，用 sleep 工具模拟耗时后给出 3 条要点"
+      }
+    },
+    {
+      "seq": 13,
+      "ts": "2027-01-01T04:58:00.296Z",
+      "type": "subagent.started",
+      "data": {
+        "agent_id": "v1-agent-003",
+        "name": "guangzhou",
+        "depth": 1,
+        "max_steps": 4,
+        "timeout": 15.0,
+        "active": 3,
+        "queued": 0
+      }
+    },
+    {
+      "seq": 14,
+      "ts": "2027-01-01T04:58:00.296Z",
+      "type": "tool.result",
+      "data": {
+        "round": 1,
+        "id": "spawn-3",
+        "name": "spawn_agent",
+        "ok": true,
+        "content": "{\"ok\": true, \"agent_id\": \"v1-agent-003\", \"name\": \"guangzhou\", \"status\": \"running\", \"depth\": 1, \"max_steps\": 4, \"timeout\": 15.0, \"message\": \"已派发；不要等待结果，继续做别的事，完成通知会在后续轮次自动注入\"}",
+        "metadata": {
+          "ok": true,
+          "agent_id": "v1-agent-003",
+          "name": "guangzhou",
+          "status": "running",
+          "depth": 1,
+          "max_steps": 4,
+          "timeout": 15.0,
+          "message": "已派发；不要等待结果，继续做别的事，完成通知会在后续轮次自动注入"
+        },
+        "error": null
+      }
+    },
+    {
+      "seq": 15,
+      "ts": "2027-01-01T04:58:00.296Z",
+      "type": "llm.request",
+      "data": {
+        "round": 2,
+        "message_count": 6,
+        "tools": [
+          "echo",
+          "spawn_agent",
+          "wait_agent",
+          "cancel_agent",
+          "list_agents"
+        ],
+        "model": "mock-main",
+        "web_search": false,
+        "skills": [],
+        "system_chars": 31,
+        "skill_index_chars": 0
+      }
+    },
+    {
+      "seq": 16,
+      "ts": "2027-01-01T04:58:00.297Z",
+      "type": "llm.response",
+      "data": {
+        "round": 2,
+        "content": "",
+        "tool_calls": [
+          {
+            "id": "toolA",
+            "name": "echo",
+            "arguments": {
+              "text": "main-tool-A"
+            },
+            "arguments_raw": "{\"text\": \"main-tool-A\"}",
+            "parse_error": null
+          }
+        ],
+        "finish_reason": "tool_calls",
+        "usage": {},
+        "annotations": [],
+        "web_search_count": 0
+      }
+    },
+    {
+      "seq": 17,
+      "ts": "2027-01-01T04:58:00.297Z",
+      "type": "tool.call",
+      "data": {
+        "round": 2,
+        "id": "toolA",
+        "name": "echo",
+        "arguments": {
+          "text": "main-tool-A"
+        },
+        "parse_error": null
+      }
+    },
+    {
+      "seq": 18,
+      "ts": "2027-01-01T04:58:00.297Z",
+      "type": "tool.result",
+      "data": {
+        "round": 2,
+        "id": "toolA",
+        "name": "echo",
+        "ok": true,
+        "content": "echo:main-tool-A",
+        "metadata": {},
+        "error": null
+      }
+    },
+    {
+      "seq": 19,
+      "ts": "2027-01-01T04:58:00.297Z",
+      "type": "llm.request",
+      "data": {
+        "round": 3,
+        "message_count": 8,
+        "tools": [
+          "echo",
+          "spawn_agent",
+          "wait_agent",
+          "cancel_agent",
+          "list_agents"
+        ],
+        "model": "mock-main",
+        "web_search": false,
+        "skills": [],
+        "system_chars": 31,
+        "skill_index_chars": 0
+      }
+    },
+    {
+      "seq": 20,
+      "ts": "2027-01-01T04:58:00.297Z",
+      "type": "llm.response",
+      "data": {
+        "round": 3,
+        "content": "",
+        "tool_calls": [
+          {
+            "id": "toolB",
+            "name": "echo",
+            "arguments": {
+              "text": "main-tool-B"
+            },
+            "arguments_raw": "{\"text\": \"main-tool-B\"}",
+            "parse_error": null
+          }
+        ],
+        "finish_reason": "tool_calls",
+        "usage": {},
+        "annotations": [],
+        "web_search_count": 0
+      }
+    },
+    {
+      "seq": 21,
+      "ts": "2027-01-01T04:58:00.297Z",
+      "type": "tool.call",
+      "data": {
+        "round": 3,
+        "id": "toolB",
+        "name": "echo",
+        "arguments": {
+          "text": "main-tool-B"
+        },
+        "parse_error": null
+      }
+    },
+    {
+      "seq": 22,
+      "ts": "2027-01-01T04:58:00.297Z",
+      "type": "tool.result",
+      "data": {
+        "round": 3,
+        "id": "toolB",
+        "name": "echo",
+        "ok": true,
+        "content": "echo:main-tool-B",
+        "metadata": {},
+        "error": null
+      }
+    },
+    {
+      "seq": 23,
+      "ts": "2027-01-01T04:58:00.297Z",
+      "type": "llm.request",
+      "data": {
+        "round": 4,
+        "message_count": 10,
+        "tools": [
+          "echo",
+          "spawn_agent",
+          "wait_agent",
+          "cancel_agent",
+          "list_agents"
+        ],
+        "model": "mock-main",
+        "web_search": false,
+        "skills": [],
+        "system_chars": 31,
+        "skill_index_chars": 0
+      }
+    },
+    {
+      "seq": 24,
+      "ts": "2027-01-01T04:58:00.297Z",
+      "type": "llm.response",
+      "data": {
+        "round": 4,
+        "content": "已派发三个调研子代理；它们完成后我会汇总。",
+        "tool_calls": [],
+        "finish_reason": "stop",
+        "usage": {},
+        "annotations": [],
+        "web_search_count": 0
+      }
+    },
+    {
+      "seq": 25,
+      "ts": "2027-01-01T04:58:00.297Z",
+      "type": "subagent.wait",
+      "data": {
+        "round": 4,
+        "active": [
+          "v1-agent-001",
+          "v1-agent-002",
+          "v1-agent-003"
+        ],
+        "reason": "main_final_deferred_until_subagents_done"
+      }
+    },
+    {
+      "seq": 26,
+      "ts": "2027-01-01T04:58:03.423Z",
+      "type": "subagent.completed",
+      "data": {
+        "agent_id": "v1-agent-003",
+        "name": "guangzhou",
+        "status": "completed",
+        "depth": 1,
+        "steps": 2,
+        "elapsed_ms": 3127,
+        "result": {
+          "id": "v1-agent-003",
+          "status": "completed",
+          "summary": "广州调研完成：3 条要点",
+          "steps": 2,
+          "elapsed_ms": 3127
+        }
+      }
+    },
+    {
+      "seq": 27,
+      "ts": "2027-01-01T04:58:03.423Z",
+      "type": "subagent.completed",
+      "data": {
+        "agent_id": "v1-agent-002",
+        "name": "shanghai",
+        "status": "completed",
+        "depth": 1,
+        "steps": 2,
+        "elapsed_ms": 3128,
+        "result": {
+          "id": "v1-agent-002",
+          "status": "completed",
+          "summary": "上海调研完成：3 条要点",
+          "steps": 2,
+          "elapsed_ms": 3128
+        }
+      }
+    },
+    {
+      "seq": 28,
+      "ts": "2027-01-01T04:58:03.423Z",
+      "type": "subagent.completed",
+      "data": {
+        "agent_id": "v1-agent-001",
+        "name": "beijing",
+        "status": "completed",
+        "depth": 1,
+        "steps": 2,
+        "elapsed_ms": 3129,
+        "result": {
+          "id": "v1-agent-001",
+          "status": "completed",
+          "summary": "北京调研完成：3 条要点",
+          "steps": 2,
+          "elapsed_ms": 3129
+        }
+      }
+    },
+    {
+      "seq": 29,
+      "ts": "2027-01-01T04:58:03.423Z",
+      "type": "subagent.delivered",
+      "data": {
+        "agent_id": "v1-agent-003",
+        "name": "guangzhou",
+        "status": "completed",
+        "result": {
+          "id": "v1-agent-003",
+          "status": "completed",
+          "summary": "广州调研完成：3 条要点",
+          "steps": 2,
+          "elapsed_ms": 3127
+        }
+      }
+    },
+    {
+      "seq": 30,
+      "ts": "2027-01-01T04:58:03.423Z",
+      "type": "subagent.delivered",
+      "data": {
+        "agent_id": "v1-agent-001",
+        "name": "beijing",
+        "status": "completed",
+        "result": {
+          "id": "v1-agent-001",
+          "status": "completed",
+          "summary": "北京调研完成：3 条要点",
+          "steps": 2,
+          "elapsed_ms": 3129
+        }
+      }
+    },
+    {
+      "seq": 31,
+      "ts": "2027-01-01T04:58:03.423Z",
+      "type": "subagent.delivered",
+      "data": {
+        "agent_id": "v1-agent-002",
+        "name": "shanghai",
+        "status": "completed",
+        "result": {
+          "id": "v1-agent-002",
+          "status": "completed",
+          "summary": "上海调研完成：3 条要点",
+          "steps": 2,
+          "elapsed_ms": 3128
+        }
+      }
+    },
+    {
+      "seq": 32,
+      "ts": "2027-01-01T04:58:03.423Z",
+      "type": "subagent.injected",
+      "data": {
+        "round": 5,
+        "count": 3,
+        "agent_ids": [
+          "v1-agent-003",
+          "v1-agent-001",
+          "v1-agent-002"
+        ],
+        "statuses": [
+          "completed",
+          "completed",
+          "completed"
+        ],
+        "content": "[子代理完成通知]\n有 3 个子代理结束。以下是 Harness 注入的结构化结果（子代理的中间工具调用与工具结果没有进入主上下文）：\n{\"agent_id\": \"v1-agent-003\", \"name\": \"guangzhou\", \"status\": \"completed\", \"task\": \"调研广州最近三天的新闻，用 sleep 工具模拟耗时后给出 3 条要点\", \"result\": {\"id\": \"v1-agent-003\", \"status\": \"completed\", \"summary\": \"广州调研完成：3 条要点\", \"steps\": 2, \"elapsed_ms\": 3127}}\n{\"agent_id\": \"v1-agent-001\", \"name\": \"beijing\", \"status\": \"completed\", \"task\": \"调研北京最近三天的新闻，用 sleep 工具模拟耗时后给出 3 条要点\", \"result\": {\"id\": \"v1-agent-001\", \"status\": \"completed\", \"summary\": \"北京调研完成：3 条要点\", \"steps\": 2, \"elapsed_ms\": 3129}}\n{\"agent_id\": \"v1-agent-002\", \"name\": \"shanghai\", \"status\": \"completed\", \"task\": \"调研上海最近三天的新闻，用 sleep 工具模拟耗时后给出 3 条要点\", \"result\": {\"id\": \"v1-agent-002\", \"status\": \"completed\", \"summary\": \"上海调研完成：3 条要点\", \"steps\": 2, \"elapsed_ms\": 3128}}\n请根据这些结果继续当前任务；如果全部子代理都已结束，请向用户汇总。"
+      }
+    },
+    {
+      "seq": 33,
+      "ts": "2027-01-01T04:58:03.423Z",
+      "type": "llm.request",
+      "data": {
+        "round": 5,
+        "message_count": 12,
+        "tools": [
+          "echo",
+          "spawn_agent",
+          "wait_agent",
+          "cancel_agent",
+          "list_agents"
+        ],
+        "model": "mock-main",
+        "web_search": false,
+        "skills": [],
+        "system_chars": 31,
+        "skill_index_chars": 0
+      }
+    },
+    {
+      "seq": 34,
+      "ts": "2027-01-01T04:58:03.424Z",
+      "type": "llm.response",
+      "data": {
+        "round": 5,
+        "content": "",
+        "tool_calls": [
+          {
+            "id": "toolC",
+            "name": "echo",
+            "arguments": {
+              "text": "post-notification"
+            },
+            "arguments_raw": "{\"text\": \"post-notification\"}",
+            "parse_error": null
+          }
+        ],
+        "finish_reason": "tool_calls",
+        "usage": {},
+        "annotations": [],
+        "web_search_count": 0
+      }
+    },
+    {
+      "seq": 35,
+      "ts": "2027-01-01T04:58:03.424Z",
+      "type": "tool.call",
+      "data": {
+        "round": 5,
+        "id": "toolC",
+        "name": "echo",
+        "arguments": {
+          "text": "post-notification"
+        },
+        "parse_error": null
+      }
+    },
+    {
+      "seq": 36,
+      "ts": "2027-01-01T04:58:03.424Z",
+      "type": "tool.result",
+      "data": {
+        "round": 5,
+        "id": "toolC",
+        "name": "echo",
+        "ok": true,
+        "content": "echo:post-notification",
+        "metadata": {},
+        "error": null
+      }
+    },
+    {
+      "seq": 37,
+      "ts": "2027-01-01T04:58:03.424Z",
+      "type": "llm.request",
+      "data": {
+        "round": 6,
+        "message_count": 14,
+        "tools": [
+          "echo",
+          "spawn_agent",
+          "wait_agent",
+          "cancel_agent",
+          "list_agents"
+        ],
+        "model": "mock-main",
+        "web_search": false,
+        "skills": [],
+        "system_chars": 31,
+        "skill_index_chars": 0
+      }
+    },
+    {
+      "seq": 38,
+      "ts": "2027-01-01T04:58:03.424Z",
+      "type": "llm.response",
+      "data": {
+        "round": 6,
+        "content": "三地调研汇总：北京、上海、广州各 3 条要点（mock）。",
+        "tool_calls": [],
+        "finish_reason": "stop",
+        "usage": {},
+        "annotations": [],
+        "web_search_count": 0
+      }
+    },
+    {
+      "seq": 39,
+      "ts": "2027-01-01T04:58:03.424Z",
+      "type": "assistant.message",
+      "data": {
+        "content": "三地调研汇总：北京、上海、广州各 3 条要点（mock）。",
+        "rounds": 6,
+        "tool_calls": 6,
+        "skills": []
+      }
+    }
+  ],
+  "agents": [
+    {
+      "id": "v1-agent-001",
+      "name": "beijing",
+      "task": "调研北京最近三天的新闻，用 sleep 工具模拟耗时后给出 3 条要点",
+      "depth": 1,
+      "parent_id": null,
+      "status": "completed",
+      "steps": 2,
+      "max_steps": 4,
+      "timeout": 15.0,
+      "model": null,
+      "created_at": "2027-01-01T04:58:00.294Z",
+      "started_at": "2027-01-01T04:58:00.294Z",
+      "finished_at": "2027-01-01T04:58:03.423Z",
+      "elapsed_ms": 3129,
+      "delivered": true,
+      "result": {
+        "id": "v1-agent-001",
+        "status": "completed",
+        "summary": "北京调研完成：3 条要点",
+        "steps": 2,
+        "elapsed_ms": 3129
+      },
+      "error": null
+    },
+    {
+      "id": "v1-agent-002",
+      "name": "shanghai",
+      "task": "调研上海最近三天的新闻，用 sleep 工具模拟耗时后给出 3 条要点",
+      "depth": 1,
+      "parent_id": null,
+      "status": "completed",
+      "steps": 2,
+      "max_steps": 4,
+      "timeout": 15.0,
+      "model": null,
+      "created_at": "2027-01-01T04:58:00.295Z",
+      "started_at": "2027-01-01T04:58:00.295Z",
+      "finished_at": "2027-01-01T04:58:03.423Z",
+      "elapsed_ms": 3128,
+      "delivered": true,
+      "result": {
+        "id": "v1-agent-002",
+        "status": "completed",
+        "summary": "上海调研完成：3 条要点",
+        "steps": 2,
+        "elapsed_ms": 3128
+      },
+      "error": null
+    },
+    {
+      "id": "v1-agent-003",
+      "name": "guangzhou",
+      "task": "调研广州最近三天的新闻，用 sleep 工具模拟耗时后给出 3 条要点",
+      "depth": 1,
+      "parent_id": null,
+      "status": "completed",
+      "steps": 2,
+      "max_steps": 4,
+      "timeout": 15.0,
+      "model": null,
+      "created_at": "2027-01-01T04:58:00.295Z",
+      "started_at": "2027-01-01T04:58:00.295Z",
+      "finished_at": "2027-01-01T04:58:03.423Z",
+      "elapsed_ms": 3127,
+      "delivered": true,
+      "result": {
+        "id": "v1-agent-003",
+        "status": "completed",
+        "summary": "广州调研完成：3 条要点",
+        "steps": 2,
+        "elapsed_ms": 3127
+      },
+      "error": null
+    }
+  ],
+  "main_messages": [
+    {
+      "role": "system",
+      "content": "你是主代理；需要并行子任务时用 spawn_agent 派发。"
+    },
+    {
+      "role": "user",
+      "content": "同时调研北京、上海、广州"
+    },
+    {
+      "role": "assistant",
+      "content": null,
+      "tool_calls": [
+        {
+          "id": "spawn-1",
+          "type": "function",
+          "function": {
+            "name": "spawn_agent",
+            "arguments": "{\"task\": \"调研北京最近三天的新闻，用 sleep 工具模拟耗时后给出 3 条要点\", \"name\": \"beijing\"}"
+          }
+        },
+        {
+          "id": "spawn-2",
+          "type": "function",
+          "function": {
+            "name": "spawn_agent",
+            "arguments": "{\"task\": \"调研上海最近三天的新闻，用 sleep 工具模拟耗时后给出 3 条要点\", \"name\": \"shanghai\"}"
+          }
+        },
+        {
+          "id": "spawn-3",
+          "type": "function",
+          "function": {
+            "name": "spawn_agent",
+            "arguments": "{\"task\": \"调研广州最近三天的新闻，用 sleep 工具模拟耗时后给出 3 条要点\", \"name\": \"guangzhou\"}"
+          }
+        }
+      ]
+    },
+    {
+      "role": "tool",
+      "tool_call_id": "spawn-1",
+      "content": "{\"ok\": true, \"agent_id\": \"v1-agent-001\", \"name\": \"beijing\", \"status\": \"running\", \"depth\": 1, \"max_steps\": 4, \"timeout\": 15.0, \"message\": \"已派发；不要等待结果，继续做别的事，完成通知会在后续轮次自动注入\"}"
+    },
+    {
+      "role": "tool",
+      "tool_call_id": "spawn-2",
+      "content": "{\"ok\": true, \"agent_id\": \"v1-agent-002\", \"name\": \"shanghai\", \"status\": \"running\", \"depth\": 1, \"max_steps\": 4, \"timeout\": 15.0, \"message\": \"已派发；不要等待结果，继续做别的事，完成通知会在后续轮次自动注入\"}"
+    },
+    {
+      "role": "tool",
+      "tool_call_id": "spawn-3",
+      "content": "{\"ok\": true, \"agent_id\": \"v1-agent-003\", \"name\": \"guangzhou\", \"status\": \"running\", \"depth\": 1, \"max_steps\": 4, \"timeout\": 15.0, \"message\": \"已派发；不要等待结果，继续做别的事，完成通知会在后续轮次自动注入\"}"
+    },
+    {
+      "role": "assistant",
+      "content": null,
+      "tool_calls": [
+        {
+          "id": "toolA",
+          "type": "function",
+          "function": {
+            "name": "echo",
+            "arguments": "{\"text\": \"main-tool-A\"}"
+          }
+        }
+      ]
+    },
+    {
+      "role": "tool",
+      "tool_call_id": "toolA",
+      "content": "echo:main-tool-A"
+    },
+    {
+      "role": "assistant",
+      "content": null,
+      "tool_calls": [
+        {
+          "id": "toolB",
+          "type": "function",
+          "function": {
+            "name": "echo",
+            "arguments": "{\"text\": \"main-tool-B\"}"
+          }
+        }
+      ]
+    },
+    {
+      "role": "tool",
+      "tool_call_id": "toolB",
+      "content": "echo:main-tool-B"
+    },
+    {
+      "role": "assistant",
+      "content": "已派发三个调研子代理；它们完成后我会汇总。"
+    },
+    {
+      "role": "user",
+      "content": "[子代理完成通知]\n有 3 个子代理结束。以下是 Harness 注入的结构化结果（子代理的中间工具调用与工具结果没有进入主上下文）：\n{\"agent_id\": \"v1-agent-003\", \"name\": \"guangzhou\", \"status\": \"completed\", \"task\": \"调研广州最近三天的新闻，用 sleep 工具模拟耗时后给出 3 条要点\", \"result\": {\"id\": \"v1-agent-003\", \"status\": \"completed\", \"summary\": \"广州调研完成：3 条要点\", \"steps\": 2, \"elapsed_ms\": 3127}}\n{\"agent_id\": \"v1-agent-001\", \"name\": \"beijing\", \"status\": \"completed\", \"task\": \"调研北京最近三天的新闻，用 sleep 工具模拟耗时后给出 3 条要点\", \"result\": {\"id\": \"v1-agent-001\", \"status\": \"completed\", \"summary\": \"北京调研完成：3 条要点\", \"steps\": 2, \"elapsed_ms\": 3129}}\n{\"agent_id\": \"v1-agent-002\", \"name\": \"shanghai\", \"status\": \"completed\", \"task\": \"调研上海最近三天的新闻，用 sleep 工具模拟耗时后给出 3 条要点\", \"result\": {\"id\": \"v1-agent-002\", \"status\": \"completed\", \"summary\": \"上海调研完成：3 条要点\", \"steps\": 2, \"elapsed_ms\": 3128}}\n请根据这些结果继续当前任务；如果全部子代理都已结束，请向用户汇总。"
+    },
+    {
+      "role": "assistant",
+      "content": null,
+      "tool_calls": [
+        {
+          "id": "toolC",
+          "type": "function",
+          "function": {
+            "name": "echo",
+            "arguments": "{\"text\": \"post-notification\"}"
+          }
+        }
+      ]
+    },
+    {
+      "role": "tool",
+      "tool_call_id": "toolC",
+      "content": "echo:post-notification"
+    },
+    {
+      "role": "assistant",
+      "content": "三地调研汇总：北京、上海、广州各 3 条要点（mock）。"
+    }
+  ],
+  "outbox_files": [
+    "v1-agent-001.jsonl",
+    "v1-agent-002.jsonl",
+    "v1-agent-003.jsonl"
+  ],
+  "scenario": "S1",
+  "name": "V1 非阻塞 + V2 并行",
+  "passed": true,
+  "covers": [
+    "V1",
+    "V2"
+  ],
+  "checks": {
+    "V1_spawn_returns_immediately (<100ms each)": true,
+    "V1_spawn_reports_running": true,
+    "V1_main_does_2_tools_before_children_finish": true,
+    "V1_timeline_spawn_tool_tool_then_completion": true,
+    "V2_three_children_overlap (max>=2)": true,
+    "V2_wall_clock_under_5s": true,
+    "V2_faster_than_serial_sum": true,
+    "V4_each_agent_delivered_exactly_once": true,
+    "V4_notification_injected_before_final_tool": true,
+    "final_answer_aggregates": true
+  },
+  "metrics": {
+    "wall_ms": 3125.0,
+    "serial_baseline_sum_child_elapsed_ms": 9384,
+    "spawn_latencies_ms": [
+      0.0,
+      1.0,
+      1.0
+    ],
+    "spawn_statuses": [
+      "running",
+      "running",
+      "running"
+    ],
+    "max_simultaneous_running": 3,
+    "child_elapsed_ms": [
+      3129,
+      3128,
+      3127
+    ],
+    "injected_rounds": [
+      5
+    ],
+    "final_answer": "三地调研汇总：北京、上海、广州各 3 条要点（mock）。"
+  }
+}

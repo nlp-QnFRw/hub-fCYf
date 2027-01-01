@@ -1,0 +1,155 @@
+{
+  "tokenizer": "F:\\八斗AI学习\\2026下半年正课\\作业\\artifacts\\范智铭\\week10\\models\\qwen3-embedding-0.6b\\tokenizer.json",
+  "exact": true,
+  "date": "2026-12-24",
+  "rows": [
+    {
+      "group": "fixed",
+      "label": "system prompt（含今天日期）",
+      "chars": 471,
+      "tokens": 280,
+      "when": "每轮常驻"
+    },
+    {
+      "group": "fixed",
+      "label": "工具 schema（4 个）",
+      "chars": 2139,
+      "tokens": 765,
+      "when": "每轮随请求发送"
+    },
+    {
+      "group": "fixed",
+      "label": "技能索引 index_block",
+      "chars": 178,
+      "tokens": 105,
+      "when": "每轮常驻（仅 name/description/when_to_use）"
+    },
+    {
+      "group": "skill:daily_news",
+      "label": "参考 references/briefing-format.md",
+      "chars": 2619,
+      "tokens": 1690,
+      "when": "第三层：正文提到才 read_skill_file"
+    },
+    {
+      "group": "skill:daily_news",
+      "label": "参考 references/pitfalls.md",
+      "chars": 2314,
+      "tokens": 1567,
+      "when": "第三层：正文提到才 read_skill_file"
+    },
+    {
+      "group": "skill:daily_news",
+      "label": "参考 references/sources.md",
+      "chars": 2653,
+      "tokens": 1582,
+      "when": "第三层：正文提到才 read_skill_file"
+    },
+    {
+      "group": "skill:daily_news",
+      "label": "脚本 scripts/fetch_news.py（源码）",
+      "chars": 43216,
+      "tokens": 12521,
+      "when": "第三层：只运行不读入上下文（仅计大小）"
+    },
+    {
+      "group": "skill:daily_news",
+      "label": "脚本 scripts/sources.json（源码）",
+      "chars": 2611,
+      "tokens": 979,
+      "when": "第三层：只运行不读入上下文（仅计大小）"
+    },
+    {
+      "group": "skill:daily_news",
+      "label": "SKILL.md 正文",
+      "chars": 3004,
+      "tokens": 1782,
+      "when": "第二层：规则命中或 load_skill 才进入"
+    }
+  ],
+  "skills": [
+    {
+      "name": "daily_news",
+      "description": "抓取并整理当天国内、国际、财经、科技与生活体育新闻，去重排序后生成带来源与时间的每日新闻简报",
+      "when_to_use": "用户说「今天有什么新闻」「每日新闻」「新闻简报」「早报/晚报」「今日要闻」，或让你汇总某天新闻、问今天发生了什么时",
+      "triggers": [
+        "每日新闻",
+        "今日新闻",
+        "新闻简报",
+        "新闻早报",
+        "新闻晚报",
+        "早报",
+        "晚报",
+        "今日要闻",
+        "每日要闻",
+        "今天有什么新闻",
+        "今天新闻",
+        "今天发生了什么",
+        "今天有什么大事",
+        "昨天有什么新闻",
+        "最近新闻",
+        "新闻速览",
+        "新闻汇总",
+        "今天 AI",
+        "今天AI",
+        "AI 新闻",
+        "AI新闻",
+        "科技新闻",
+        "财经新闻",
+        "今天财经",
+        "今天科技",
+        "今天国际",
+        "今天国内"
+      ],
+      "body_chars": 3004,
+      "body_tokens": 1782,
+      "reference_files": [
+        {
+          "path": "references/briefing-format.md",
+          "chars": 2619,
+          "tokens": 1690
+        },
+        {
+          "path": "references/pitfalls.md",
+          "chars": 2314,
+          "tokens": 1567
+        },
+        {
+          "path": "references/sources.md",
+          "chars": 2653,
+          "tokens": 1582
+        }
+      ],
+      "script_files": [
+        {
+          "path": "scripts/fetch_news.py",
+          "chars": 43216
+        },
+        {
+          "path": "scripts/sources.json",
+          "chars": 2611
+        }
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "索引常驻，未命中（只带索引，不调 load_skill）",
+      "formula": "固定开销",
+      "chars": 2788,
+      "tokens": 1150
+    },
+    {
+      "name": "规则命中 daily_news（索引 + 正文）",
+      "formula": "固定开销 + SKILL.md 正文",
+      "chars": 5792,
+      "tokens": 2932
+    },
+    {
+      "name": "若把正文与 references 全部常驻（反事实）",
+      "formula": "固定开销 + 全部正文 + 全部 references",
+      "chars": 13378,
+      "tokens": 7771
+    }
+  ]
+}
