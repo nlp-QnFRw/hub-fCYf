@@ -1,0 +1,290 @@
+{
+  "schema_version": 1,
+  "brand": "siemens",
+  "updated_at": "2026-12-24",
+  "notes": "竞品对比与替换方案。汇川侧数据来自项目内已入库的官方手册切片（.runtime/index.json）与产品目录（data/products.json）；西门子侧来自 siemens.json。结论为售前初筛，落地前须逐项核验功率段、接口、功能安全与认证。",
+  "inovance_ref": {
+    "inovance_sv660n": {
+      "category": "servo",
+      "series": "SV660N",
+      "specs": {
+        "power_range": "0.05–7.5 kW",
+        "comms": "EtherCAT（SV660N 总线型）；SV660 系列产品说明称支持 EtherCAT、Modbus、CANopen、CANlink 和 PROFINET 等协议（按接口选型）",
+        "encoder": "MS1 系列 23 位多圈绝对值编码器",
+        "safety": "支持 CN6 STO 安全端子",
+        "positioning": "中小功率交流伺服，面向半导体、贴片、PCB、搬运、食品加工、机床等"
+      },
+      "sources": [
+        {"title": "SV660N系列伺服用户手册-中文", "page": 3, "note": "功率范围 0.05kW~7.5kW、EtherCAT、MS1 23 位编码器"},
+        {"title": "SV660N系列伺服用户手册-中文", "page": 11, "note": "CN6 STO 安全端子"},
+        {"title": "SV660通用型伺服驱动器", "note": "支持 EtherCAT/Modbus/CANopen/CANlink/PROFINET 通信协议"}
+      ]
+    },
+    "inovance_sv660p": {
+      "category": "servo",
+      "series": "SV660P",
+      "specs": {
+        "power_range": "0.2–7.5 kW（Size A–E）",
+        "comms": "脉冲指令/RS232/RS485；CANopen、CANlink 机型可选",
+        "positioning": "脉冲型伺服，适合由脉冲轴或 IO 控制的定位/调速应用"
+      },
+      "sources": [
+        {"title": "SV660P系列伺服选型手册-中文", "page": 16, "note": "型号命名规则与功率段"},
+        {"title": "SV660P系列伺服选型手册-中文", "page": 14, "note": "CN3/CN4 通信与 CANopen/CANlink 说明"}
+      ]
+    },
+    "inovance_md520": {
+      "category": "inverter",
+      "series": "MD520",
+      "specs": {
+        "power_range": "3AC 380–480V：0.4–630kW；3AC 200–240V：0.4–200kW；1AC 200–240V：0.4–2.2kW",
+        "control": "高性能矢量控制，启动转矩 200%，调速范围 1:500，转矩阶跃响应 2ms 以内",
+        "safety": "STO 选配，符合 SIL3 安全认证规范",
+        "comms": "Modbus（RTU/ASCII/TCP）、PROFIBUS DP、CANlink、CANopen、PROFINET、EtherCAT、EtherNet/IP"
+      },
+      "sources": [
+        {"title": "MD520系列高性能通用变频器", "page": 5, "note": "功率范围、控制性能、通信方式与 STO 选配"},
+        {"title": "MD520系列高性能通用变频器", "page": 4, "note": "STO 选配 SIL3"}
+      ]
+    },
+    "inovance_md500plus": {
+      "category": "inverter",
+      "series": "MD500-PLUS",
+      "specs": {
+        "power_range": "按功率选型样本核对（本次未入库功率表）",
+        "control": "VF/SVC/FVC/PMVVC；异步机 SVC 调速比 1:1000；同步机控制与节能算法",
+        "comms": "Modbus-485、CANlink、CANopen、EtherCAT、Profinet、EtherNet/IP",
+        "positioning": "通用高性能电流矢量变频器，覆盖纺织、印刷、拉丝、机床、包装、玻璃、食品、风机、水泵等"
+      },
+      "sources": [
+        {"title": "MD500-PLUS系列高性能矢量型变频器", "note": "产品介绍与通信类型"}
+      ]
+    },
+    "inovance_md290": {
+      "category": "inverter",
+      "series": "MD290",
+      "specs": {
+        "power_range": "380–480V 三相（功率段按样本核对，本次未入库功率表）",
+        "features": "CE/UL/CUL/ROHS；内置 H 级绝缘直流电抗器；PID；飞车启动；智能节能；独立风道",
+        "comms": "支持多种总线通讯（按选配）"
+      },
+      "sources": [
+        {"title": "MD290通用型变频器", "note": "产品介绍与特性"}
+      ]
+    },
+    "inovance_h5u": {
+      "category": "plc",
+      "series": "H5U",
+      "specs": {
+        "axes": "8 轴（EtherCAT 最大 8 轴 + 本地脉冲最大 4 轴）",
+        "io": "最多扩展 16 个 IO 模块，支持热插拔",
+        "memory": "200K 步用户程序；2MB 程序数据（256KB 掉电保持）",
+        "comms": "EtherCAT、Modbus TCP、Socket、RS485；手册修订记录显示已补充 PROFINET 连接内容",
+        "power": "24V，1.5A"
+      },
+      "sources": [
+        {"title": "H5U系列可编程逻辑控制器用户手册", "page": 11, "note": "一般规格：轴数、扩展、存储、通信"},
+        {"title": "H5U系列可编程逻辑控制器用户手册", "page": 3, "note": "A09 版本修订记录：新增 PROFINET 连接内容"}
+      ]
+    },
+    "inovance_am400": {
+      "category": "plc",
+      "series": "AM400",
+      "specs": {
+        "type": "经济型中型 PLC，符合 IEC 61131-3（IL/LD/FBD/SFC/CFC/ST）",
+        "comms": "EtherCAT 运动控制、CAN、RS485；可扩展本地 IO",
+        "memory": "程序容量 10M Word，数据容量 8M Word，支持 TF 扩展"
+      },
+      "sources": [
+        {"title": "AM400系列经济型中型PLC", "note": "产品介绍与特性"}
+      ]
+    },
+    "inovance_it7070t": {
+      "category": "hmi",
+      "series": "IT7070T（IT7000 系列）",
+      "specs": {
+        "display": "7 英寸，800×480",
+        "system": "Linux 平台、Android 风格界面，InoTouchPad 组态，支持 VNC/脚本/离线模拟",
+        "protocols": "支持西门子 S7-1200/1500（Ethernet）、S7-200 SMART（PPI/以太网）及 Modbus 等主流协议",
+        "interfaces": "USB 或以太网连接 PC"
+      },
+      "sources": [
+        {"title": "IT7000系列HMI产品选型-中文", "page": 14, "note": "屏幕尺寸与分辨率"},
+        {"title": "IT7000系列HMI产品与多设备通信手册-中文", "page": 63, "note": "西门子 S7-1200/1500 Ethernet 协议配置"},
+        {"title": "IT7000系列HMI产品与多设备通信手册-中文", "page": 69, "note": "西门子 S7-200 SMART PPI 协议配置"}
+      ]
+    },
+    "inovance_gl20": {
+      "category": "io",
+      "series": "GL20",
+      "specs": {
+        "form": "刀片式扩展模块，机身薄至 12mm，微秒级响应（产品说明）",
+        "bus": "耦合器型号覆盖 EtherCAT（GL20-RTU-ECT 系列）、EtherNet/IP（GL20-RTU-EIP 系列）、PROFINET（GL20-RTU-PN 系列）",
+        "catalog": "本地产品目录收录 133 个 GL20 型号/附件"
+      },
+      "sources": [
+        {"title": "GL20 系列刀片式扩展模块", "note": "产品说明"},
+        {"title": "data/products.json（汇川官网产品目录快照）", "note": "GL20 型号清单"}
+      ]
+    }
+  },
+  "comparisons": [
+    {
+      "category": "servo",
+      "siemens_id": "siemens_sinamics_v90",
+      "siemens_series": "SINAMICS V90",
+      "inovance_ref": ["inovance_sv660n", "inovance_sv660p"],
+      "verdict": "可替换（需评估）",
+      "confidence": "中",
+      "siemens_edge": ["TIA Portal/Startdrive 与 S7-1200/1500 T-CPU 原生集成", "PN/PTI 双版本清晰，集成制动电阻与 STO", "全球备件与认证体系成熟"],
+      "inovance_edge": ["SV660N 功率段 0.05–7.5kW，覆盖 7kW 以内 V90 应用", "EtherCAT 总线、23 位多圈绝对值编码器", "SV660 系列同时覆盖脉冲、PROFINET 等接口形态，可按控制器总线选型"],
+      "risks": ["V90 已公告 PM400 停产（2025-10-01 起），新增项目不应再以 V90 为长期基准，应改用 S200 对比", "PROFINET 机型替换要核对 SV660 具体型号的接口与 GSDML/组态文件", "电机、线缆、编码器接口与制动电阻需整套核对，不能只换驱动器"],
+      "migration_steps": ["确认控制器总线（PROFINET/脉冲/EtherCAT）与轴数、功率段", "按 SV660 型号表选择对应接口机型与 MS1 电机", "重做驱动器参数与运动控制组态（TIA 工艺对象 → 汇川/第三方配置）", "复核 STO 接线与安全回路，按现场规程验证"]
+    },
+    {
+      "category": "servo",
+      "siemens_id": "siemens_sinamics_s200",
+      "siemens_series": "SINAMICS S200",
+      "inovance_ref": ["inovance_sv660n", "inovance_sv660p"],
+      "verdict": "部分可替换（需按性能档评估）",
+      "confidence": "中",
+      "siemens_edge": ["350% 过载（0.75kW 及以下）", "STO/SS1-t 达 SIL3/PL e", "21+12 位多圈绝对值编码器、DriveSim 仿真", "TIA 生态与全球认证"],
+      "inovance_edge": ["SV660N 功率段 0.05–7.5kW、23 位多圈绝对值", "EtherCAT 总线与多协议接口可选", "本地服务与成本优势"],
+      "risks": ["S200 为新一代平台，功能安全等级（SS1-t/SIL3）与过载能力需逐项对照；SV660N 的 STO 能力需按安全回路设计核实", "若客户要求 SIL3/PL e 的 SS1-t，需评估更高端汇川系列或保留西门子方案", "编码器分辨率标称口径不同（21 位 vs 23 位），需按实际精度需求验证"],
+      "migration_steps": ["列出原 S200 的功率、过载、安全功能与编码器需求", "按需求匹配 SV660N 或更高端 SV670/SV680（不在本次基线内）", "做带载动态与温升验证后再批量替换"]
+    },
+    {
+      "category": "inverter",
+      "siemens_id": "siemens_sinamics_g120c",
+      "siemens_series": "SINAMICS G120C",
+      "inovance_ref": ["inovance_md520"],
+      "verdict": "可替换（需评估）",
+      "confidence": "中",
+      "siemens_edge": ["0.55–132kW 覆盖广、七种机架、并排安装不降额", "集成 STO，TIA Portal 集成诊断", "PROFINET/EtherNet/IP/PROFIBUS/Modbus RTU 全总线", "BOP-2/IOP-2/SD 卡克隆与 Smart Access 无线调试"],
+      "inovance_edge": ["MD520 覆盖 0.4–630kW，功率段更宽", "矢量控制性能（200% 启动转矩、2ms 转矩阶跃）", "支持 Modbus/PROFIBUS DP/CANopen/PROFINET/EtherCAT/EtherNet/IP", "STO 选配可达 SIL3"],
+      "risks": ["G120C 的 STO 为集成配置，MD520 的 STO 为选配，需确认订货型号", "控制模式/参数体系不同，TIA 库与克隆流程需重新建立", "EMC 滤波器、制动单元与电抗器配置需逐项核对"],
+      "migration_steps": ["核对功率、过载（HO/LO）、电压等级与安装尺寸", "确认通讯卡/总线与 STO 选配型号", "按负载类型（泵/风机/恒转矩）复核定参数与 V/f 或矢量模式"]
+    },
+    {
+      "category": "inverter",
+      "siemens_id": "siemens_sinamics_g120x",
+      "siemens_series": "SINAMICS G120X",
+      "inovance_ref": ["inovance_md500plus"],
+      "verdict": "部分可替换（泵/风机场景需评估）",
+      "confidence": "中低",
+      "siemens_edge": ["0.75–630kW 基础设施专用系列", "多泵级联、管道填充、空化检测、保持运行、飞车重启等泵/风机专用功能", "≤250kW 集成直流电抗器；ECO/旁路节能；效率 >98%", "SIL3 集成安全功能"],
+      "inovance_edge": ["MD500-PLUS 覆盖风机、水泵等通用场景，支持同步机与 SVC 1:1000", "多总线支持与本地服务"],
+      "risks": ["G120X 的泵控专用功能（多泵级联/空化检测/管道填充）在 MD500-PLUS 上是否等价需逐项确认；如缺失需评估汇川行业专机系列", "功率段需按 MD500-PLUS 样本核对是否覆盖 0.75–630kW 全段", "基础设施项目对谐波、旁路与能效计算要求高，需专项核算"],
+      "migration_steps": ["列出原 G120X 的泵控功能清单与能效要求", "按功率段与功能匹配 MD500-PLUS 或汇川行业专机", "复核电抗器/滤波器/旁路柜方案与多泵控制逻辑"]
+    },
+    {
+      "category": "inverter",
+      "siemens_id": "siemens_sinamics_v20",
+      "siemens_series": "SINAMICS V20",
+      "inovance_ref": ["inovance_md290"],
+      "verdict": "可替换（入门场景）",
+      "confidence": "中",
+      "siemens_edge": ["0.12–30kW 覆盖单相/三相入门段", "内置 PID/ECO/休眠，调试简单", "USS/Modbus RTU，涂层电路板，-10~60°C"],
+      "inovance_edge": ["MD290 通用型，CE/UL/CUL/ROHS，内置 H 级绝缘直流电抗器，PID、飞车启动、智能节能、独立风道", "380–480V 三相覆盖主流工业电网"],
+      "risks": ["MD290 的单相/小功率段与 V20 0.12–3kW 单相段是否完全覆盖需核对样本", "总线协议与面板克隆方式不同", "入门项目对价格敏感，需按实际订货型号比价"],
+      "migration_steps": ["核对电压/相数/功率与过载曲线", "确认通讯方式（Modbus RTU 或端子控制）", "复核制动单元与 EMC 配置"]
+    },
+    {
+      "category": "plc",
+      "siemens_id": "siemens_simatic_s7_1200",
+      "siemens_series": "SIMATIC S7-1200 / G2",
+      "inovance_ref": ["inovance_h5u", "inovance_am400"],
+      "verdict": "需重新设计（程序资产不可直接迁移）",
+      "confidence": "中",
+      "siemens_edge": ["TIA Portal 一体化组态与 S7 生态", "集成 PROFINET、NFC（G2）、故障安全型", "最多 8 轴闭环（PROFIdrive）、丰富 SM/SB/CM 模块", "全球文档与工程师生态"],
+      "inovance_edge": ["H5U：EtherCAT 8 轴、最多 16 个 IO 模块、200K 步程序，适合小型总线设备", "AM400：经济型中型 PLC，EtherCAT/CAN/RS485，程序 10M Word", "本地成本与服务响应"],
+      "risks": ["编程软件与指令体系不同（TIA Portal → AutoShop/InoProShop 等），现有程序需重写或移植", "PROFINET 与 EtherCAT 的运动控制架构不同，轴控与工艺对象需重做", "S7-1200 G2 与上一代硬件不兼容，替换前需明确原设备是哪一代", "功能安全（F-CPU）需求需核对汇川安全 PLC 系列（如 EVO1000EF，不在本次基线）"],
+      "migration_steps": ["盘点 I/O 点数、轴数、通讯协议与安全等级", "按规模选 H5U（小型总线设备）或 AM400/AM600（中型）", "重写控制程序与 HMI 变量表，保留原工艺逻辑做对照测试", "逐轴调试并做联机验收"]
+    },
+    {
+      "category": "plc",
+      "siemens_id": "siemens_simatic_s7_200_smart",
+      "siemens_series": "SIMATIC S7-200 SMART / G2",
+      "inovance_ref": ["inovance_h5u"],
+      "verdict": "可替换（小型设备，需重写程序）",
+      "confidence": "中",
+      "siemens_edge": ["面向中国 OEM 的性价比与 Micro/WIN SMART 生态", "V3.0 双以太网口、PROFINET IO 控制器（8 个 IO 设备）、8 路 200kHz 高速计数", "G2 双信号板、16 扩展模块、电子凸轮/同步"],
+      "inovance_edge": ["H5U：EtherCAT 8 轴 + 本地脉冲 4 轴、Modbus TCP/RS485、200K 步程序", "支持热插拔扩展与本地服务"],
+      "risks": ["Micro/WIN SMART 程序与 H5U 编程体系不同，需重写", "S7-200 SMART 的 PPI/RS485 老设备与扩展模块需整体替换", "G2 的电子凸轮/同步功能需确认 H5U 对应能力"],
+      "migration_steps": ["确认点数、高速计数/脉冲与通讯对象", "以 H5U 重画 I/O 与运动控制方案", "对高速计数/脉冲等关键指标做实测"]
+    },
+    {
+      "category": "hmi",
+      "siemens_id": "siemens_ktp700_basic",
+      "siemens_series": "SIMATIC HMI KTP700 Basic",
+      "inovance_ref": ["inovance_it7070t"],
+      "verdict": "可替换（需重绘画面）",
+      "confidence": "中高",
+      "siemens_edge": ["WinCC Basic（TIA Portal）与 S7-1200/1500 变量无缝", "10MB 用户内存、800×480、8 功能键", "PROFINET 版支持 EtherNet/IP、Modbus TCP", "全球文档与面板生态"],
+      "inovance_edge": ["IT7070T 同为 7 寸 800×480，屏幕规格对等", "IT7000 支持西门子 S7-1200/1500 Ethernet、S7-200 SMART 协议，可在替换 PLC 前先替换 HMI", "Linux/Android 风格、VNC、脚本与 InoTouchPad 组态", "本地服务与成本"],
+      "risks": ["WinCC 工程不能直接导入 InoTouchPad，画面与报警需重绘", "IT7070T 的防护等级/认证/工作温度需按现场核对（本基线未逐项核对）", "若保留 S7-1200 PLC，需按 IT7000 西门子驱动配置连接与变量映射"],
+      "migration_steps": ["导出/整理原 HMI 画面、变量与报警清单", "在 InoTouchPad 重建页面并绑定 S7 变量", "现场联调通信、报警与配方"]
+    },
+    {
+      "category": "io",
+      "siemens_id": "siemens_simatic_et200sp",
+      "siemens_series": "SIMATIC ET 200SP",
+      "inovance_ref": ["inovance_gl20"],
+      "verdict": "部分可替换（按总线与通道核对）",
+      "confidence": "中",
+      "siemens_edge": ["MultiFieldbus：PROFINET/EtherNet/IP/Modbus TCP", "模块级诊断、多热插拔、IO-Link、安全模块 SIL3", "TIA 集成与广泛模块谱系"],
+      "inovance_edge": ["GL20 刀片式 12mm 机身，密度高、微秒级响应", "耦合器覆盖 EtherCAT/EtherNet/IP/PROFINET，133 个型号/附件", "国产本地服务与成本"],
+      "risks": ["GL20 当前耦合器未覆盖 Modbus TCP 直连（按本地型号清单）", "安全 I/O（SIL3）与 IO-Link 等专用模块需逐项确认，必要时保留西门子或另选汇川安全 IO 系列", "TIA GSDML/组态需替换为对应总线配置"],
+      "migration_steps": ["统计点数、信号类型、总线与安全等级", "按耦合器（ECT/EIP/PN）选 GL20 模块组合", "重做组态与接线图，现场做通道级点检"]
+    }
+  ],
+  "replacement_routes": [
+    {
+      "scenario": "电子组装/包装机小型设备：S7-1200 + V90 PN + KTP700",
+      "recommend": ["H5U + SV660N（EtherCAT 总线） + IT7070T"],
+      "alternative": ["若必须保留 PROFINET 主站，可评估 SV660 系列 PROFINET 机型与 H5U PROFINET 连接能力，但需按型号表核对"],
+      "why": "H5U 单机 8 轴 EtherCAT、16 个扩展模块，SV660N 0.05–7.5kW 覆盖 V90 功率段，IT7070T 与 KTP700 同为 7 寸 800×480 且支持西门子 S7 协议，可先从 HMI 替换做起。",
+      "risk": "程序与运动控制需重写；PROFINET 安全/生态绑定场景替换周期长。",
+      "verify": ["带载精度与节拍", "EtherCAT 同步周期", "STO 回路", "HMI 变量/报警一致性"]
+    },
+    {
+      "scenario": "脉冲控制点位/简单定位：V90 PTI + S7-200 SMART",
+      "recommend": ["H5U（本地脉冲 4 轴）或 SV660P + H5U/第三方 PLC"],
+      "why": "SV660P 为脉冲型 0.2–7.5kW，H5U 本地脉冲最大 4 轴 + EtherCAT 8 轴，可平滑升级到总线架构。",
+      "risk": "脉冲接线、编码器反馈与制动电阻配置需逐项核对。",
+      "verify": ["脉冲频率与定位精度", "编码器信号匹配", "制动电阻温升"]
+    },
+    {
+      "scenario": "通用机器变频调速：G120C",
+      "recommend": ["MD520（按功率与 STO 选配）"],
+      "why": "MD520 覆盖 0.4–630kW、矢量性能强、总线选项全；G120C 0.55–132kW 段可直接对标。",
+      "risk": "STO 为选配，需确认订货型号；参数体系与克隆流程需重建。",
+      "verify": ["过载曲线", "EMC 发射", "总线通讯一致性", "STO 认证回路"]
+    },
+    {
+      "scenario": "泵/风机/暖通基础设施：G120X",
+      "recommend": ["MD500-PLUS + 汇川行业专机（如中央空调/泵控系列，按项目确认）"],
+      "why": "MD500-PLUS 支持同步机、多总线与节能算法；对多泵级联/空化检测/管道填充等专用功能需逐项映射。",
+      "risk": "泵控专用功能与能效指标需专项确认，不能只按功率替换。",
+      "verify": ["多泵级联逻辑", "旁路与睡眠模式", "谐波/电能质量", "能效计算口径"]
+    },
+    {
+      "scenario": "入门经济型调速：V20",
+      "recommend": ["MD290（核对相数/功率）"],
+      "why": "MD290 为通用型、CE/UL/CUL/ROHS、内置直流电抗器与 PID，适合泵/风机/包装等基础调速。",
+      "risk": "V20 单相 0.12–3kW 段需确认 MD290 覆盖；入门项目需比价。",
+      "verify": ["单相/三相与功率段", "Modbus RTU 通讯", "制动配置"]
+    },
+    {
+      "scenario": "分布式远程 I/O：ET 200SP",
+      "recommend": ["GL20（按总线选 ECT/EIP/PN 耦合器）"],
+      "why": "GL20 12mm 刀片式、型号覆盖 133 个、耦合器覆盖三大总线，适合紧凑柜内扩展。",
+      "risk": "Modbus TCP 直连与安全 I/O 模块需另核；模块级诊断/热插拔功能需确认等价。",
+      "verify": ["总线一致性与周期", "安全等级", "热插拔与诊断", "通道密度/尺寸"]
+    }
+  ],
+  "not_recommended": [
+    {"scenario": "要求 TIA Portal 故障安全（F-CPU）、PROFIsafe 或全球备件/认证绑定的主机厂车型", "reason": "程序与功能安全认证迁移成本高，替换风险大；建议保留西门子或做专项安全评估。"},
+    {"scenario": "高动态/高精度伺服（S210/S120 类）或 S7-1500T 运动控制应用", "reason": "本次基线仅覆盖 V90/S200 与小型 PLC；高端场景需评估 SV670/SV680 等更高端系列并单独验证。"}
+  ]
+}

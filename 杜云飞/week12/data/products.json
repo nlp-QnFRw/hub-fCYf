@@ -1,0 +1,5701 @@
+[
+  {
+    "id": "47",
+    "code": "IT7000",
+    "title": "IT7000系列全组态化开放式通用HMI",
+    "group": "HMI人机界面",
+    "device": "hmi",
+    "image": "product-47.webp",
+    "url": "https://www.inovance.com/portal/product/details?productId=47",
+    "models": [
+      {
+        "code": "IT7000-AC",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/SC/PS00005550_PDF_CN/B03/IT7070T-AC人机界面用户手册-CN-B03.PDF"
+      },
+      {
+        "code": "IT7070T-INT",
+        "url": "https://www.inovance.com/global/content/details_816_556337.html"
+      },
+      {
+        "code": "IT7100E-INT",
+        "url": "https://www.inovance.com/global/content/details_816_556335.html"
+      }
+    ]
+  },
+  {
+    "id": "492",
+    "code": "GL10",
+    "title": "GL10系列集中式扩展模块",
+    "group": "IO系统",
+    "device": "io",
+    "image": "product-492.webp",
+    "url": "https://www.inovance.com/portal/product/details?productId=492",
+    "models": [
+      {
+        "code": "GL10-0016ER",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/SC/19010754-SC/A10/19010754-SC_A10《GL10-0016ER数字量输出模块用户手册》.pdf"
+      },
+      {
+        "code": "GL10-0016ETN",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/SC/19010752-SC/A06/19010752-SC_A06《GL10-0016ETN数字量输出模块用户手册》.pdf"
+      },
+      {
+        "code": "GL10-0016ETP",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/SC/19010753-SC/A05/19010753-SC_A05《GL10-0016ETP数字量输出模块用户手册》.pdf"
+      },
+      {
+        "code": "GL10-0032ETN",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/SC/19010763-SC/A06/19010763-SC_A06《GL10-0032ETN数字量输出模块用户手册》.pdf"
+      },
+      {
+        "code": "GL10-1600END",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/SC/19010751-SC/A08/19010751-SC_A08《GL10-1600END数字量输入模块用户手册》.pdf"
+      },
+      {
+        "code": "GL10-2PH",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440076-WXSTEP/B00/01440076-WXSTEP_B00(GL10-3200END整机外形STEP模型).stp"
+      },
+      {
+        "code": "GL10-3200END",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/SC/19010762-SC/A06/19010762-SC_A06《GL10-3200END数字量输入模块用户手册》.pdf"
+      },
+      {
+        "code": "GL10-4AD",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/SC/19010755-SC/A10/19010755-SC_A10《GL10-4AD模拟量输入模块用户手册》.pdf"
+      },
+      {
+        "code": "GL10-4DA",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/SC/19010756-SC/A08/19010756-SC_A08《GL10-4DA模拟量输出模块用户手册》.pdf"
+      },
+      {
+        "code": "GL10-4DA-PB",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440382-WXSTEP/B00/01440382-WXSTEP_B00(GL10-4DA-PB整机外形STEP模型).stp"
+      },
+      {
+        "code": "GL10-4PM",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/SC/19010971-SC/A08/19010971-SC_A08《GL10-4PM本地脉冲定位模块用户手册》.pdf"
+      },
+      {
+        "code": "GL10-4PT",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/SC/19010758-SC/A06/19010758-SC_A06《GL10-4PT温度模块用户手册》.pdf"
+      },
+      {
+        "code": "GL10-4TC8TC",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/SC/19010757-SC/A07/19010757-SC_A07《GL10-4TC8TC温度模块用户手册》.pdf"
+      },
+      {
+        "code": "GL10-8TC",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440018-WXSTEP/B00/01440018-WXSTEP_B00(AM600-0016ETN整机外形STEP模型).stp"
+      },
+      {
+        "code": "GL10-PS2",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440010-WXSTEP/B00/01440010-WXSTEP_B00(AM600-PS2整机外形STEP模型).stp"
+      },
+      {
+        "code": "GL10-RTU-COP",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440011-WXSTEP/B00/01440011-WXSTEP_B00(AM600-RTU-COP整机外形STEP模型).stp"
+      },
+      {
+        "code": "GL10-RTU-EC",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/RCE/03027752-RCE/A01/INOVANCE-GL10-RTU-ECTA-2.3.0.0.xml"
+      },
+      {
+        "code": "GL10-RTU-ECTA",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440013-WXSTEP/B00/01440013-WXSTEP_B00(AM600-RTU-ECT整机外形STEP模型).stp"
+      }
+    ]
+  },
+  {
+    "id": "489",
+    "code": "GL20",
+    "title": "GL20 系列刀片式扩展模块",
+    "group": "IO系统",
+    "device": "io",
+    "image": "product-489.webp",
+    "url": "https://www.inovance.com/portal/product/details?productId=489",
+    "models": [
+      {
+        "code": "GL20-0004ER",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440485-WXSTEP/B00/01440485-WXSTEP_B00(GL20-0004ER整机外形STEP图).stp"
+      },
+      {
+        "code": "GL20-0004ETP-2A",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440512-WXSTEP/B00/01440512-WXSTEP_B00(GL20-0004ETP-2A整机外形STEP图) .stp"
+      },
+      {
+        "code": "GL20-0004ETP-2A-T",
+        "url": "https://newweb.inovance.com/owfile/upload/docInfo/2025/08/29/4615ea6d-fb08-447c-8113-82aa6aaf5a5b.pdf?response-content-disposition=inline;filename=%22GL20-0004ETP-2A-T%E5%A4%A7%E7%94%B5%E6%B5%81%E6%95%B0%E5%AD%97%E9%87%8F%E8%BE%93%E5%87%BA%E6%A8%A1%E5%9D%97%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C.pdf%22;filename*=UTF-8''GL20-0004ETP-2A-T%25E5%25A4%25A7%25E7%2594%25B5%25E6%25B5%2581%25E6%2595%25B0%25E5%25AD%2597%25E9%2587%258F%25E8%25BE%2593%25E5%2587%25BA%25E6%25A8%25A1%25E5%259D%2597%25E7%2594%25A8%25E6%2588%25B7%25E6%2589%258B%25E5%2586%258C.pdf&auth_key=1797255471-0-0-d097e8e930d9a694a40fc81e563da98d"
+      },
+      {
+        "code": "GL20-0008ER",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01441372-WXSTEP/B00/01441372-WXSTEP_B00(GL20-0008ER整机外形STEP图).stp"
+      },
+      {
+        "code": "GL20-0008ER-PRO",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440515-WXSTEP/B00/01440515-WXSTEP_B00(GL20-0008ER-PRO整机外形STEP模型).stp"
+      },
+      {
+        "code": "GL20-0008ER-T",
+        "url": "https://newweb.inovance.com/owfile/upload/docInfo/2025/08/29/2c6c5441-5d00-4248-aaa4-d0105c82d405.pdf?response-content-disposition=inline;filename=%22GL20-0008ER-T%E6%95%B0%E5%AD%97%E9%87%8F%E8%BE%93%E5%87%BA%E6%A8%A1%E5%9D%97%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C.pdf%22;filename*=UTF-8''GL20-0008ER-T%25E6%2595%25B0%25E5%25AD%2597%25E9%2587%258F%25E8%25BE%2593%25E5%2587%25BA%25E6%25A8%25A1%25E5%259D%2597%25E7%2594%25A8%25E6%2588%25B7%25E6%2589%258B%25E5%2586%258C.pdf&auth_key=1797255471-0-0-9d471084014625c0d04f030f160d0cf4"
+      },
+      {
+        "code": "GL20-0008ETN",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440379-WXSTEP/B01/01440379-WXSTEP_B01(GL20-0008ETN整机外形STEP图)  .stp"
+      },
+      {
+        "code": "GL20-0008ETP",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440380-WXSTEP/B01/01440380-WXSTEP_B01(GL20-0008ETP整机外形STEP图) .stp"
+      },
+      {
+        "code": "GL20-0016ETN",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01441373-WXSTEP/B00/01441373-WXSTEP_B00(GL20-0016ETN整机外形STEP图).stp"
+      },
+      {
+        "code": "GL20-0016ETN-PRO",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440513-WXSTEP/B00/01440513-WXSTEP_B00(GL20-0016ETN-PRO整机外形STEP图) .stp"
+      },
+      {
+        "code": "GL20-0016ETP",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01441374-WXSTEP/B00/01441374-WXSTEP_B00(GL20-0016ETP整机外形STEP图) .stp"
+      },
+      {
+        "code": "GL20-0016ETP-1A",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01441481-WXSTEP/B00/01441481-WXSTEP_B00(GL20-0016ETP-1A整机外形STEP图) .stp"
+      },
+      {
+        "code": "GL20-0016ETP-5V",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440939-WXSTEP/B00/01440939-WXSTEP_B00(GL20-0016ETP-5V整机外形STEP图).stp"
+      },
+      {
+        "code": "GL20-0016ETP-N",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01441356-WXSTEP/B00/01441356-WXSTEP_B00(GL20-0016ETP-N整机外形STEP图).stp"
+      },
+      {
+        "code": "GL20-0016ETP-PRO",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440523-WXSTEP/B00/01440523-WXSTEP_B00(GL20-0016ETP-PRO整机外形STEP图) .stp"
+      },
+      {
+        "code": "GL20-0016ETP-T",
+        "url": "https://newweb.inovance.com/owfile/upload/docInfo/2025/08/29/112c2ba7-b18f-4e6a-a102-9894a56cbf24.pdf?response-content-disposition=inline;filename=%22GL20-0016ETP-T%E6%95%B0%E5%AD%97%E9%87%8F%E8%BE%93%E5%87%BA%E6%A8%A1%E5%9D%97%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C.pdf%22;filename*=UTF-8''GL20-0016ETP-T%25E6%2595%25B0%25E5%25AD%2597%25E9%2587%258F%25E8%25BE%2593%25E5%2587%25BA%25E6%25A8%25A1%25E5%259D%2597%25E7%2594%25A8%25E6%2588%25B7%25E6%2589%258B%25E5%2586%258C.pdf&auth_key=1797255471-0-0-89307d73b8f7732be07054c9d69005da"
+      },
+      {
+        "code": "GL20-0032ETN",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440467-WXSTEP/B00/01440467-WXSTEP_B00(GL20-0032ETN整机外形STEP图) .stp"
+      },
+      {
+        "code": "GL20-0032ETN-M",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440377-WXSTEP/B00/01440377-WXSTEP_B00(GL20-0032ETN-M整机外形STEP图).stp"
+      },
+      {
+        "code": "GL20-0032ETP",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440986-WXSTEP/B00/01440986-WXSTEP_B00(GL20-0032ETP整机外形STEP图) .stp"
+      },
+      {
+        "code": "GL20-0032ETP-M",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440987-WXSTEP/B00/01440987-WXSTEP_B00(GL20-0032ETP-M整机外形STEP图) .stp"
+      },
+      {
+        "code": "GL20-0404ETP-5V",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440506-WXSTEP/B00/01440506-WXSTEP_B00(GL20-0404ETP-5V整机外形STEP图).stp"
+      },
+      {
+        "code": "GL20-0800ENA",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440956-WXSTEP/B00/01440956-WXSTEP_B00(GL20-0800ENA整机外形STEP图).stp"
+      },
+      {
+        "code": "GL20-0800END",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440381-WXSTEP/B01/01440381-WXSTEP_B01(GL20-0800END整机外形STEP图) .stp"
+      },
+      {
+        "code": "GL20-0800END-T",
+        "url": "https://newweb.inovance.com/owfile/upload/docInfo/2025/08/29/7fd92323-d26a-4eee-8e5f-9ae965b90584.pdf?response-content-disposition=inline;filename=%22GL20-0800END-T%E6%95%B0%E5%AD%97%E9%87%8F%E8%BE%93%E5%85%A5%E6%A8%A1%E5%9D%97%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C.pdf%22;filename*=UTF-8''GL20-0800END-T%25E6%2595%25B0%25E5%25AD%2597%25E9%2587%258F%25E8%25BE%2593%25E5%2585%25A5%25E6%25A8%25A1%25E5%259D%2597%25E7%2594%25A8%25E6%2588%25B7%25E6%2589%258B%25E5%2586%258C.pdf&auth_key=1797255471-0-0-1a19bbc3a9173615a99df7d859ac1bf0"
+      },
+      {
+        "code": "GL20-0808",
+        "url": "https://newweb.inovance.com/owfile/upload/docInfo/2025/08/29/3430fd96-2ec4-441d-941f-76824d7291f5.pdf?response-content-disposition=inline;filename=%22GL20-0808%2B16AUX-T%E7%AD%89%E7%94%B5%E4%BD%8D%E6%A8%A1%E5%9D%97%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C.pdf%22;filename*=UTF-8''GL20-0808%252B16AUX-T%25E7%25AD%2589%25E7%2594%25B5%25E4%25BD%258D%25E6%25A8%25A1%25E5%259D%2597%25E7%2594%25A8%25E6%2588%25B7%25E6%2589%258B%25E5%2586%258C.pdf&auth_key=1797255471-0-0-2d8d43aa4cf0794383ba10aaf1fe99ab"
+      },
+      {
+        "code": "GL20-0808AUX",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01441256-WXSTEP/B00/01441256-WXSTEP_B00(GL20-0808AUX整机外形STEP图) .stp"
+      },
+      {
+        "code": "GL20-0808ETN",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440339-WXSTEP/B01/01440339-WXSTEP_B01(GL20-0808ETN整机外形STEP图) .stp"
+      },
+      {
+        "code": "GL20-0808ETN-T",
+        "url": "https://newweb.inovance.com/owfile/upload/docInfo/2025/08/29/fe19d7db-c017-40f0-9b05-21902b886880.pdf?response-content-disposition=inline;filename=%22GL20-0808ETN-T%E6%95%B0%E5%AD%97%E9%87%8F%E8%BE%93%E5%85%A5%E8%BE%93%E5%87%BA%E6%A8%A1%E5%9D%97%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C.pdf%22;filename*=UTF-8''GL20-0808ETN-T%25E6%2595%25B0%25E5%25AD%2597%25E9%2587%258F%25E8%25BE%2593%25E5%2585%25A5%25E8%25BE%2593%25E5%2587%25BA%25E6%25A8%25A1%25E5%259D%2597%25E7%2594%25A8%25E6%2588%25B7%25E6%2589%258B%25E5%2586%258C.pdf&auth_key=1797255471-0-0-c144d67f1a28f03d0310901fa1d9f2ab"
+      },
+      {
+        "code": "GL20-1600END",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01441375-WXSTEP/B00/01441375-WXSTEP_B00(GL20-1600END整机外形STEP图).stp"
+      },
+      {
+        "code": "GL20-1600END-5V",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/SC/PS00017758_PDF_CN/A01/GL20-1600END-5V数字量输入模块设备手册-CN-A01.PDF"
+      },
+      {
+        "code": "GL20-1600END-N",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01441355-WXSTEP/B00/01441355-WXSTEP_B00(GL20-1600END-N整机外形STEP图).stp"
+      },
+      {
+        "code": "GL20-1600END-PRO",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440514-WXSTEP/B00/01440514-WXSTEP_B00(GL20-1600END-PRO整机外形STEP图) .stp"
+      },
+      {
+        "code": "GL20-1600END-T",
+        "url": "https://newweb.inovance.com/owfile/upload/docInfo/2025/08/29/3a0a7349-eb21-4e47-aba9-3e97965733a8.pdf?response-content-disposition=inline;filename=%22GL20-1600END-T%E6%95%B0%E5%AD%97%E9%87%8F%E8%BE%93%E5%85%A5%E6%A8%A1%E5%9D%97%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C.pdf%22;filename*=UTF-8''GL20-1600END-T%25E6%2595%25B0%25E5%25AD%2597%25E9%2587%258F%25E8%25BE%2593%25E5%2585%25A5%25E6%25A8%25A1%25E5%259D%2597%25E7%2594%25A8%25E6%2588%25B7%25E6%2589%258B%25E5%2586%258C.pdf&auth_key=1797255471-0-0-8a6ed18e4fa2895a9718d5e16cccb90f"
+      },
+      {
+        "code": "GL20-1600ENDGL20-0016ETN",
+        "url": "https://www.inovance.com/filevault-ext/ProdCertifDoc/RZZS/UKCA-00014878-RZZS/A00/UKCA Certificate-GL20-4DA GL20-4AD GL20-1600END GL20-0016ETN GL20-RTU-ECT GL20-0800END GL20-0008ETN.pdf"
+      },
+      {
+        "code": "GL20-16AUX",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/SC/PS00021919_PDF_CN/A00/GL20-0808AUX_GL20-16AUX等电位模块设备手册-CN-A00.PDF"
+      },
+      {
+        "code": "GL20-16AUX-0V",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01441264-WXSTEP/B00/01441264-WXSTEP_B00(GL20-16AUX-0V整机外形STEP图) .stp"
+      },
+      {
+        "code": "GL20-16AUX-24V",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01441265-WXSTEP/B00/01441265-WXSTEP_B00(GL20-16AUX-24V整机外形STEP图).stp"
+      },
+      {
+        "code": "GL20-1CNM-N",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440510-WXSTEP/B00/01440510-WXSTEP_B00(GL20-1CNM-N整机外形STEP图).stp"
+      },
+      {
+        "code": "GL20-1DNM",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01441345-WXSTEP/B00/01441345-WXSTEP_B00(GL20-1DNM整机外形STEP图).stp"
+      },
+      {
+        "code": "GL20-2CAN",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01441252-WXSTEP/B00/01441252-WXSTEP_B00(GL20-2CAN整机外形STEP图).stp"
+      },
+      {
+        "code": "GL20-2CAN-N",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440340-WXSTEP/B00/01440340-WXSTEP_B00(GL20-2CAN-N整机外形STEP图).stp"
+      },
+      {
+        "code": "GL20-2CAN-PRO",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01441625-WXSTEP/B00/01441625-WXSTEP_B00(GL20-2CAN-PRO整机外形STEP图).stp"
+      },
+      {
+        "code": "GL20-2HC",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440519-WXSTEP/B00/01440519-WXSTEP_B00(GL20-2HC整机外形STEP图) .stp"
+      },
+      {
+        "code": "GL20-2HC-5V",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/SC/PS00021902_PDF_CN/A04/GL20-2HC 2通道高速计数模块设备手册-CN-A04.PDF"
+      },
+      {
+        "code": "GL20-2HC-N",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440518-WXSTEP/B00/01440518-WXSTEP_B00(GL20-2HC-N整机外形STEP图).stp"
+      },
+      {
+        "code": "GL20-2HC-T",
+        "url": "https://newweb.inovance.com/owfile/upload/docInfo/2025/08/29/28747ab2-8736-48b7-8db5-bdef01a6efa4.PDF?response-content-disposition=inline;filename=%22GL20-2HC-T%202%E9%80%9A%E9%81%93%E9%AB%98%E9%80%9F%E8%AE%A1%E6%95%B0%E6%A8%A1%E5%9D%97%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C.PDF%22;filename*=UTF-8''GL20-2HC-T%25202%25E9%2580%259A%25E9%2581%2593%25E9%25AB%2598%25E9%2580%259F%25E8%25AE%25A1%25E6%2595%25B0%25E6%25A8%25A1%25E5%259D%2597%25E7%2594%25A8%25E6%2588%25B7%25E6%2589%258B%25E5%2586%258C.PDF&auth_key=1797255471-0-0-362104bedbcefaa02e7c849373dd7611"
+      },
+      {
+        "code": "GL20-2PWM-2A",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/SC/PS00022831_PDF_CN/A00/GL20-2PWM-2A 2通道PWM电流输出模块设备手册-CN-A00.PDF"
+      },
+      {
+        "code": "GL20-2S485",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440456-WXSTEP/B00/01440456-WXSTEP_B00(GL20-2S485整机外形STEP图).stp"
+      },
+      {
+        "code": "GL20-2S485-MDB",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440835-WXSTEP/B00/01440835-WXSTEP_B00(GL20-2S485-MDB整机外形STEP图).stp"
+      },
+      {
+        "code": "GL20-2S485-N",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440398-WXSTEP/B01/01440398-WXSTEP_B01(GL20-2S485-N整机外形STEP模型).stp"
+      },
+      {
+        "code": "GL20-2S485-PRO",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440647-WXSTEP/B00/01440647-WXSTEP_B00(GL20-2S485-PRO整机外形STEP图).stp"
+      },
+      {
+        "code": "GL20-2S485-T",
+        "url": "https://newweb.inovance.com/owfile/upload/docInfo/2026/05/20/fc063a10-1590-4384-9a3d-7a1660f4c498.pdf?response-content-disposition=inline;filename=%22GL20-2S485-T%E9%80%9A%E4%BF%A1%E6%A8%A1%E5%9D%97%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C.pdf%22;filename*=UTF-8''GL20-2S485-T%25E9%2580%259A%25E4%25BF%25A1%25E6%25A8%25A1%25E5%259D%2597%25E7%2594%25A8%25E6%2588%25B7%25E6%2589%258B%25E5%2586%258C.pdf&auth_key=1797255471-0-0-4353de031070c66a3599c2cb01c3761d"
+      },
+      {
+        "code": "GL20-2SCOM",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440463-WXSTEP/B00/01440463-WXSTEP_B00(GL20-2SCOM整机外形STEP图).stp"
+      },
+      {
+        "code": "GL20-2SCOM-MDB",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440673-WXSTEP/B00/01440673-WXSTEP_B00(GL20-2SCOM-MDB整机外形STEP图).stp"
+      },
+      {
+        "code": "GL20-2SCOM-MDB-PRO",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01441624-WXSTEP/B00/01441624-WXSTEP_B00(GL20-2SCOM-MDB-PRO整机外形STEP图) .stp"
+      },
+      {
+        "code": "GL20-2SCOM-PRO",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01441619-WXSTEP/B00/01441619-WXSTEP_B00(GL20-2SCOM-PRO整机外形STEP图) .stp"
+      },
+      {
+        "code": "GL20-2SCOM-T",
+        "url": "https://newweb.inovance.com/owfile/upload/docInfo/2025/08/29/793894fc-20c9-4796-a098-bfdac5fab2e8.pdf?response-content-disposition=inline;filename=%22GL20-2SCOM-T%E4%B8%B2%E5%8F%A3%E9%80%9A%E4%BF%A1%E6%A8%A1%E5%9D%97%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C.pdf%22;filename*=UTF-8''GL20-2SCOM-T%25E4%25B8%25B2%25E5%258F%25A3%25E9%2580%259A%25E4%25BF%25A1%25E6%25A8%25A1%25E5%259D%2597%25E7%2594%25A8%25E6%2588%25B7%25E6%2589%258B%25E5%2586%258C.pdf&auth_key=1797255471-0-0-8baa10469d9cc69a77cbadf5ab667c59"
+      },
+      {
+        "code": "GL20-2SSI",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01441354-WXSTEP/B00/01441354-WXSTEP_B00(GL20-2SSI整机外形STEP图).stp"
+      },
+      {
+        "code": "GL20-2SSI-T",
+        "url": "https://newweb.inovance.com/owfile/upload/docInfo/2025/08/29/181832ae-c435-422c-bf15-92574ffbefa1.pdf?response-content-disposition=inline;filename=%22GL20-2SSI-T%202%E9%80%9A%E9%81%93%E7%BC%96%E7%A0%81%E5%99%A8%E8%BE%93%E5%85%A5%E6%A8%A1%E5%9D%97%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C.pdf%22;filename*=UTF-8''GL20-2SSI-T%25202%25E9%2580%259A%25E9%2581%2593%25E7%25BC%2596%25E7%25A0%2581%25E5%2599%25A8%25E8%25BE%2593%25E5%2585%25A5%25E6%25A8%25A1%25E5%259D%2597%25E7%2594%25A8%25E6%2588%25B7%25E6%2589%258B%25E5%2586%258C.pdf&auth_key=1797255471-0-0-d79437f6456124dd5dbc0af3cfc08359"
+      },
+      {
+        "code": "GL20-3200END",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440466-WXSTEP/B00/01440466-WXSTEP_B00(GL20-3200END整机外形STEP图).stp"
+      },
+      {
+        "code": "GL20-3200END-M",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440378-WXSTEP/B00/01440378-WXSTEP_B00(GL20-3200END-M整机外形STEP图).stp"
+      },
+      {
+        "code": "GL20-3200END-T",
+        "url": "https://newweb.inovance.com/owfile/upload/docInfo/2025/08/29/8cb54252-67ae-44ca-be0e-37cfc3de38fd.pdf?response-content-disposition=inline;filename=%22GL20-3200END-T%E6%95%B0%E5%AD%97%E9%87%8F%E8%BE%93%E5%85%A5%E6%A8%A1%E5%9D%97%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C.pdf%22;filename*=UTF-8''GL20-3200END-T%25E6%2595%25B0%25E5%25AD%2597%25E9%2587%258F%25E8%25BE%2593%25E5%2585%25A5%25E6%25A8%25A1%25E5%259D%2597%25E7%2594%25A8%25E6%2588%25B7%25E6%2589%258B%25E5%2586%258C.pdf&auth_key=1797255471-0-0-12bb46ffebc5372f132387491bf06cfc"
+      },
+      {
+        "code": "GL20-3232END-M",
+        "url": "https://www.inovance.com/filevault-ext/ProdCertifDoc/RZZS/CE-00021303-RZZS/A01/GL20-0032ETN-M，GL20-3200END-M，GL20-3232END-M EU Declaration of Conformity.pdf"
+      },
+      {
+        "code": "GL20-3232ETN-M",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01441376-WXSTEP/B00/01441376-WXSTEP_B00(GL20-3232ETN-M整机外形图）.stp"
+      },
+      {
+        "code": "GL20-4AD",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01441378-WXSTEP/B00/01441378-WXSTEP_B00(GL20-4AD整机外形STEP图).stp"
+      },
+      {
+        "code": "GL20-4AD-DF",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/SC/PS00008815_PDF_CN/A02/GL20-4AD-DF模拟量输入模块用户手册-CN-A02.PDF"
+      },
+      {
+        "code": "GL20-4AD-DZ",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/SC/PS00021885_PDF_CN/A02/GL20-4AD模拟量输入模块设备手册-CN-A02.PDF"
+      },
+      {
+        "code": "GL20-4AD-H",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440989-WXSTEP/B00/01440989-WXSTEP_B00(GL20-4AD-H整机外形STEP图).stp"
+      },
+      {
+        "code": "GL20-4AD-N",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01441357-WXSTEP/B00/01441357-WXSTEP_B00(GL20-4AD-N整机外形STEP图).stp"
+      },
+      {
+        "code": "GL20-4AD-PRO",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440524-WXSTEP/B00/01440524-WXSTEP_B00(GL20-4AD-PRO整机外形STEP图) .stp"
+      },
+      {
+        "code": "GL20-4AD-T",
+        "url": "https://newweb.inovance.com/owfile/upload/docInfo/2025/08/29/3fdb3c82-08cc-4928-aa9f-bd47181e0d58.pdf?response-content-disposition=inline;filename=%22GL20-4AD-T%E6%A8%A1%E6%8B%9F%E9%87%8F%E8%BE%93%E5%85%A5%E6%A8%A1%E5%9D%97%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C.pdf%22;filename*=UTF-8''GL20-4AD-T%25E6%25A8%25A1%25E6%258B%259F%25E9%2587%258F%25E8%25BE%2593%25E5%2585%25A5%25E6%25A8%25A1%25E5%259D%2597%25E7%2594%25A8%25E6%2588%25B7%25E6%2589%258B%25E5%2586%258C.pdf&auth_key=1797255471-0-0-369635ce23b50b577f7bbbe965a45ee4"
+      },
+      {
+        "code": "GL20-4DA",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01441379-WXSTEP/B00/01441379-WXSTEP_B00(GL20-4DA整机外形STEP图) .stp"
+      },
+      {
+        "code": "GL20-4DA-N",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440441-WXSTEP/B00/01440441-WXSTEP_B00(GL20-4DA-N整机外形STEP图).stp"
+      },
+      {
+        "code": "GL20-4DA-PRO",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440525-WXSTEP/B00/01440525-WXSTEP_B00(GL20-4DA-PRO整机外形STEP图) .stp"
+      },
+      {
+        "code": "GL20-4DA-T",
+        "url": "https://newweb.inovance.com/owfile/upload/docInfo/2025/08/29/5b331836-273b-4953-bc0b-2560777aa921.pdf?response-content-disposition=inline;filename=%22GL20-4DA-T%E6%A8%A1%E6%8B%9F%E9%87%8F%E8%BE%93%E5%87%BA%E6%A8%A1%E5%9D%97%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C.pdf%22;filename*=UTF-8''GL20-4DA-T%25E6%25A8%25A1%25E6%258B%259F%25E9%2587%258F%25E8%25BE%2593%25E5%2587%25BA%25E6%25A8%25A1%25E5%259D%2597%25E7%2594%25A8%25E6%2588%25B7%25E6%2589%258B%25E5%2586%258C.pdf&auth_key=1797255471-0-0-c0c999f2cc7f84a07fc8c100b22333a0"
+      },
+      {
+        "code": "GL20-4IOL",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01441102-WXSTEP/B00/01441102-WXSTEP_B00(GL20-4IOL整机外形STEP图) .stp"
+      },
+      {
+        "code": "GL20-4LC-PID",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440803-WXSTEP/B00/01440803-WXSTEP_B00(GL20-4LC-PID整机外形STEP图) .stp"
+      },
+      {
+        "code": "GL20-4PT",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01441371-WXSTEP/B00/01441371-WXSTEP_B00(GL20-4PT整机外形STEP图) .stp"
+      },
+      {
+        "code": "GL20-4PT-ISO",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440988-WXSTEP/B00/01440988-WXSTEP_B00(GL20-4PT-ISO整机外形STEP图).stp"
+      },
+      {
+        "code": "GL20-4PT-N",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440440-WXSTEP/B00/01440440-WXSTEP_B00(GL20-4PT-N整机外形STEP图) .stp"
+      },
+      {
+        "code": "GL20-4PT-PRO",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440648-WXSTEP/B00/01440648-WXSTEP_B00(GL20-4PT-PRO整机外形STEP图).stp"
+      },
+      {
+        "code": "GL20-4PT-T",
+        "url": "https://newweb.inovance.com/owfile/upload/docInfo/2025/08/29/86c9ad18-146c-4e0f-bbcf-c14234c706d3.pdf?response-content-disposition=inline;filename=%22GL20-4PT-T%E6%B8%A9%E5%BA%A6%E6%A3%80%E6%B5%8B%E6%A8%A1%E5%9D%97%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C.pdf%22;filename*=UTF-8''GL20-4PT-T%25E6%25B8%25A9%25E5%25BA%25A6%25E6%25A3%2580%25E6%25B5%258B%25E6%25A8%25A1%25E5%259D%2597%25E7%2594%25A8%25E6%2588%25B7%25E6%2589%258B%25E5%2586%258C.pdf&auth_key=1797255471-0-0-6ca36313a8532879ee9ab62d2b52c1e3"
+      },
+      {
+        "code": "GL20-4TC",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01441370-WXSTEP/B00/01441370-WXSTEP_B00(GL20-4TC整机外形STEP图) .stp"
+      },
+      {
+        "code": "GL20-4TC-ISO",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440908-WXSTEP/B00/01440908-WXSTEP_B00(GL20-4TC-ISO整机外形STEP图).stp"
+      },
+      {
+        "code": "GL20-4TC-PRO",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440646-WXSTEP/B00/01440646-WXSTEP_B00(GL20-4TC-PRO整机外形STEP图).stp"
+      },
+      {
+        "code": "GL20-8ADI",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440489-WXSTEP/B00/01440489-WXSTEP_B00(GL20-8ADI整机外形STEP图) .stp"
+      },
+      {
+        "code": "GL20-8ADV",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440482-WXSTEP/B00/01440482-WXSTEP_B00(GL20-8ADV整机外形STEP图).stp"
+      },
+      {
+        "code": "GL20-8DAI",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440622-WXSTEP/B00/01440622-WXSTEP_B00(GL20-8DAI整机外形STEP图).stp"
+      },
+      {
+        "code": "GL20-8DAV",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440623-WXSTEP/B00/01440623-WXSTEP_B00(GL20-8DAV整机外形STEP图).stp"
+      },
+      {
+        "code": "GL20-8TC",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01441016-WXSTEP/B00/01441016-WXSTEP_B00(GL20-8TC整机外形STEP图) .stp"
+      },
+      {
+        "code": "GL20-8TC-PID",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440804-WXSTEP/B00/01440804-WXSTEP_B00(GL20-8TC-PID整机外形STEP图) .stp"
+      },
+      {
+        "code": "GL20-ATT-16RC",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/SC/PS00021918_PDF_CN/A00/GL20-ATT-16RC滤波模块设备手册-CN-A00.PDF"
+      },
+      {
+        "code": "GL20-PS2",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440351-WXSTEP/B00/01440351-WXSTEP_B00(GL20-PS2整机外形STEP图).stp"
+      },
+      {
+        "code": "GL20-PS2-N",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440459-WXSTEP/B00/01440459-WXSTEP_B00(GL20-PS2-N整机外形STEP图).stp"
+      },
+      {
+        "code": "GL20-RTU-ECT",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01441267-WXSTEP/B00/01441267-WXSTEP_B00(GL20-RTU-ECT整机外形STEP图).stp"
+      },
+      {
+        "code": "GL20-RTU-ECT-N",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01441360-WXSTEP/B00/01441360-WXSTEP_B00(GL20-RTU-ECT-N整机外形STEP图).stp"
+      },
+      {
+        "code": "GL20-RTU-ECT-PRO",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440522-WXSTEP/B00/01440522-WXSTEP_B00(GL20-RTU-ECT-PRO整机外形STEP图).stp"
+      },
+      {
+        "code": "GL20-RTU-ECT32",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440612-WXSTEP/B00/01440612-WXSTEP_B00(GL20-RTU-ECT32整机外形STEP图).stp"
+      },
+      {
+        "code": "GL20-RTU-ECT32-INT",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440654-WXSTEP/B00/01440654-WXSTEP_B00(GL20-RTU-ECT32-INT整机外形STEP图).stp"
+      },
+      {
+        "code": "GL20-RTU-ECT32-PRO",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01441622-WXSTEP/B00/01441622-WXSTEP_B00(GL20-RTU-ECT32-PRO整机外形STEP图) .stp"
+      },
+      {
+        "code": "GL20-RTU-ECT32-T",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/RCE/0302CH18-RCE/A00/INOVANCE-GL20(GL20S)-RTU-ECT32-T-3.0.25.0.xml"
+      },
+      {
+        "code": "GL20-RTU-ECT32-XOP-N",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/SC/PS00023034_PDF_CN/A00/GL20-RTU-ECT32-XOP-N通信接口模块用户手册-CN-A00.PDF"
+      },
+      {
+        "code": "GL20-RTU-EIP",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01441341-WXSTEP/B00/01441341-WXSTEP_B00(GL20-RTU-EIP整机外形STEP图).stp"
+      },
+      {
+        "code": "GL20-RTU-PN",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01441377-WXSTEP/B00/01441377-WXSTEP_B00(GL20-RTU-PN整机外形STEP图).stp"
+      },
+      {
+        "code": "GL20-RTU-PN-T",
+        "url": "https://newweb.inovance.com/owfile/upload/docInfo/2025/08/29/5c94fd20-c0a6-45b3-8ea4-34bf2fd6e457.pdf?response-content-disposition=inline;filename=%22GL20-RTU-PN-T%E9%80%9A%E4%BF%A1%E6%8E%A5%E5%8F%A3%E6%A8%A1%E5%9D%97%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C.pdf%22;filename*=UTF-8''GL20-RTU-PN-T%25E9%2580%259A%25E4%25BF%25A1%25E6%258E%25A5%25E5%258F%25A3%25E6%25A8%25A1%25E5%259D%2597%25E7%2594%25A8%25E6%2588%25B7%25E6%2589%258B%25E5%2586%258C.pdf&auth_key=1797255471-0-0-734a07e74e9122cf81993817125496f4"
+      },
+      {
+        "code": "GL20S-0004ER",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440867-WXSTEP/B00/01440867-WXSTEP_B00(GL20S-0004ER整机外形STEP图) .stp"
+      },
+      {
+        "code": "GL20S-0004ETP-2A",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440865-WXSTEP/B00/01440865-WXSTEP_B00(GL20S-0004ETP-2A整机外形STEP图) .stp"
+      },
+      {
+        "code": "GL20S-0008ER",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440588-WXSTEP/B00/01440588-WXSTEP_B00(GL20S-0008ER整机STEP外形图）.stp"
+      },
+      {
+        "code": "GL20S-0008ETN",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440868-WXSTEP/B00/01440868-WXSTEP_B00(GL20S-0008ETN整机外形STEP图) .stp"
+      },
+      {
+        "code": "GL20S-0008ETP",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440872-WXSTEP/B00/01440872-WXSTEP_B00(GL20S-0008ETP整机外形STEP图) .stp"
+      },
+      {
+        "code": "GL20S-0016ETN",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440584-WXSTEP/B00/01440584-WXSTEP_B00(GL20S-0016ETN整机外形STEP图) .stp"
+      },
+      {
+        "code": "GL20S-0016ETP",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440585-WXSTEP/B00/01440585-WXSTEP_B00(GL20S-0016ETP整机外形STEP图) .stp"
+      },
+      {
+        "code": "GL20S-0032ETN",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440586-WXSTEP/B00/01440586-WXSTEP_B00(GL20S-0032ETN整机外形STEP图） .stp"
+      },
+      {
+        "code": "GL20S-0032ETN-M",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440589-WXSTEP/B00/01440589-WXSTEP_B00(GL20S-0032ETN-M整机外形STEP图）.stp"
+      },
+      {
+        "code": "GL20S-0404ETP-5V",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440866-WXSTEP/B00/01440866-WXSTEP_B00(GL20S-0404ETP-5V整机外形STEP图) .stp"
+      },
+      {
+        "code": "GL20S-0800END",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440871-WXSTEP/B00/01440871-WXSTEP_B00(GL20S-0800END整机外形STEP图) .stp"
+      },
+      {
+        "code": "GL20S-0808ETN",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440873-WXSTEP/B00/01440873-WXSTEP_B00(GL20S-0808ETN整机外形STEP图) .stp"
+      },
+      {
+        "code": "GL20S-1600END",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440583-WXSTEP/B00/01440583-WXSTEP_B00(GL20S-1600END整机外形STEP图) .stp"
+      },
+      {
+        "code": "GL20S-3200END",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440587-WXSTEP/B00/01440587-WXSTEP_B00(GL20S-3200END整机外形STEP图）.stp"
+      },
+      {
+        "code": "GL20S-3200END-M",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440590-WXSTEP/B00/01440590-WXSTEP_B00(GL20S-3200END-M整机外形STEP图） .stp"
+      },
+      {
+        "code": "GL20S-3232ETN-M",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440870-WXSTEP/B00/01440870-WXSTEP_B00(GL20S-3232ETN-M整机外形图）.stp"
+      },
+      {
+        "code": "GL20S-4AD",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440591-WXSTEP/B00/01440591-WXSTEP_B00(GL20S-4AD整机外形STEP图) .stp"
+      },
+      {
+        "code": "GL20S-4DA",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440592-WXSTEP/B00/01440592-WXSTEP_B00(GL20S-4DA整机外形STEP图) .stp"
+      },
+      {
+        "code": "GL20S-4PT",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440593-WXSTEP/B00/01440593-WXSTEP_B00(GL20S-4PT整机外形STEP图) .stp"
+      },
+      {
+        "code": "GL20S-4TC",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440594-WXSTEP/B00/01440594-WXSTEP_B00(GL20S-4TC整机外形STEP图) .stp"
+      },
+      {
+        "code": "GL20S-8ADI",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440874-WXSTEP/B00/01440874-WXSTEP_B00(GL20S-8ADI整机外形STEP图) .stp"
+      },
+      {
+        "code": "GL20S-8ADV",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440869-WXSTEP/B00/01440869-WXSTEP_B00(GL20S-8ADV整机外形STEP图) .stp"
+      },
+      {
+        "code": "GL20S-8DAI",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440875-WXSTEP/B00/01440875-WXSTEP_B00(GL20S-8DAI整机外形STEP图) .stp"
+      },
+      {
+        "code": "GL20S-8DAV",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440876-WXSTEP/B00/01440876-WXSTEP_B00(GL20S-8DAV整机外形STEP图) .stp"
+      },
+      {
+        "code": "GL20S-PS2",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440615-WXSTEP/B00/01440615-WXSTEP_B00(GL20S-PS2整机外形STEP图) .stp"
+      },
+      {
+        "code": "GL20S-RTU-ECT32",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440582-WXSTEP/B01/01440582-WXSTEP_B01(GL20S-RTU-ECT32整机外形STEP图).stp"
+      },
+      {
+        "code": "GL20S-RTU-EIP",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440857-WXSTEP/B00/01440857-WXSTEP_B00(GL20-RTU-EIP整机外形STEP图).stp"
+      },
+      {
+        "code": "GL20S-RTU-PN",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440856-WXSTEP/B00/01440856-WXSTEP_B00(GL20-RTU-PN整机外形STEP图).stp"
+      }
+    ]
+  },
+  {
+    "id": "270",
+    "code": "SV630",
+    "title": "SV630经济型伺服驱动器",
+    "group": "伺服",
+    "device": "servo",
+    "image": "product-270.webp",
+    "url": "https://www.inovance.com/portal/product/details?productId=270",
+    "models": [
+      {
+        "code": "SV630AS5R5I",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01050372-WXSTEP/B00/01050372-WXSTEP_B00(整机3D模型).stp"
+      },
+      {
+        "code": "SV630AS5R5I-NDB",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01053984-WXSTEP/B00/01053984-WXSTEP_B00(整机外形图).stp"
+      },
+      {
+        "code": "SV630AS7R6I",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01051124-WX/B00/01051124-WX_B00(整机外形图）.dwg"
+      },
+      {
+        "code": "SV630AS7R6I-NDB",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01053985-WXSTEP/B00/01053985-WXSTEP_B00(整机外形图).stp"
+      },
+      {
+        "code": "SV630AT012I",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01051130-WXSTEP/B00/01051130-WXSTEP_B00(整机3D模型).stp"
+      },
+      {
+        "code": "SV630CS2R8I",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01050202-WXSTEP/B00/01050202-WXSTEP_B00(整机外形图).stp"
+      },
+      {
+        "code": "SV630CT5R4I",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01051125-WXSTEP/B00/01051125-WXSTEP_B00(整机外形图).stp"
+      },
+      {
+        "code": "SV630CT5R4I-FS",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01051124-WXSTEP/B00/01051124-WXSTEP_B00(整机3D模型).stp"
+      },
+      {
+        "code": "SV630FS012I-FS",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01055467-WXSTEP/B00/01055467-WXSTEP_B00.stp"
+      },
+      {
+        "code": "SV630FS1R6I",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01050843-WXSTEP/B00/01050843-WXSTEP_B00.stp"
+      },
+      {
+        "code": "SV630FS1R6I-FS",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01055470-WXSTEP/B00/01055470-WXSTEP_B00.stp"
+      },
+      {
+        "code": "SV630FS2R8I-FS",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01055466-WXSTEP/B00/01055466-WXSTEP_B00.stp"
+      },
+      {
+        "code": "SV630FS5R5I",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01050844-WXSTEP/B00/01050844-WXSTEP_B00.stp"
+      },
+      {
+        "code": "SV630FS5R5I-FS",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01055469-WXSTEP/B00/01055469-WXSTEP_B00.stp"
+      },
+      {
+        "code": "SV630FS7R6I",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01050952-WXSTEP/B00/01050952-WXSTEP_B00(整机3D模型) .stp"
+      },
+      {
+        "code": "SV630FS7R6I-FS",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01055468-WXSTEP/B00/01055468-WXSTEP_B00.stp"
+      },
+      {
+        "code": "SV630FT012I-FS",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01055462-WXSTEP/B00/01055462-WXSTEP_B00.stp"
+      },
+      {
+        "code": "SV630FT017I",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01050948-WXSTEP/B00/01050948-WXSTEP_B00.stp"
+      },
+      {
+        "code": "SV630FT017I-FS",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01055471-WXSTEP/B00/01055471-WXSTEP_B00.stp"
+      },
+      {
+        "code": "SV630FT021I-FS",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01055472-WXSTEP/B00/01055472-WXSTEP_B00.stp"
+      },
+      {
+        "code": "SV630FT026I-FS",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01055473-WXSTEP/B00/01055473-WXSTEP_B00.stp"
+      },
+      {
+        "code": "SV630FT3R5I-FS",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01055474-WXSTEP/B00/01055474-WXSTEP_B00.stp"
+      },
+      {
+        "code": "SV630FT5R4I-FS",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01055465-WXSTEP/B00/01055465-WXSTEP_B00.stp"
+      },
+      {
+        "code": "SV630FT8R4I",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01050950-WXSTEP/B00/01050950-WXSTEP_B00(整机3D模型.stp"
+      },
+      {
+        "code": "SV630FT8R4I-FS",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01055464-WXSTEP/B00/01055464-WXSTEP_B00.stp"
+      },
+      {
+        "code": "SV630NDS2R8I",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01052916-WXSTEP/B00/01052916-WXSTEP_B00(整机3D模型).stp"
+      },
+      {
+        "code": "SV630NDS5R5I",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01052917-WXSTEP/B00/01052917-WXSTEP_B00(整机3D模型).stp"
+      },
+      {
+        "code": "SV630NS1R6I-FS-NF",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01053157-WXSTEP/B00/01053157-WXSTEP-B00(整机3D模型).stp"
+      },
+      {
+        "code": "SV630NS1R6I-MTD",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/RCE/0302CA09-RCE/A04/INOVANCE_MTD_1Axis_176_V9.16.xml"
+      },
+      {
+        "code": "SV630NS1R6I-NS",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01052962-WXSTEP/B00/01052962-WXSTEP_B00(整机3D模型).stp"
+      },
+      {
+        "code": "SV630NS2R8I-FS",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01052443-WXSTEP/B00/01052443-WXSTEP-B00(整机3D模型).stp"
+      },
+      {
+        "code": "SV630NS2R8I-FS-NF",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01053156-WXSTEP/B00/01053156-WXSTEP_B00(整机3D模型).stp"
+      },
+      {
+        "code": "SV630NS2R8I-NS",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01052946-WXSTEP/B00/01052946-WXSTEP_B00(整机3D模型).stp"
+      },
+      {
+        "code": "SV630NS5R5I-FH",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01051104-WXSTEP/B00/01051104-WXSTEP_B00.stp"
+      },
+      {
+        "code": "SV630NS5R5I-FS",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01052400-WXSTEP/B00/01052400-WXSTEP_B00(整机3D模型).stp"
+      },
+      {
+        "code": "SV630NS6R6I",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/RCE/03024423-RCE/C00/INOVANCE_SV660N_1Axis_V16.xml"
+      },
+      {
+        "code": "SV630NT012I-FS",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01052435-WXSTEP/B00/01052435-WXSTEP-B00(整机3D模型).stp"
+      },
+      {
+        "code": "SV630NT017I-FS",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01052437-WXSTEP/B00/01052437-WXSTEP_B00(整机3D模型).stp"
+      },
+      {
+        "code": "SV630NT026I",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/RCE/0302BC91-RCE/A01/INOVANCE_SV630N_1Axis_V16.xml"
+      },
+      {
+        "code": "SV630NT5R4I-FS",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01052442-WXSTEP/B00/01052442-WXSTEP_B00(整机3D模型).stp"
+      },
+      {
+        "code": "SV630NT8R4I-JXS",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/RCE/0302AG46-RCE/A04/INOVANCE_SV630N_1Axis_V13.xml"
+      },
+      {
+        "code": "SV630PT012I",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01051129-WXSTEP/B00/01051129-WXSTEP_B00(整机3D模型).stp"
+      },
+      {
+        "code": "SV630PT021I",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01051140-WXSTEP/B01/01051140-WXSTEP_B01(整机3D模型).stp"
+      }
+    ]
+  },
+  {
+    "id": "263",
+    "code": "SV660",
+    "title": "SV660通用型伺服驱动器",
+    "group": "伺服",
+    "device": "servo",
+    "image": "product-263.webp",
+    "url": "https://www.inovance.com/portal/product/details?productId=263",
+    "models": [
+      {
+        "code": "SV660A",
+        "url": "https://www.inovance.com/portal/product/details?productId=263"
+      },
+      {
+        "code": "SV660AT017I",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01051140-WXSTEP/B01/01051140-WXSTEP_B01(整机3D模型).stp"
+      },
+      {
+        "code": "SV660C",
+        "url": "https://www.inovance.com/portal/product/details?productId=263"
+      },
+      {
+        "code": "SV660F",
+        "url": "https://www.inovance.com/portal/product/details?productId=263"
+      },
+      {
+        "code": "SV660N",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/SC/PS00005512_PDF_CN/D01/SV660N系列伺服用户手册-CN-D01.PDF"
+      },
+      {
+        "code": "SV660NDS2R8I",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01052916-WXSTEP/B00/01052916-WXSTEP_B00(整机3D模型).stp"
+      },
+      {
+        "code": "SV660NDS5R5I",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01052917-WXSTEP/B00/01052917-WXSTEP_B00(整机3D模型).stp"
+      },
+      {
+        "code": "SV660NS012I",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01050950-WXSTEP/B00/01050950-WXSTEP_B00(整机3D模型.stp"
+      },
+      {
+        "code": "SV660NS012I-FS",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01051684-WXSTEP/B00/01051684-WXSTEP_B00.stp"
+      },
+      {
+        "code": "SV660NS1R6I-FS-AI",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01053237-WXSTEP/B00/01053237-WXSTEP_B00(整机3D模型).stp"
+      },
+      {
+        "code": "SV660NS1R6I-NS",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01053083-WXSTEP/B00/01053083-WXSTEP_B00(整机3D模型).stp"
+      },
+      {
+        "code": "SV660NS2R8I",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01050843-WXSTEP/B00/01050843-WXSTEP_B00.stp"
+      },
+      {
+        "code": "SV660NS2R8I-FS",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01051106-WXSTEP/B00/01051106-WXSTEP_B00.stp"
+      },
+      {
+        "code": "SV660NS2R8I-FS-AI",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01053238-WXSTEP/B00/01053238-WXSTEP_B00(整机外形图).stp"
+      },
+      {
+        "code": "SV660NS2R8I-NS",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01053084-WXSTEP/B00/01053084-WXSTEP_B00(整机外形图).stp"
+      },
+      {
+        "code": "SV660NS5R5I",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01050844-WXSTEP/B00/01050844-WXSTEP_B00.stp"
+      },
+      {
+        "code": "SV660NS5R5I-FS",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01051104-WXSTEP/B00/01051104-WXSTEP_B00.stp"
+      },
+      {
+        "code": "SV660NS7R6I-INT-MTD",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/RCE/0302CA09-RCE/A04/INOVANCE_MTD_1Axis_176_V9.16.xml"
+      },
+      {
+        "code": "SV660NT017I",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01050948-WXSTEP/B00/01050948-WXSTEP_B00.stp"
+      },
+      {
+        "code": "SV660NT017I-NS",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/RCE/0302BC90-RCE/A01/INOVANCE_SV660N_1Axis_V16.xml"
+      },
+      {
+        "code": "SV660NT021I-FSH",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/RCE/03029649-RCE/A00/SV660N(EOE)_1Axis_v13_0304.xml"
+      },
+      {
+        "code": "SV660NT026I-FS",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01051726-WXSTEP/B00/01051726-WXSTEP_B00.stp"
+      },
+      {
+        "code": "SV660NT3R5I",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01050952-WXSTEP/B00/01050952-WXSTEP_B00(整机3D模型) .stp"
+      },
+      {
+        "code": "SV660NT3R5I-FS",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01051680-WXSTEP/B00/01051680-WXSTEP_B00.stp"
+      },
+      {
+        "code": "SV660P",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/SC/PS00004141_PDF_CN/A04/SV660P_C-PS系列伺服用户手册-CN-A04.PDF"
+      },
+      {
+        "code": "SV660P-FS",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/SC/PS00021916_PDF_CN/A01/SV660P-FS系列伺服用户手册-CN-A01.PDF"
+      },
+      {
+        "code": "SV660P-KS",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/SC/PS00005026_PDF_CN/A03/SV660P-KS系列伺服用户手册-CN-A03.PDF"
+      },
+      {
+        "code": "SV660PS012I",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01051129-WXSTEP/B00/01051129-WXSTEP_B00(整机3D模型).stp"
+      },
+      {
+        "code": "SV660PS012I-KS",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01051130-WXSTEP/B00/01051130-WXSTEP_B00(整机3D模型).stp"
+      },
+      {
+        "code": "SV660PS2R8I",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01050202-WXSTEP/B00/01050202-WXSTEP_B00(整机外形图).stp"
+      },
+      {
+        "code": "SV660PS5R5I",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01050372-WXSTEP/B00/01050372-WXSTEP_B00(整机3D模型).stp"
+      },
+      {
+        "code": "SV660PS7R6I",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01051125-WXSTEP/B00/01051125-WXSTEP_B00(整机外形图).stp"
+      },
+      {
+        "code": "SV660PS7R6I-FS",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01051124-WXSTEP/B00/01051124-WXSTEP_B00(整机3D模型).stp"
+      },
+      {
+        "code": "SV660PT017I-KS",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01051147-WXSTEP/B00/01051147-WXSTEP_B00(SV660P-SIZE-E整机外形3D图).7z"
+      }
+    ]
+  },
+  {
+    "id": "74",
+    "code": "MD290",
+    "title": "MD290通用型变频器",
+    "group": "变频器",
+    "device": "inverter",
+    "image": "product-74.webp",
+    "url": "https://www.inovance.com/portal/product/details?productId=74",
+    "models": [
+      {
+        "code": "MD290-2T",
+        "url": "https://www.inovance.com/filevault-ext/ProdCertifDoc/RZZS/CE-00010744-RZZS/A04/IS580 Series 2T T4 7.5kW CE Certificate DoC.pdf"
+      },
+      {
+        "code": "MD290T15-BLS",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01010419-WXSTEP/B00/01010419-WXSTEP_B00(MD500T15GB+整机外形STEP模型).zip"
+      },
+      {
+        "code": "MD290T160P-CG",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01010036-WXSTEP/B00/01010036-WXSTEP_B00(MD500系列T9 size 132-160G整机外形图).7z"
+      },
+      {
+        "code": "MD290T200G-L",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01010150-WXSTEP/B00/01010150-WXSTEP_B00(MD500系列T10 size 200-220G-L整机外形图).7z"
+      },
+      {
+        "code": "MD290T22-GLD",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01010038-WXSTEP/B00/01010038-WXSTEP_B00(MD500T22GB+整机外形STEP模型).zip"
+      },
+      {
+        "code": "MD290T250G-L",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01010152-WXSTEP/B00/01010152-WXSTEP_B00(MD500系列T11 size 250-280G-L整机外形图).7z"
+      },
+      {
+        "code": "MD290T250P",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01010053-WXSTEP/B00/01010053-WXSTEP_B00(MD500系列T10 size 200-220G整机外形图).7z"
+      },
+      {
+        "code": "MD290T280G-L",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01010154-WXSTEP/B00/01010154-WXSTEP_B00(MD500系列T12 size 315-450G-L整机外形图).7z"
+      },
+      {
+        "code": "MD290T315P",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01010051-WXSTEP/B00/01010051-WXSTEP_B00(MD500系列T11 size 250-280G整机外形图).7z"
+      },
+      {
+        "code": "MD290T37-GLD",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01017161-WXSTEP/B00/01017161-WXSTEP_B00(MD500T37GB+整机外形STEP模型).zip"
+      },
+      {
+        "code": "MD290T400P",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01010042-WXSTEP/B00/01010042-WXSTEP_B00(MD500系列T12 size 315-450G整机外形图).7z"
+      },
+      {
+        "code": "MD290T500G-A",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/0101AP60-WXSTEP/B00/0101AP60-WXSTEP_B00(MD500T500G-A-PLUS整机STP模型).zip"
+      },
+      {
+        "code": "MD290T55-GLD",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01017157-WXSTEP/B00/01017157-WXSTEP_B00(MD500系列T7 size 45-55G整机外形图).7z"
+      },
+      {
+        "code": "MD290T90-GLD",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01017178-WXSTEP/B00/01017178-WXSTEP_B00(MD500系列T8 size 75-110G整机外形图).7z"
+      },
+      {
+        "code": "MD290UT500G",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/0101AT87-WXSTEP/B00/0101AT87-WXSTEP_B00(整机外形图).stp"
+      }
+    ]
+  },
+  {
+    "id": "72",
+    "code": "MD310",
+    "title": "MD310系列紧凑多功能型变频器",
+    "group": "变频器",
+    "device": "inverter",
+    "image": "product-72.webp",
+    "url": "https://www.inovance.com/portal/product/details?productId=72",
+    "models": [
+      {
+        "code": "MD310-CANL",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/SC/19010223-SC/B04/19010223-SC_B04《MD310-CANL CANlink通信扩展卡用户手册》.pdf"
+      },
+      {
+        "code": "MD310-IO1",
+        "url": "https://www.inovance.com/filevault-ext/ProdCertifDoc/RZZS/CE-00024822-RZZS/A00/MD310 MD310-IO1 MD310-CANL MD310-KEY1 CE Certification DOC.pdf"
+      },
+      {
+        "code": "MD310-KEY1",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/SC/PS00014357_PDF_CN/A01/MD310-KEY1智能操作键盘用户手册-CN-A01.PDF"
+      },
+      {
+        "code": "MD310S22B-05-WISE",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/0103CT99-WXSTEP/B00/0103CT99-WXSTEP_B00.stp"
+      },
+      {
+        "code": "MD310T11B",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01301012-WXSTEP/B00/01301012-WXSTEP_B00(MD310 11KW整机外形STEP模型).zip"
+      },
+      {
+        "code": "MD310T15B",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01014179-WXSTEP/B00/01014179-WXSTEP_B00(MD310 15-18.5KW整机外形STEP模型).zip"
+      }
+    ]
+  },
+  {
+    "id": "75",
+    "code": "MD500",
+    "title": "MD500系列高性能矢量型变频器",
+    "group": "变频器",
+    "device": "inverter",
+    "image": "product-75.webp",
+    "url": "https://www.inovance.com/portal/product/details?productId=75",
+    "models": [
+      {
+        "code": "MD500-2T",
+        "url": "https://www.inovance.com/filevault-ext/ProdCertifDoc/RZZS/CE-00010744-RZZS/A04/IS580 Series 2T T4 7.5kW CE Certificate DoC.pdf"
+      },
+      {
+        "code": "MD500-6Z110G-ZN",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/0101AN14-WXSTEP/B02/0101AN14-WXSTEP_B02(MD500-6Z110G-ZN整机外形STEP模型).stp"
+      },
+      {
+        "code": "MD500-AZJ-A1T6-IR",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01040409-WXSTEP/B00/01040409-WXSTEP_B00(MVT373ZGB-MD500-T6-穿墙安装支架(不挡铭牌)整机外形STEP模型).stp"
+      },
+      {
+        "code": "MD500-AZJ-A3T10",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/SC/19010353-SC/A03/19010353-SC_A03(19010353《MD500-AZJ-A3T10安装导轨操作说明》)20201119.pdf"
+      },
+      {
+        "code": "MD500-ECAT",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/SC/PS00003368_PDF_CN/B05/MD500-ECAT EtherCAT通信扩展卡用户手册-CN-B05.PDF"
+      },
+      {
+        "code": "MD500-EM1",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/SC/PS00004846_PDF_CN/A03/MD500-EM1 通信扩展卡用户手册-CN-A03.PDF"
+      },
+      {
+        "code": "MD500-EN1",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/SC/PS00005529_PDF_CN/B03/MD500-EN1 通信扩展卡用户手册-CN-B03.PDF"
+      },
+      {
+        "code": "MD500-PN1",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/SC/PS00003710_PDF_CN/C06/MD500-PN1 PROFINET通信扩展卡用户手册-CN-C06.PDF"
+      },
+      {
+        "code": "MD500-PN2",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/SC/PS00007474_PDF_CN/A05/MD500-PN2通信扩展卡用户手册-CN-A05.PDF"
+      },
+      {
+        "code": "MD500E",
+        "url": "https://www.inovance.com/filevault-ext/ProdCertifDoc/RZZS/UL(CUL)-RZ990720140906-RZZS/A01/UL CertificateMD500 MD290 MD500 PLUS MD520 T5-T8（18.5KW- 132KW).pdf"
+      },
+      {
+        "code": "MD500E-2T",
+        "url": "https://www.inovance.com/filevault-ext/ProdCertifDoc/RZZS/CE-00010743-RZZS/A04/IS580 Series 2T T3 5.5kW CE Certificate DoC.pdf"
+      },
+      {
+        "code": "MD500T11B-PRO",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/0101AJ06-WXSTEP/B00/0101AJ06-WXSTEP_B00(MD500T7.5GB-PLUS+整机外形图).zip"
+      },
+      {
+        "code": "MD500T11GB",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01010403-WXSTEP/B00/01010403-WXSTEP_B00(MD500T11GB+整机外形STEP模型).zip"
+      },
+      {
+        "code": "MD500T132-PRO",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/0101AJ21-WXSTEP/B01/0101AJ21-WXSTEP_B01(MD500T75G-PLUS+整机外形图).stp"
+      },
+      {
+        "code": "MD500T132G",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01010036-WXSTEP/B00/01010036-WXSTEP_B00(MD500系列T9 size 132-160G整机外形图).7z"
+      },
+      {
+        "code": "MD500T15B-PRO",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/0101AJ08-WXSTEP/B00/0101AJ08-WXSTEP_B00(MD500T15GB-PLUS+整机外形图).zip"
+      },
+      {
+        "code": "MD500T15GB",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01010419-WXSTEP/B00/01010419-WXSTEP_B00(MD500T15GB+整机外形STEP模型).zip"
+      },
+      {
+        "code": "MD500T200G-L",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01010150-WXSTEP/B00/01010150-WXSTEP_B00(MD500系列T10 size 200-220G-L整机外形图).7z"
+      },
+      {
+        "code": "MD500T200G-L-PLUS",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/0101AJ29-WXSTEP/B01/0101AJ29-WXSTEP_B01(MD500T200G-L-PLUS+整机外形图).stp"
+      },
+      {
+        "code": "MD500T22-PRO",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/0101AJ09-WXSTEP/B00/0101AJ09-WXSTEP_B00(MD500T18.5GB-PLUS+整机外形图).zip"
+      },
+      {
+        "code": "MD500T220-PRO",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/0101AJ25-WXSTEP/B01/0101AJ25-WXSTEP_B01(MD500T132G-PLUS+整机外形图).stp"
+      },
+      {
+        "code": "MD500T220G",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01010053-WXSTEP/B00/01010053-WXSTEP_B00(MD500系列T10 size 200-220G整机外形图).7z"
+      },
+      {
+        "code": "MD500T22P",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01010038-WXSTEP/B00/01010038-WXSTEP_B00(MD500T22GB+整机外形STEP模型).zip"
+      },
+      {
+        "code": "MD500T250G",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01010051-WXSTEP/B00/01010051-WXSTEP_B00(MD500系列T11 size 250-280G整机外形图).7z"
+      },
+      {
+        "code": "MD500T250G-L",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01010152-WXSTEP/B00/01010152-WXSTEP_B00(MD500系列T11 size 250-280G-L整机外形图).7z"
+      },
+      {
+        "code": "MD500T250G-L-PLUS",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/0101AJ32-WXSTEP/B01/0101AJ32-WXSTEP_B01(MD500T250G-L-PLUS+整机外形图).stp"
+      },
+      {
+        "code": "MD500T280-PRO",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/0101AJ27-WXSTEP/B01/0101AJ27-WXSTEP_B01(MD500T200G-PLUS+整机外形图).stp"
+      },
+      {
+        "code": "MD500T315-PRO",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/0101AJ31-WXSTEP/B01/0101AJ31-WXSTEP_B01(MD500T250G-PLUS+整机外形图).stp"
+      },
+      {
+        "code": "MD500T315G",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01010042-WXSTEP/B00/01010042-WXSTEP_B00(MD500系列T12 size 315-450G整机外形图).7z"
+      },
+      {
+        "code": "MD500T315G-L",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01010154-WXSTEP/B00/01010154-WXSTEP_B00(MD500系列T12 size 315-450G-L整机外形图).7z"
+      },
+      {
+        "code": "MD500T315G-L-PLUS",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/0101AJ36-WXSTEP/B01/0101AJ36-WXSTEP_B01(MD500T315G-L-PLUS+整机外形图).stp"
+      },
+      {
+        "code": "MD500T37G",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01017161-WXSTEP/B00/01017161-WXSTEP_B00(MD500T37GB+整机外形STEP模型).zip"
+      },
+      {
+        "code": "MD500T450-PRO",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/0101AJ35-WXSTEP/B01/0101AJ35-WXSTEP_B01(MD500T315G-PLUS+整机外形图).stp"
+      },
+      {
+        "code": "MD500T45G",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01017157-WXSTEP/B00/01017157-WXSTEP_B00(MD500系列T7 size 45-55G整机外形图).7z"
+      },
+      {
+        "code": "MD500T500G-A",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/0101AP60-WXSTEP/B00/0101AP60-WXSTEP_B00(MD500T500G-A-PLUS整机STP模型).zip"
+      },
+      {
+        "code": "MD500T55-PRO",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/0101AJ13-WXSTEP/B00/0101AJ13-WXSTEP_B00(MD500T30GB-PLUS+整机外形图).zip"
+      },
+      {
+        "code": "MD500T90-PRO",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/0101AJ17-WXSTEP/B01/0101AJ17-WXSTEP_B01(MD500T45G-PLUS+整机外形图).stp"
+      },
+      {
+        "code": "MD500T90G",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01017178-WXSTEP/B00/01017178-WXSTEP_B00(MD500系列T8 size 75-110G整机外形图).7z"
+      }
+    ]
+  },
+  {
+    "id": "320",
+    "code": "MD520",
+    "title": "MD520高性能矢量变频器",
+    "group": "变频器",
+    "device": "inverter",
+    "image": "product-320.webp",
+    "url": "https://www.inovance.com/portal/product/details?productId=320",
+    "models": [
+      {
+        "code": "MD520-2T",
+        "url": "https://www.inovance.com/filevault-ext/ProdCertifDoc/RZZS/UL(CUL)-00024734-RZZS/A00/UL Certificate-MD500 MD290 MD500 PLUS MD520-2T T9-T12（132KW- 500KW）.pdf"
+      },
+      {
+        "code": "MD520-2T75",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/0101BW56-WXSTEP/B00/0101BW56-WXSTEP_B00(MD520系列T9 Size 132-160G 整机外形图).zip"
+      },
+      {
+        "code": "MD520-2T90",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/0101BW59-WXSTEP/B00/0101BW59-WXSTEP_B00(MD520系列T10 Size 200-220G 整机外形图).zip"
+      },
+      {
+        "code": "MD520-4T",
+        "url": "https://www.inovance.com/filevault-ext/ProdCertifDoc/RZZS/CE-00023635-RZZS/A01/CE Certificate-MD520-4T T2 15kW-30kW  IP55.pdf"
+      },
+      {
+        "code": "MD520-4T0",
+        "url": "https://www.inovance.com/filevault-ext/ProdCertifDoc/RZZS/CE-00024319-RZZS/A00/MD520-4T0.4~3.0KW  HS EU Declaration of Conformity.pdf"
+      },
+      {
+        "code": "MD520-4T132-R1-SL",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01310276-WXSTEP/B00/01310276-WXSTEP_B00(ES590-4T300-R1整机外形3D图).stp"
+      },
+      {
+        "code": "MD520-4T15B",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/0101BW01-WXSTEP/B00/0101BW01-WXSTEP_B00(MD520系列T4 Size 15G 整机外形图).zip"
+      },
+      {
+        "code": "MD520-4T15B-FMX",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01010419-WXSTEP/B00/01010419-WXSTEP_B00(MD500T15GB+整机外形STEP模型).zip"
+      },
+      {
+        "code": "MD520-4T15B-VP",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/0101CG86-WXSTEP/B00/0101CG86-WXSTEP_B00(整机3D模型).zip"
+      },
+      {
+        "code": "MD520-4T15BS-T-IP55",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/0101CS87-WXSTEP/B00/0101CS87-WXSTEP_B00(MD520-4T30BS-T-IP55).stp"
+      },
+      {
+        "code": "MD520-4T15KW",
+        "url": "https://www.inovance.com/filevault-ext/ProdCertifDoc/RZZS/CE-00024340-RZZS/A00/MD520-4T15KW HS EU Declaration of Conformity.pdf"
+      },
+      {
+        "code": "MD520-4T160",
+        "url": "https://www.inovance.com/filevault-ext/ProdCertifDoc/RZZS/CE-00023865-RZZS/A00/MD520-4T160~200KW HS CE自宣称 DoC.pdf"
+      },
+      {
+        "code": "MD520-4T200-L",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/0101BW60-WXSTEP/B00/0101BW60-WXSTEP_B00(MD520系列T10 Size 200-220G-L 整机外形图).zip"
+      },
+      {
+        "code": "MD520-4T22",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/0101BW43-WXSTEP/B00/0101BW43-WXSTEP_B00(MD520系列T5 Size 18.5-22G 整机外形图).zip"
+      },
+      {
+        "code": "MD520-4T22-VP",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/0101CG87-WXSTEP/B00/0101CG87-WXSTEP_B00(整机3D模型).zip"
+      },
+      {
+        "code": "MD520-4T220",
+        "url": "https://www.inovance.com/filevault-ext/ProdCertifDoc/RZZS/CE-00023863-RZZS/A00/MD520-4T220~250KW HS CE自宣称 DoC.pdf"
+      },
+      {
+        "code": "MD520-4T22B-FMX",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01010038-WXSTEP/B00/01010038-WXSTEP_B00(MD500T22GB+整机外形STEP模型).zip"
+      },
+      {
+        "code": "MD520-4T22B-R1-SL",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01310267-WXSTEP/B01/01310267-WXSTEP_B01(ES590-4T040-R1整机外形3D图).stp"
+      },
+      {
+        "code": "MD520-4T250-L",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/0101BW64-WXSTEP/B00/0101BW64-WXSTEP_B00(MD520系列T11 Size 250-280G-L 整机外形图).zip"
+      },
+      {
+        "code": "MD520-4T280",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/0101BW63-WXSTEP/B00/0101BW63-WXSTEP_B00(MD520系列T11 Size 250-280G 整机外形图).zip"
+      },
+      {
+        "code": "MD520-4T3",
+        "url": "https://www.inovance.com/filevault-ext/ProdCertifDoc/RZZS/CE-00024338-RZZS/A00/MD520-4T3.7~5.5KW  HS EU Declaration of Conformity.pdf"
+      },
+      {
+        "code": "MD520-4T30",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/0101BW47-WXSTEP/B00/0101BW47-WXSTEP_B00(MD520系列T6 Size 30-37G 整机外形图).zip"
+      },
+      {
+        "code": "MD520-4T30B-FMX",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01017161-WXSTEP/B00/01017161-WXSTEP_B00(MD500T37GB+整机外形STEP模型).zip"
+      },
+      {
+        "code": "MD520-4T315",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/0101BW69-WXSTEP/B00/0101BW69-WXSTEP_B00(MD520系列T12 Size 315-450G 整机外形图).zip"
+      },
+      {
+        "code": "MD520-4T315-L",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/0101BW70-WXSTEP/B00/0101BW70-WXSTEP_B00(MD520系列T12 Size 315-450G-L 整机外形图).zip"
+      },
+      {
+        "code": "MD520-4T37B-R1-SL",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01310269-WXSTEP/B00/01310269-WXSTEP_B00(ES590-4T070-R1整机外形3D图).stp"
+      },
+      {
+        "code": "MD520-4T37BS-T-IP55",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/0101CS90-WXSTEP/B00/0101CS90-WXSTEP_B00(MD520-4T55BS-T-IP55).stp"
+      },
+      {
+        "code": "MD520-4T45",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/0101BW51-WXSTEP/B00/0101BW51-WXSTEP_B00(MD520系列T7 Size 45-55G 整机外形图).zip"
+      },
+      {
+        "code": "MD520-4T45B-R1-SL",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01310272-WXSTEP/B02/01310272-WXSTEP_B02(ES590-4T140-R1整机外形3D图).stp"
+      },
+      {
+        "code": "MD520-4T500",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/0101CC18-WXSTEP/B00/0101CC18-WXSTEP_B00.zip"
+      },
+      {
+        "code": "MD520-4T500-A",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/0101CC17-WXSTEP/B00/0101CC17-WXSTEP_B00.zip"
+      },
+      {
+        "code": "MD520-4T500S-A-KL",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/0101CR24-WXSTEP/B00/0101CR24-WXSTEP_B00.7z"
+      },
+      {
+        "code": "MD520-4T560-IP43",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/0101E681-WXSTEP/B00/0101E681-WXSTEP_B00(整机外形STEP模型).7z"
+      },
+      {
+        "code": "MD520-4T560S-IP43",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/0101CZ41-WXSTEP/B00/0101CZ41-WXSTEP_B00(整机外形STEP模型).7z"
+      },
+      {
+        "code": "MD520-4T630S",
+        "url": "https://www.inovance.com/filevault-ext/ProdCertifDoc/RZZS/KCC-00024317-RZZS/A00/MD520-4T630S KC Certification.pdf"
+      },
+      {
+        "code": "MD520-4T7",
+        "url": "https://www.inovance.com/filevault-ext/ProdCertifDoc/RZZS/CE-00024339-RZZS/A00/MD520-4T7.5~11KW  HS EU Declaration of Conformity.pdf"
+      },
+      {
+        "code": "MD520-4T75",
+        "url": "https://www.inovance.com/filevault-ext/ProdCertifDoc/RZZS/CE-00024634-RZZS/A00/MD520 T4 15KW HS CE Certification DOC.pdf"
+      },
+      {
+        "code": "MD520-4T90",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/0101BW54-WXSTEP/B00/0101BW54-WXSTEP_B00(MD520系列T8 Size 75-110G 整机外形图).zip"
+      },
+      {
+        "code": "MD520-4T90-DY-ECT",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/0101CS07-WXSTEP/B00/0101CS07-WXSTEP_B00(MD520系列MD520-4T90-DY-ECT整机外形图).stp"
+      },
+      {
+        "code": "MD520-4T90B-R1-SL",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01310274-WXSTEP/B02/01310274-WXSTEP_B02(ES590-4T210-R1整机外形3D图).stp"
+      },
+      {
+        "code": "MD520-4T90S-T-IP55",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/0101CS91-WXSTEP/B00/0101CS91-WXSTEP_B00(MD520-4T75BST-IP55).stp"
+      },
+      {
+        "code": "MD520-CCLINK",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/SC/PS00017503_PDF_CN/A03/MD520-CClink通信扩展卡用户手册-CN-A03.PDF"
+      },
+      {
+        "code": "MD520-IP55",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/CY/19120622-CY/A02/19120622-CY_A02《MD520-IP55系列高防护变频器》20260417_web.pdf"
+      },
+      {
+        "code": "MD520-PG-S1",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/SC/PS00008477_PDF_CN/A00/MD520-PG-S1正余弦编码器扩展卡用户手册-CN-A00.PDF"
+      },
+      {
+        "code": "MD520-T11",
+        "url": "https://www.inovance.com/filevault-ext/ProdCertifDoc/RZZS/CE-00024298-RZZS/A00/MD520-T11~T12_280~450KW HS EU Declaration of Conformity.pdf"
+      },
+      {
+        "code": "MD520-T5",
+        "url": "https://www.inovance.com/filevault-ext/ProdCertifDoc/RZZS/CE-00024296-RZZS/A00/MD520-T5~T6_18.5~37KW HS EU Declaration of Conformity.pdf"
+      },
+      {
+        "code": "MD520-T7",
+        "url": "https://www.inovance.com/filevault-ext/ProdCertifDoc/RZZS/CE-00024297-RZZS/A00/MD520-T7_45~55KW HS EU Declaration of Conformity.pdf"
+      }
+    ]
+  },
+  {
+    "id": "53",
+    "code": "AM400",
+    "title": "AM400系列经济型中型PLC",
+    "group": "可编程逻辑控制器",
+    "device": "plc",
+    "image": "product-53.webp",
+    "url": "https://www.inovance.com/portal/product/details?productId=53",
+    "models": []
+  },
+  {
+    "id": "52",
+    "code": "AM600",
+    "title": "AM600系列通用型中型PLC",
+    "group": "可编程逻辑控制器",
+    "device": "plc",
+    "image": "product-52.webp",
+    "url": "https://www.inovance.com/portal/product/details?productId=52",
+    "models": [
+      {
+        "code": "AM600-0016ER",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/SC/19010309-SC/B03/19010309-SC_B03(19010309《AM600-0016ER 数字量输出模块用户手册》)2020.pdf"
+      },
+      {
+        "code": "AM600-0016ETN",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/SC/19010308-SC/B03/19010308-SC_B03(19010308《AM600-0016ETN 数字量输出模块用户手册》)2020.pdf"
+      },
+      {
+        "code": "AM600-0016ETP",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/SC/19010266-SC/B03/19010266-SC_B03《AM600-0016ETP数字量输出模块用户手册》-20251217.pdf"
+      },
+      {
+        "code": "AM600-0032ETN",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/SC/19010476-SC/A03/19010476-SC_A03(19010476《AM600-0032ETN数字量输出模块用户手册》)20201119.pdf"
+      },
+      {
+        "code": "AM600-0808ETNE",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440027-WXSTEP/B00/01440027-WXSTEP_B00(整机外形STP模型）.stp"
+      },
+      {
+        "code": "AM600-1600END",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/SC/19010267-SC/B02/19010267-SC_B02（19010267《AM600-1600END数字量输入模块用户手册》）20201116.pdf"
+      },
+      {
+        "code": "AM600-1616ETNE",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/SC/19010547-SC/A02/19010547-SC_A02(《AM600-1616ETNE EtherCAT从站IO模块用户手册》)20201113.pdf"
+      },
+      {
+        "code": "AM600-2HCE",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/SC/19010644-SC/A02/19010644-SC_A02(19010644《AM600-2HCE EtherCAT从站计数模块用户手册》20201111.pdf"
+      },
+      {
+        "code": "AM600-3200END",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/SC/19010477-SC/A03/19010477-SC_A03(19010477《AM600-3200END数字量输入模块用户手册》)20201119.pdf"
+      },
+      {
+        "code": "AM600-4AD",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440018-WXSTEP/B00/01440018-WXSTEP_B00(AM600-0016ETN整机外形STEP模型).stp"
+      },
+      {
+        "code": "AM600-4DA",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/SC/19010261-SC/B04/19010261-SC_B04《AM600-4DA模拟量输出模块用户手册》.pdf"
+      },
+      {
+        "code": "AM600-4PM",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440076-WXSTEP/B00/01440076-WXSTEP_B00(GL10-3200END整机外形STEP模型).stp"
+      },
+      {
+        "code": "AM600-4PME",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440079-WXSTEP/B00/01440079-WXSTEP_B00(GR10-1616ETNE整机外形STEP模型).stp"
+      },
+      {
+        "code": "AM600-4PT",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/SC/19010475-SC/A03/19010475-SC_A03(19010475《AM600-4PT温度模块用户手册》) 20201116.pdf"
+      },
+      {
+        "code": "AM600-CPU1608TN",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440064-WXSTEP/B00/01440064-WXSTEP_B00(AM600-CPU1608TN整机外形STEP模型).stp"
+      },
+      {
+        "code": "AM600-CPU1608TP",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440014-WXSTEP/B00/01440014-WXSTEP_B00(AM600-CPU1608TP整机外形STEP模型).stp"
+      },
+      {
+        "code": "AM600-PS2",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440010-WXSTEP/B00/01440010-WXSTEP_B00(AM600-PS2整机外形STEP模型).stp"
+      },
+      {
+        "code": "AM600-RTU-COP",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/SC/19010264-SC/B03/19010264-SC_B03(19010264《AM600-RTU-COP CANopen通讯模块用户手册》)20201117.pdf"
+      },
+      {
+        "code": "AM600-RTU-DP",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440011-WXSTEP/B00/01440011-WXSTEP_B00(AM600-RTU-COP整机外形STEP模型).stp"
+      },
+      {
+        "code": "AM600-RTU-ECT",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/WX/01440013-WXSTEP/B00/01440013-WXSTEP_B00(AM600-RTU-ECT整机外形STEP模型).stp"
+      },
+      {
+        "code": "AM600-RTU-ECTA",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/SC/19010585-SC/A05/19010585-SC_A05《AM600-RTU-ECTA EtherCAT通讯模块用户手册》20260605.pdf"
+      }
+    ]
+  },
+  {
+    "id": "55",
+    "code": "H3U/S",
+    "title": "H3U/S系列CAN总线高性能小型PLC",
+    "group": "可编程逻辑控制器",
+    "device": "plc",
+    "image": "product-55.webp",
+    "url": "https://www.inovance.com/portal/product/details?productId=55",
+    "models": []
+  },
+  {
+    "id": "54",
+    "code": "H5U",
+    "title": "H5U系列EtherCAT总线高性能小型PLC",
+    "group": "可编程逻辑控制器",
+    "device": "plc",
+    "image": "product-54.webp",
+    "url": "https://www.inovance.com/portal/product/details?productId=54",
+    "models": [
+      {
+        "code": "H5U-1614MTD-A8",
+        "url": "https://icup.inovance.com/Content/pdf/exam3.pdf"
+      }
+    ]
+  },
+  {
+    "id": "948",
+    "code": "IT7000",
+    "title": "IT7000 系列物联HMI",
+    "group": "HMI人机界面",
+    "device": "hmi",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=948",
+    "models": [
+      {
+        "code": "IT7000-AC",
+        "url": "https://www.inovance.com/filevault-ext/ProdDoc/SC/PS00005550_PDF_CN/B03/IT7070T-AC人机界面用户手册-CN-B03.PDF"
+      },
+      {
+        "code": "IT7070T-INT",
+        "url": "https://www.inovance.com/global/content/details_816_556337.html"
+      },
+      {
+        "code": "IT7100E-INT",
+        "url": "https://www.inovance.com/global/content/details_816_556335.html"
+      }
+    ]
+  },
+  {
+    "id": "707",
+    "code": "IT9000",
+    "title": "IT9000 系列高端型 HMI",
+    "group": "HMI人机界面",
+    "device": "hmi",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=707",
+    "models": []
+  },
+  {
+    "id": "939",
+    "code": "ITP60",
+    "title": "ITP60 系列移动示教器",
+    "group": "HMI人机界面",
+    "device": "hmi",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=939",
+    "models": []
+  },
+  {
+    "id": "531",
+    "code": "ITS7000",
+    "title": "ITS7000 系列标准型 HMI",
+    "group": "HMI人机界面",
+    "device": "hmi",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=531",
+    "models": []
+  },
+  {
+    "id": "972",
+    "code": "ITS7000",
+    "title": "ITS7000 系列高防护型 HMI",
+    "group": "HMI人机界面",
+    "device": "hmi",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=972",
+    "models": []
+  },
+  {
+    "id": "938",
+    "code": "ITU7000",
+    "title": "ITU7000 系列显控一体型 HMI",
+    "group": "HMI人机界面",
+    "device": "hmi",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=938",
+    "models": []
+  },
+  {
+    "id": "736",
+    "code": "InoTouchPad",
+    "title": "InoTouchPad",
+    "group": "HMI人机界面",
+    "device": "hmi",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=736",
+    "models": []
+  },
+  {
+    "id": "735",
+    "code": "iFA Evolution（驭沃）",
+    "title": "iFA Evolution（驭沃）",
+    "group": "HMI人机界面",
+    "device": "hmi",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=735",
+    "models": []
+  },
+  {
+    "id": "493",
+    "code": "GE20",
+    "title": "GE20系列扩展卡",
+    "group": "IO系统",
+    "device": "io",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=493",
+    "models": []
+  },
+  {
+    "id": "491",
+    "code": "GR10",
+    "title": "GR10系列分布式扩展模块",
+    "group": "IO系统",
+    "device": "io",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=491",
+    "models": []
+  },
+  {
+    "id": "490",
+    "code": "GR20",
+    "title": "GR20系列分布式IO",
+    "group": "IO系统",
+    "device": "io",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=490",
+    "models": [
+      {
+        "code": "GR20T",
+        "url": "https://www.inovance.com/filevault-ext/ProdCertifDoc/RZZS/UL(CUL)-00024233-RZZS/A01/GR10 GL20 GR20T series UL certificate.pdf"
+      }
+    ]
+  },
+  {
+    "id": "558",
+    "code": "GR20T",
+    "title": "GR20T系列卧式IO模块",
+    "group": "IO系统",
+    "device": "io",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=558",
+    "models": []
+  },
+  {
+    "id": "488",
+    "code": "GS20",
+    "title": "GS20系列高防护IO",
+    "group": "IO系统",
+    "device": "io",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=488",
+    "models": []
+  },
+  {
+    "id": "494",
+    "code": "H2U",
+    "title": "H2U系列扩展模块",
+    "group": "IO系统",
+    "device": "io",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=494",
+    "models": []
+  },
+  {
+    "id": "887",
+    "code": "Hi30J",
+    "title": "Hi30J系列板载式IO模块",
+    "group": "IO系统",
+    "device": "io",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=887",
+    "models": []
+  },
+  {
+    "id": "801",
+    "code": "Hi50",
+    "title": "Hi50系列分布式安全IO模块",
+    "group": "IO系统",
+    "device": "io",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=801",
+    "models": []
+  },
+  {
+    "id": "805",
+    "code": "Hi80",
+    "title": "Hi80系列高性能分布式IO模块",
+    "group": "IO系统",
+    "device": "io",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=805",
+    "models": []
+  },
+  {
+    "id": "434",
+    "code": "AI800",
+    "title": "AI800系列数字智能控制器",
+    "group": "PAC智能控制器",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=434",
+    "models": []
+  },
+  {
+    "id": "757",
+    "code": "AI900",
+    "title": "AI900边缘智能控制器",
+    "group": "PAC智能控制器",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=757",
+    "models": []
+  },
+  {
+    "id": "719",
+    "code": "AI900E",
+    "title": "AI900E系列数字智能控制器",
+    "group": "PAC智能控制器",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=719",
+    "models": []
+  },
+  {
+    "id": "721",
+    "code": "AP800",
+    "title": "AP800系列显控一体控制器",
+    "group": "PAC智能控制器",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=721",
+    "models": []
+  },
+  {
+    "id": "248",
+    "code": "EP706B",
+    "title": "EP706B系列液压全电折弯机高性能控制器",
+    "group": "PAC智能控制器",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=248",
+    "models": []
+  },
+  {
+    "id": "247",
+    "code": "EP706E",
+    "title": "EP706E系列高性能注塑机控制器",
+    "group": "PAC智能控制器",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=247",
+    "models": []
+  },
+  {
+    "id": "439",
+    "code": "HP800",
+    "title": "HP800系列高清工业触摸显示器",
+    "group": "PAC智能控制器",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=439",
+    "models": []
+  },
+  {
+    "id": "795",
+    "code": "EA**系列（PN通信）",
+    "title": "PN通信编码器（敬请期待）",
+    "group": "传感器",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=795",
+    "models": []
+  },
+  {
+    "id": "775",
+    "code": "EA35",
+    "title": "EA35系列分体式光编码器",
+    "group": "传感器",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=775",
+    "models": []
+  },
+  {
+    "id": "513",
+    "code": "EA38",
+    "title": "EA38系列伺服整体式光编码器",
+    "group": "传感器",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=513",
+    "models": []
+  },
+  {
+    "id": "778",
+    "code": "EA38C",
+    "title": "EA38C系列哪吒编码器",
+    "group": "传感器",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=778",
+    "models": []
+  },
+  {
+    "id": "774",
+    "code": "EA38系列（Modbus通信）",
+    "title": "EA38系列Modbus协议编码器",
+    "group": "传感器",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=774",
+    "models": []
+  },
+  {
+    "id": "679",
+    "code": "EA47",
+    "title": "EA47系列整体式锥轴编码器",
+    "group": "传感器",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=679",
+    "models": []
+  },
+  {
+    "id": "528",
+    "code": "EA53C9.25",
+    "title": "EA53C9.25系列正余弦编码器",
+    "group": "传感器",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=528",
+    "models": []
+  },
+  {
+    "id": "777",
+    "code": "EA53C9.25-B23",
+    "title": "EA53C9.25-B23系列二代通信型编码器",
+    "group": "传感器",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=777",
+    "models": []
+  },
+  {
+    "id": "514",
+    "code": "EA58系列（CANopen通信）",
+    "title": "EA58系列CANopen绝对值编码器",
+    "group": "传感器",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=514",
+    "models": []
+  },
+  {
+    "id": "773",
+    "code": "EA60系列（EtherCAT通信）",
+    "title": "EA60系列EtherCAT绝对值编码器",
+    "group": "传感器",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=773",
+    "models": []
+  },
+  {
+    "id": "685",
+    "code": "EA79",
+    "title": "EA79系列伺服整体式光编码器",
+    "group": "传感器",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=685",
+    "models": []
+  },
+  {
+    "id": "852",
+    "code": "EA84",
+    "title": "EA84系列双核功能安全编码器",
+    "group": "传感器",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=852",
+    "models": []
+  },
+  {
+    "id": "680",
+    "code": "EAM35",
+    "title": "EAM35系列M序列分体式光编码器",
+    "group": "传感器",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=680",
+    "models": []
+  },
+  {
+    "id": "794",
+    "code": "EC",
+    "title": "EC系列电涡流传感器",
+    "group": "传感器",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=794",
+    "models": []
+  },
+  {
+    "id": "781",
+    "code": "ECX",
+    "title": "ECX系列新一代电感式平台编码器",
+    "group": "传感器",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=781",
+    "models": []
+  },
+  {
+    "id": "523",
+    "code": "ED",
+    "title": "ED系列激光测距传感器",
+    "group": "传感器",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=523",
+    "models": []
+  },
+  {
+    "id": "770",
+    "code": "EI100",
+    "title": "EI100系列增量编码器",
+    "group": "传感器",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=770",
+    "models": []
+  },
+  {
+    "id": "776",
+    "code": "EI203",
+    "title": "EI203系列磁环编码器",
+    "group": "传感器",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=776",
+    "models": []
+  },
+  {
+    "id": "515",
+    "code": "EI38",
+    "title": "EI38系列增量式编码器",
+    "group": "传感器",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=515",
+    "models": []
+  },
+  {
+    "id": "771",
+    "code": "EI50",
+    "title": "EI50系列增量编码器",
+    "group": "传感器",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=771",
+    "models": []
+  },
+  {
+    "id": "529",
+    "code": "EI53C",
+    "title": "EI53C系列方波编码器",
+    "group": "传感器",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=529",
+    "models": []
+  },
+  {
+    "id": "772",
+    "code": "EI58",
+    "title": "EI58系列增量编码器",
+    "group": "传感器",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=772",
+    "models": []
+  },
+  {
+    "id": "779",
+    "code": "EI60C",
+    "title": "EI60C系列双冗余编码器",
+    "group": "传感器",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=779",
+    "models": []
+  },
+  {
+    "id": "524",
+    "code": "ELA30N",
+    "title": "ELA30N系列敞开式绝对值光栅尺",
+    "group": "传感器",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=524",
+    "models": []
+  },
+  {
+    "id": "520",
+    "code": "ELI",
+    "title": "ELI系列封闭式增量光栅尺",
+    "group": "传感器",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=520",
+    "models": []
+  },
+  {
+    "id": "519",
+    "code": "ELMI",
+    "title": "ELMI系列增量磁栅编码器",
+    "group": "传感器",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=519",
+    "models": []
+  },
+  {
+    "id": "796",
+    "code": "ELOA",
+    "title": "ELOA系列敞开式绝对值光栅尺（敬请期待）",
+    "group": "传感器",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=796",
+    "models": []
+  },
+  {
+    "id": "683",
+    "code": "ELOI",
+    "title": "ELOI敞开式增量直线光栅尺",
+    "group": "传感器",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=683",
+    "models": []
+  },
+  {
+    "id": "681",
+    "code": "EMA",
+    "title": "EMA系列分体式磁编码器",
+    "group": "传感器",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=681",
+    "models": []
+  },
+  {
+    "id": "682",
+    "code": "ER",
+    "title": "ER系列电感式编码器",
+    "group": "传感器",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=682",
+    "models": []
+  },
+  {
+    "id": "784",
+    "code": "ER",
+    "title": "ER系列（大中空、模拟款）飞行器编码器（敬请期待）",
+    "group": "传感器",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=784",
+    "models": []
+  },
+  {
+    "id": "782",
+    "code": "ERD",
+    "title": "ERD系列机器人编码器",
+    "group": "传感器",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=782",
+    "models": []
+  },
+  {
+    "id": "654",
+    "code": "FE700",
+    "title": "FE700系列电磁流量计",
+    "group": "传感器",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=654",
+    "models": []
+  },
+  {
+    "id": "657",
+    "code": "FT",
+    "title": "FT系列涡轮流量计",
+    "group": "传感器",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=657",
+    "models": []
+  },
+  {
+    "id": "655",
+    "code": "FU300",
+    "title": "FU300系列超声波流量计",
+    "group": "传感器",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=655",
+    "models": []
+  },
+  {
+    "id": "656",
+    "code": "FV系列涡街流量计",
+    "title": "FV系列涡街流量计",
+    "group": "传感器",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=656",
+    "models": []
+  },
+  {
+    "id": "675",
+    "code": "PJC",
+    "title": "PJC系列TOF法激光测距传感器",
+    "group": "传感器",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=675",
+    "models": []
+  },
+  {
+    "id": "665",
+    "code": "PS/PET/PSF",
+    "title": "PS/PET/PSF系列标准方形光电传感器",
+    "group": "传感器",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=665",
+    "models": []
+  },
+  {
+    "id": "667",
+    "code": "PSB",
+    "title": "PSB系列超薄型光电传感器",
+    "group": "传感器",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=667",
+    "models": []
+  },
+  {
+    "id": "668",
+    "code": "PSM",
+    "title": "PSM系列迷你方形光电传感器",
+    "group": "传感器",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=668",
+    "models": []
+  },
+  {
+    "id": "669",
+    "code": "PSPC/PSMC",
+    "title": "PSPC/PSMC系列圆柱形光电传感器",
+    "group": "传感器",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=669",
+    "models": []
+  },
+  {
+    "id": "522",
+    "code": "RCE",
+    "title": "RCE系列电梯光幕",
+    "group": "传感器",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=522",
+    "models": []
+  },
+  {
+    "id": "672",
+    "code": "RFID-RF20",
+    "title": "RFID-RF20系列高频读写器",
+    "group": "传感器",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=672",
+    "models": []
+  },
+  {
+    "id": "875",
+    "code": "RFID-RF30",
+    "title": "RFID-RF30系列超高频读写器",
+    "group": "传感器",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=875",
+    "models": []
+  },
+  {
+    "id": "942",
+    "code": "RFID-RFBM",
+    "title": "RFID-RFBM系列总线网关",
+    "group": "传感器",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=942",
+    "models": []
+  },
+  {
+    "id": "979",
+    "code": "RSE",
+    "title": "RSE系列安全光栅",
+    "group": "传感器",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=979",
+    "models": []
+  },
+  {
+    "id": "659",
+    "code": "SLK01",
+    "title": "SLK01系列安全门锁",
+    "group": "传感器",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=659",
+    "models": []
+  },
+  {
+    "id": "660",
+    "code": "SLK20",
+    "title": "SLK20系列安全门锁",
+    "group": "传感器",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=660",
+    "models": []
+  },
+  {
+    "id": "674",
+    "code": "SMH",
+    "title": "SMH系列三角法激光测距传感器",
+    "group": "传感器",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=674",
+    "models": []
+  },
+  {
+    "id": "661",
+    "code": "SMS01",
+    "title": "SMS01系列安全门锁",
+    "group": "传感器",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=661",
+    "models": []
+  },
+  {
+    "id": "673",
+    "code": "SMX",
+    "title": "SMX系列三角法激光测距传感器",
+    "group": "传感器",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=673",
+    "models": []
+  },
+  {
+    "id": "662",
+    "code": "SRL01",
+    "title": "SRL01系列安全门锁",
+    "group": "传感器",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=662",
+    "models": []
+  },
+  {
+    "id": "658",
+    "code": "SRS21",
+    "title": "SRS21系列安全门锁",
+    "group": "传感器",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=658",
+    "models": []
+  },
+  {
+    "id": "653",
+    "code": "SSR",
+    "title": "SSR系列安全继电器",
+    "group": "传感器",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=653",
+    "models": []
+  },
+  {
+    "id": "666",
+    "code": "SV/SW/PSE/SGD",
+    "title": "SV/SW/PSE/SGD系列槽型光电传感器",
+    "group": "传感器",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=666",
+    "models": []
+  },
+  {
+    "id": "769",
+    "code": "SZF",
+    "title": "SZF系列防爆编码器",
+    "group": "传感器",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=769",
+    "models": []
+  },
+  {
+    "id": "521",
+    "code": "TJ100",
+    "title": "TJ100系列加弹机在线张力检测系统",
+    "group": "传感器",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=521",
+    "models": []
+  },
+  {
+    "id": "587",
+    "code": "安全光幕",
+    "title": "RSN系列安全光幕",
+    "group": "传感器",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=587",
+    "models": []
+  },
+  {
+    "id": "588",
+    "code": "安全光幕",
+    "title": "SC4系列安全光幕",
+    "group": "传感器",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=588",
+    "models": []
+  },
+  {
+    "id": "589",
+    "code": "安全光幕",
+    "title": "SCA系列安全光幕",
+    "group": "传感器",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=589",
+    "models": []
+  },
+  {
+    "id": "678",
+    "code": "环形力传感器",
+    "title": "环形力传感器",
+    "group": "传感器",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=678",
+    "models": []
+  },
+  {
+    "id": "664",
+    "code": "电容接近开关",
+    "title": "电容接近开关",
+    "group": "传感器",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=664",
+    "models": []
+  },
+  {
+    "id": "663",
+    "code": "电感接近开关",
+    "title": "电感接近开关",
+    "group": "传感器",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=663",
+    "models": []
+  },
+  {
+    "id": "314",
+    "code": "AH系列电机",
+    "title": "AH系列电机",
+    "group": "伺服",
+    "device": "servo",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=314",
+    "models": []
+  },
+  {
+    "id": "274",
+    "code": "AI",
+    "title": "AI系列电机",
+    "group": "伺服",
+    "device": "servo",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=274",
+    "models": []
+  },
+  {
+    "id": "273",
+    "code": "AP",
+    "title": "AP系列电机",
+    "group": "伺服",
+    "device": "servo",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=273",
+    "models": []
+  },
+  {
+    "id": "272",
+    "code": "IS650",
+    "title": "IS650中大功率伺服驱动器",
+    "group": "伺服",
+    "device": "servo",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=272",
+    "models": []
+  },
+  {
+    "id": "156",
+    "code": "IS810",
+    "title": "IS810中大功率多传伺服驱动器",
+    "group": "伺服",
+    "device": "servo",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=156",
+    "models": []
+  },
+  {
+    "id": "316",
+    "code": "PF系列定制化精密平台",
+    "title": "PF系列定制化精密平台",
+    "group": "伺服",
+    "device": "servo",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=316",
+    "models": []
+  },
+  {
+    "id": "352",
+    "code": "STD60",
+    "title": "STD60步进驱动器",
+    "group": "伺服",
+    "device": "servo",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=352",
+    "models": []
+  },
+  {
+    "id": "541",
+    "code": "SV605",
+    "title": "SV605经济型伺服驱动器",
+    "group": "伺服",
+    "device": "servo",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=541",
+    "models": []
+  },
+  {
+    "id": "425",
+    "code": "SV630ND",
+    "title": "SV630ND经济型多机传动伺服驱动器",
+    "group": "伺服",
+    "device": "servo",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=425",
+    "models": []
+  },
+  {
+    "id": "426",
+    "code": "SV660ND",
+    "title": "SV660ND标准型多机传动伺服驱动器",
+    "group": "伺服",
+    "device": "servo",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=426",
+    "models": []
+  },
+  {
+    "id": "345",
+    "code": "SV670",
+    "title": "SV670高端型伺服驱动器",
+    "group": "伺服",
+    "device": "servo",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=345",
+    "models": []
+  },
+  {
+    "id": "536",
+    "code": "SV670-INT",
+    "title": "SV670-INT系列国际版高端伺服驱动器",
+    "group": "伺服",
+    "device": "servo",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=536",
+    "models": []
+  },
+  {
+    "id": "312",
+    "code": "SV680",
+    "title": "SV680系列高性能旗舰型伺服驱动器",
+    "group": "伺服",
+    "device": "servo",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=312",
+    "models": []
+  },
+  {
+    "id": "535",
+    "code": "SV680-*INT",
+    "title": "SV680-*INT系列国际版旗舰伺服驱动器",
+    "group": "伺服",
+    "device": "servo",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=535",
+    "models": [
+      {
+        "code": "SV680-",
+        "url": "https://www.inovance.com/portal/product/details?productId=535"
+      }
+    ]
+  },
+  {
+    "id": "427",
+    "code": "SV680L",
+    "title": "SV680L系列高性能直驱系列伺服",
+    "group": "伺服",
+    "device": "servo",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=427",
+    "models": []
+  },
+  {
+    "id": "509",
+    "code": "SVD60",
+    "title": "SVD60低压伺服驱动器",
+    "group": "伺服",
+    "device": "servo",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=509",
+    "models": []
+  },
+  {
+    "id": "344",
+    "code": "产品选型工具",
+    "title": "产品选型工具",
+    "group": "伺服",
+    "device": "servo",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=344",
+    "models": []
+  },
+  {
+    "id": "417",
+    "code": "伺服电机",
+    "title": "伺服电机",
+    "group": "伺服",
+    "device": "servo",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=417",
+    "models": []
+  },
+  {
+    "id": "889",
+    "code": "BPJ",
+    "title": "BPJ系列660V/1140V矿用变频器",
+    "group": "变频器",
+    "device": "inverter",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=889",
+    "models": []
+  },
+  {
+    "id": "890",
+    "code": "BPJV",
+    "title": "BPJV系列3300V矿用高压（组合）变频器",
+    "group": "变频器",
+    "device": "inverter",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=890",
+    "models": []
+  },
+  {
+    "id": "98",
+    "code": "CA200",
+    "title": "CA200系列中央空调变频器",
+    "group": "变频器",
+    "device": "inverter",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=98",
+    "models": []
+  },
+  {
+    "id": "97",
+    "code": "CA300",
+    "title": "CA300系列中央空调专用变频器",
+    "group": "变频器",
+    "device": "inverter",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=97",
+    "models": []
+  },
+  {
+    "id": "95",
+    "code": "CA500",
+    "title": "CA500系列中央空调专用变频器",
+    "group": "变频器",
+    "device": "inverter",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=95",
+    "models": []
+  },
+  {
+    "id": "101",
+    "code": "CL100",
+    "title": "CL100系列拉丝机一体机",
+    "group": "变频器",
+    "device": "inverter",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=101",
+    "models": []
+  },
+  {
+    "id": "99",
+    "code": "CM3000",
+    "title": "CM3000系列高压防爆变频器",
+    "group": "变频器",
+    "device": "inverter",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=99",
+    "models": []
+  },
+  {
+    "id": "100",
+    "code": "CM3000H",
+    "title": "CM3000H系列高压防爆变频器",
+    "group": "变频器",
+    "device": "inverter",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=100",
+    "models": []
+  },
+  {
+    "id": "394",
+    "code": "CP200",
+    "title": "CP200系列空压机一体机",
+    "group": "变频器",
+    "device": "inverter",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=394",
+    "models": []
+  },
+  {
+    "id": "93",
+    "code": "CP650",
+    "title": "CP650系列空压机一体机",
+    "group": "变频器",
+    "device": "inverter",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=93",
+    "models": []
+  },
+  {
+    "id": "94",
+    "code": "CP700",
+    "title": "CP700系列空压机一体机",
+    "group": "变频器",
+    "device": "inverter",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=94",
+    "models": []
+  },
+  {
+    "id": "87",
+    "code": "CS200",
+    "title": "CS200施工升降机专用变频器",
+    "group": "变频器",
+    "device": "inverter",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=87",
+    "models": []
+  },
+  {
+    "id": "84",
+    "code": "CS290",
+    "title": "CS290系列起重专用变频器",
+    "group": "变频器",
+    "device": "inverter",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=84",
+    "models": []
+  },
+  {
+    "id": "86",
+    "code": "CS300",
+    "title": "CS300系列起重专用变频器",
+    "group": "变频器",
+    "device": "inverter",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=86",
+    "models": []
+  },
+  {
+    "id": "85",
+    "code": "CS710",
+    "title": "CS710系列起重专用变频器",
+    "group": "变频器",
+    "device": "inverter",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=85",
+    "models": []
+  },
+  {
+    "id": "445",
+    "code": "CS740",
+    "title": "CS740系列起重专用变频器",
+    "group": "变频器",
+    "device": "inverter",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=445",
+    "models": []
+  },
+  {
+    "id": "741",
+    "code": "DT60",
+    "title": "DT60系列现场级分布式变频器",
+    "group": "变频器",
+    "device": "inverter",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=741",
+    "models": []
+  },
+  {
+    "id": "251",
+    "code": "ES510",
+    "title": "ES510系列标准型油压伺服驱动器",
+    "group": "变频器",
+    "device": "inverter",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=251",
+    "models": []
+  },
+  {
+    "id": "252",
+    "code": "ES580C",
+    "title": "ES580C系列工程型伺服驱动一体机",
+    "group": "变频器",
+    "device": "inverter",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=252",
+    "models": []
+  },
+  {
+    "id": "255",
+    "code": "ES590",
+    "title": "ES590系列高可靠油冷伺服驱动器",
+    "group": "变频器",
+    "device": "inverter",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=255",
+    "models": []
+  },
+  {
+    "id": "257",
+    "code": "ES630P",
+    "title": "ES630P系列通用型伺服驱动器",
+    "group": "变频器",
+    "device": "inverter",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=257",
+    "models": []
+  },
+  {
+    "id": "256",
+    "code": "ES650N",
+    "title": "ES650N系列总线型伺服驱动器",
+    "group": "变频器",
+    "device": "inverter",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=256",
+    "models": []
+  },
+  {
+    "id": "422",
+    "code": "ES680",
+    "title": "ES680系列高性能电液伺服驱动器",
+    "group": "变频器",
+    "device": "inverter",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=422",
+    "models": []
+  },
+  {
+    "id": "421",
+    "code": "ES680N",
+    "title": "ES680N系列总线型电液伺服驱动器",
+    "group": "变频器",
+    "device": "inverter",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=421",
+    "models": []
+  },
+  {
+    "id": "487",
+    "code": "ES680N-VARAN",
+    "title": "ES680N-VARAN系列总线型电液伺服驱动器",
+    "group": "变频器",
+    "device": "inverter",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=487",
+    "models": []
+  },
+  {
+    "id": "254",
+    "code": "ES810",
+    "title": "ES810系列全电多机传动伺服驱动器",
+    "group": "变频器",
+    "device": "inverter",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=254",
+    "models": []
+  },
+  {
+    "id": "118",
+    "code": "HD30",
+    "title": "HD30系列高性能中压传动",
+    "group": "变频器",
+    "device": "inverter",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=118",
+    "models": []
+  },
+  {
+    "id": "121",
+    "code": "HD33",
+    "title": "HD33系列高性能中压传动",
+    "group": "变频器",
+    "device": "inverter",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=121",
+    "models": []
+  },
+  {
+    "id": "133",
+    "code": "HD5X",
+    "title": "HD5X系列通用型高压变频器",
+    "group": "变频器",
+    "device": "inverter",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=133",
+    "models": []
+  },
+  {
+    "id": "135",
+    "code": "HD71S",
+    "title": "HD71S系列密炼机专用高压变频器",
+    "group": "变频器",
+    "device": "inverter",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=135",
+    "models": []
+  },
+  {
+    "id": "136",
+    "code": "HD90P",
+    "title": "HD90P系列专用型高压变频器",
+    "group": "变频器",
+    "device": "inverter",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=136",
+    "models": []
+  },
+  {
+    "id": "126",
+    "code": "HD9XS",
+    "title": "HD9XS系列通用型高压变频器",
+    "group": "变频器",
+    "device": "inverter",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=126",
+    "models": []
+  },
+  {
+    "id": "122",
+    "code": "HD9XS-R",
+    "title": "HD9XS-R系列四象限单元级联型通用高压变频器",
+    "group": "变频器",
+    "device": "inverter",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=122",
+    "models": []
+  },
+  {
+    "id": "534",
+    "code": "HD9XT",
+    "title": "HD9XT系列通用型高压变频器",
+    "group": "变频器",
+    "device": "inverter",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=534",
+    "models": []
+  },
+  {
+    "id": "250",
+    "code": "IS580",
+    "title": "IS580系列标准型油压伺服驱动器",
+    "group": "变频器",
+    "device": "inverter",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=250",
+    "models": [
+      {
+        "code": "IS580-21",
+        "url": "https://www.inovance.com/filevault-ext/ProdCertifDoc/RZZS/CE-00010740-RZZS/A05/IS580 Series 2T T5T6 11-18.5kW CE Certificate DoC.pdf"
+      },
+      {
+        "code": "IS580-2T",
+        "url": "https://www.inovance.com/filevault-ext/ProdCertifDoc/RZZS/CE-00010744-RZZS/A04/IS580 Series 2T T4 7.5kW CE Certificate DoC.pdf"
+      }
+    ]
+  },
+  {
+    "id": "108",
+    "code": "MD050N",
+    "title": "MD050N系列主动式前端（AFE）单元",
+    "group": "变频器",
+    "device": "inverter",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=108",
+    "models": []
+  },
+  {
+    "id": "81",
+    "code": "MD100P",
+    "title": "MD100P系列一体机",
+    "group": "变频器",
+    "device": "inverter",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=81",
+    "models": []
+  },
+  {
+    "id": "71",
+    "code": "MD200",
+    "title": "MD200系列灵巧型矢量变频器",
+    "group": "变频器",
+    "device": "inverter",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=71",
+    "models": []
+  },
+  {
+    "id": "79",
+    "code": "MD480",
+    "title": "MD480系列工程型单传变频器",
+    "group": "变频器",
+    "device": "inverter",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=79",
+    "models": []
+  },
+  {
+    "id": "76",
+    "code": "MD500-PLUS",
+    "title": "MD500-PLUS系列高性能矢量型变频器",
+    "group": "变频器",
+    "device": "inverter",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=76",
+    "models": []
+  },
+  {
+    "id": "78",
+    "code": "MD500E",
+    "title": "MD500E高性能矢量型变频器",
+    "group": "变频器",
+    "device": "inverter",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=78",
+    "models": []
+  },
+  {
+    "id": "444",
+    "code": "MD510",
+    "title": "MD510系列高速电机专用驱动器",
+    "group": "变频器",
+    "device": "inverter",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=444",
+    "models": []
+  },
+  {
+    "id": "1027",
+    "code": "MD520-IP55",
+    "title": "MD520-IP55系列高防护变频器",
+    "group": "变频器",
+    "device": "inverter",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=1027",
+    "models": []
+  },
+  {
+    "id": "927",
+    "code": "MD520HS",
+    "title": "MD520HS系列混合碳化硅高速变频器",
+    "group": "变频器",
+    "device": "inverter",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=927",
+    "models": []
+  },
+  {
+    "id": "321",
+    "code": "MD580",
+    "title": "MD580高性能工程型变频器",
+    "group": "变频器",
+    "device": "inverter",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=321",
+    "models": []
+  },
+  {
+    "id": "767",
+    "code": "MD580S",
+    "title": "MD580S高性能工程型变频器",
+    "group": "变频器",
+    "device": "inverter",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=767",
+    "models": []
+  },
+  {
+    "id": "456",
+    "code": "MD600",
+    "title": "MD600紧凑型变频器",
+    "group": "变频器",
+    "device": "inverter",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=456",
+    "models": []
+  },
+  {
+    "id": "940",
+    "code": "MD610",
+    "title": "MD610系列标准型变频器",
+    "group": "变频器",
+    "device": "inverter",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=940",
+    "models": []
+  },
+  {
+    "id": "644",
+    "code": "MD630",
+    "title": "MD630系列全球通用型变频器",
+    "group": "变频器",
+    "device": "inverter",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=644",
+    "models": []
+  },
+  {
+    "id": "82",
+    "code": "MD800",
+    "title": "MD800标准型多机传动变频器",
+    "group": "变频器",
+    "device": "inverter",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=82",
+    "models": []
+  },
+  {
+    "id": "83",
+    "code": "MD810",
+    "title": "MD810高性能多机传动变频器",
+    "group": "变频器",
+    "device": "inverter",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=83",
+    "models": []
+  },
+  {
+    "id": "109",
+    "code": "MD880",
+    "title": "MD880风冷型多机传动变频器",
+    "group": "变频器",
+    "device": "inverter",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=109",
+    "models": []
+  },
+  {
+    "id": "111",
+    "code": "MD880-01S",
+    "title": "MD880-01S风冷型单机传动变频器",
+    "group": "变频器",
+    "device": "inverter",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=111",
+    "models": []
+  },
+  {
+    "id": "115",
+    "code": "MD880-DCP",
+    "title": "MD880-DCP系列电池模拟器专用变频器",
+    "group": "变频器",
+    "device": "inverter",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=115",
+    "models": []
+  },
+  {
+    "id": "408",
+    "code": "MD880LC",
+    "title": "MD880LC水冷型多机传动变频器",
+    "group": "变频器",
+    "device": "inverter",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=408",
+    "models": []
+  },
+  {
+    "id": "112",
+    "code": "MD880LC-01S",
+    "title": "MD880LC-01S水冷型单机传动变频器",
+    "group": "变频器",
+    "device": "inverter",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=112",
+    "models": []
+  },
+  {
+    "id": "424",
+    "code": "MVSY",
+    "title": "MVSY系列液压站一体机",
+    "group": "变频器",
+    "device": "inverter",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=424",
+    "models": []
+  },
+  {
+    "id": "88",
+    "code": "PD800",
+    "title": "PD800系列风电专用变桨驱动器",
+    "group": "变频器",
+    "device": "inverter",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=88",
+    "models": []
+  },
+  {
+    "id": "89",
+    "code": "PD802",
+    "title": "PD802系列风电专用变桨驱动器",
+    "group": "变频器",
+    "device": "inverter",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=89",
+    "models": []
+  },
+  {
+    "id": "326",
+    "code": "PD802 Plus",
+    "title": "PD802 Plus风电大功率变桨驱动器",
+    "group": "变频器",
+    "device": "inverter",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=326",
+    "models": []
+  },
+  {
+    "id": "460",
+    "code": "扩展组件",
+    "title": "MD880系列多传产品扩展组件",
+    "group": "变频器",
+    "device": "inverter",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=460",
+    "models": []
+  },
+  {
+    "id": "459",
+    "code": "扩展组件",
+    "title": "MD880系列单传产品扩展组件",
+    "group": "变频器",
+    "device": "inverter",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=459",
+    "models": []
+  },
+  {
+    "id": "327",
+    "code": "AC700",
+    "title": "AC700系列书本式智能机械控制器",
+    "group": "可编程逻辑控制器",
+    "device": "plc",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=327",
+    "models": []
+  },
+  {
+    "id": "50",
+    "code": "AC800",
+    "title": "AC800系列书本式高性能智能机械控制器",
+    "group": "可编程逻辑控制器",
+    "device": "plc",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=50",
+    "models": []
+  },
+  {
+    "id": "454",
+    "code": "AM300",
+    "title": "AM300系列纯网络型中型PLC",
+    "group": "可编程逻辑控制器",
+    "device": "plc",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=454",
+    "models": []
+  },
+  {
+    "id": "455",
+    "code": "AM500",
+    "title": "AM500系列标准型中型PLC",
+    "group": "可编程逻辑控制器",
+    "device": "plc",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=455",
+    "models": []
+  },
+  {
+    "id": "559",
+    "code": "AM760",
+    "title": "AM760系列高性能中型PLC",
+    "group": "可编程逻辑控制器",
+    "device": "plc",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=559",
+    "models": []
+  },
+  {
+    "id": "913",
+    "code": "APC520",
+    "title": "APC520系列先进工艺控制器",
+    "group": "可编程逻辑控制器",
+    "device": "plc",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=913",
+    "models": []
+  },
+  {
+    "id": "914",
+    "code": "APC760C",
+    "title": "APC760C系列先进工艺控制器",
+    "group": "可编程逻辑控制器",
+    "device": "plc",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=914",
+    "models": []
+  },
+  {
+    "id": "1021",
+    "code": "ERES（iFA View）合规响应声明",
+    "title": "ERES（iFA View）合规响应声明",
+    "group": "可编程逻辑控制器",
+    "device": "plc",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=1021",
+    "models": []
+  },
+  {
+    "id": "797",
+    "code": "EVO1000EF",
+    "title": "EVO1000EF系列功能安全PLC",
+    "group": "可编程逻辑控制器",
+    "device": "plc",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=797",
+    "models": []
+  },
+  {
+    "id": "943",
+    "code": "EVO400",
+    "title": "EVO400系列标准中型PLC",
+    "group": "可编程逻辑控制器",
+    "device": "plc",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=943",
+    "models": []
+  },
+  {
+    "id": "615",
+    "code": "EVO500",
+    "title": "EVO500系列—EVO52X高性能小体积中型PLC",
+    "group": "可编程逻辑控制器",
+    "device": "plc",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=615",
+    "models": []
+  },
+  {
+    "id": "970",
+    "code": "EVO500",
+    "title": "EVO500系列—EVO51X纯网络型小体积中型PLC",
+    "group": "可编程逻辑控制器",
+    "device": "plc",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=970",
+    "models": []
+  },
+  {
+    "id": "762",
+    "code": "EVO700",
+    "title": "EVO700系列—EVO760旗舰型中型PLC",
+    "group": "可编程逻辑控制器",
+    "device": "plc",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=762",
+    "models": []
+  },
+  {
+    "id": "765",
+    "code": "EVO800",
+    "title": "EVO800系列大型冗余PLC控制系统",
+    "group": "可编程逻辑控制器",
+    "device": "plc",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=765",
+    "models": []
+  },
+  {
+    "id": "740",
+    "code": "Easy",
+    "title": "Easy系列卧式形态小型PLC",
+    "group": "可编程逻辑控制器",
+    "device": "plc",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=740",
+    "models": []
+  },
+  {
+    "id": "350",
+    "code": "Easy",
+    "title": "Easy系列全场景紧凑型小型PLC",
+    "group": "可编程逻辑控制器",
+    "device": "plc",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=350",
+    "models": []
+  },
+  {
+    "id": "59",
+    "code": "H1U/S",
+    "title": "H1U/S系列简易型小型PLC",
+    "group": "可编程逻辑控制器",
+    "device": "plc",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=59",
+    "models": []
+  },
+  {
+    "id": "739",
+    "code": "iFA EX仿真软件",
+    "title": "iFA EX",
+    "group": "可编程逻辑控制器",
+    "device": "plc",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=739",
+    "models": []
+  },
+  {
+    "id": "652",
+    "code": "iFA Evolution（驭沃）",
+    "title": "iFA Evolution（驭沃）",
+    "group": "可编程逻辑控制器",
+    "device": "plc",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=652",
+    "models": []
+  },
+  {
+    "id": "645",
+    "code": "HD80",
+    "title": "HD80系列移相斩波电源",
+    "group": "工业电源",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=645",
+    "models": []
+  },
+  {
+    "id": "651",
+    "code": "PB1200",
+    "title": "PB1200系列直流脉冲偏压等离子电源",
+    "group": "工业电源",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=651",
+    "models": []
+  },
+  {
+    "id": "647",
+    "code": "PS1200",
+    "title": "PS1200系列中频正弦波等离子电源",
+    "group": "工业电源",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=647",
+    "models": []
+  },
+  {
+    "id": "650",
+    "code": "PU1200",
+    "title": "PU1200系列中频、直流、直流脉冲三合一电源",
+    "group": "工业电源",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=650",
+    "models": []
+  },
+  {
+    "id": "648",
+    "code": "PU600",
+    "title": "PU600系列双路输出光伏行业专用电源",
+    "group": "工业电源",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=648",
+    "models": []
+  },
+  {
+    "id": "649",
+    "code": "PU800",
+    "title": "PU800系列双路输出光伏行业专用电源",
+    "group": "工业电源",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=649",
+    "models": []
+  },
+  {
+    "id": "362",
+    "code": "PW",
+    "title": "PW系列隔离直流电源",
+    "group": "工业电源",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=362",
+    "models": []
+  },
+  {
+    "id": "363",
+    "code": "PW-C",
+    "title": "PW-C系列隔离直流电源",
+    "group": "工业电源",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=363",
+    "models": []
+  },
+  {
+    "id": "501",
+    "code": "10GigE",
+    "title": "10GigE系列面阵相机",
+    "group": "工业视觉",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=501",
+    "models": []
+  },
+  {
+    "id": "507",
+    "code": "CameraLink",
+    "title": "CameraLink系列线阵相机",
+    "group": "工业视觉",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=507",
+    "models": []
+  },
+  {
+    "id": "738",
+    "code": "CameraLink",
+    "title": "CameraLink系列图像采集卡",
+    "group": "工业视觉",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=738",
+    "models": []
+  },
+  {
+    "id": "503",
+    "code": "CameraLink",
+    "title": "CameraLink系列面阵相机",
+    "group": "工业视觉",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=503",
+    "models": []
+  },
+  {
+    "id": "508",
+    "code": "CoaXPress",
+    "title": "CoaXPress系列线阵相机",
+    "group": "工业视觉",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=508",
+    "models": []
+  },
+  {
+    "id": "910",
+    "code": "CoaXPress",
+    "title": "CoaXPress系列图像采集卡",
+    "group": "工业视觉",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=910",
+    "models": []
+  },
+  {
+    "id": "504",
+    "code": "CoaXPress",
+    "title": "CoaXPress系列面阵相机",
+    "group": "工业视觉",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=504",
+    "models": []
+  },
+  {
+    "id": "499",
+    "code": "GigE",
+    "title": "GigE系列线阵相机",
+    "group": "工业视觉",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=499",
+    "models": []
+  },
+  {
+    "id": "500",
+    "code": "GigE系列面阵相机",
+    "title": "GigE系列面阵相机",
+    "group": "工业视觉",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=500",
+    "models": []
+  },
+  {
+    "id": "798",
+    "code": "INOMV",
+    "title": "工业相机客户端",
+    "group": "工业视觉",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=798",
+    "models": []
+  },
+  {
+    "id": "737",
+    "code": "S2.0",
+    "title": "S2.0系列图像采集卡",
+    "group": "工业视觉",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=737",
+    "models": []
+  },
+  {
+    "id": "997",
+    "code": "S2.0",
+    "title": "S2.0系列大面阵相机",
+    "group": "工业视觉",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=997",
+    "models": []
+  },
+  {
+    "id": "912",
+    "code": "S2.0",
+    "title": "S2.0系列视觉控制器",
+    "group": "工业视觉",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=912",
+    "models": []
+  },
+  {
+    "id": "760",
+    "code": "S2.0系列微型面阵相机",
+    "title": "S2.0系列微型面阵相机",
+    "group": "工业视觉",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=760",
+    "models": []
+  },
+  {
+    "id": "761",
+    "code": "S2.0系列面阵相机",
+    "title": "S2.0系列面阵相机",
+    "group": "工业视觉",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=761",
+    "models": []
+  },
+  {
+    "id": "502",
+    "code": "USB3.0",
+    "title": "USB3.0系列面阵相机",
+    "group": "工业视觉",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=502",
+    "models": []
+  },
+  {
+    "id": "966",
+    "code": "VA30",
+    "title": "VA30系列",
+    "group": "工业视觉",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=966",
+    "models": []
+  },
+  {
+    "id": "953",
+    "code": "VA32H系列智能AI读码器",
+    "title": "VA32H系列智能AI读码器",
+    "group": "工业视觉",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=953",
+    "models": []
+  },
+  {
+    "id": "954",
+    "code": "VA32系列智能AI读码器",
+    "title": "VA32系列智能AI读码器",
+    "group": "工业视觉",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=954",
+    "models": []
+  },
+  {
+    "id": "955",
+    "code": "VA52系列智能AI读码器",
+    "title": "VA52系列智能AI读码器",
+    "group": "工业视觉",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=955",
+    "models": []
+  },
+  {
+    "id": "495",
+    "code": "VA71",
+    "title": "VA71系列",
+    "group": "工业视觉",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=495",
+    "models": []
+  },
+  {
+    "id": "956",
+    "code": "VA72系列智能AI读码器",
+    "title": "VA72系列智能AI读码器",
+    "group": "工业视觉",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=956",
+    "models": []
+  },
+  {
+    "id": "586",
+    "code": "VC22",
+    "title": "VC22系列板级相机",
+    "group": "工业视觉",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=586",
+    "models": []
+  },
+  {
+    "id": "1002",
+    "code": "VC31系列AI双目3D相机",
+    "title": "VC31系列AI双目3D相机",
+    "group": "工业视觉",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=1002",
+    "models": []
+  },
+  {
+    "id": "497",
+    "code": "凤麟",
+    "title": "凤麟AI云平台",
+    "group": "工业视觉",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=497",
+    "models": []
+  },
+  {
+    "id": "496",
+    "code": "睛麟",
+    "title": "睛麟平台",
+    "group": "工业视觉",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=496",
+    "models": []
+  },
+  {
+    "id": "969",
+    "code": "视觉历史软件",
+    "title": "视觉历史软件",
+    "group": "工业视觉",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=969",
+    "models": []
+  },
+  {
+    "id": "561",
+    "code": "CBA",
+    "title": "CBA系列双轴气缸",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=561",
+    "models": []
+  },
+  {
+    "id": "481",
+    "code": "CBC",
+    "title": "CBC系列双轴气缸",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=481",
+    "models": []
+  },
+  {
+    "id": "562",
+    "code": "CDA",
+    "title": "CDA系列自由安装型气缸",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=562",
+    "models": []
+  },
+  {
+    "id": "598",
+    "code": "CDB",
+    "title": "CDB系列自由安装型气缸",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=598",
+    "models": []
+  },
+  {
+    "id": "578",
+    "code": "CDE",
+    "title": "CDE系列自由安装型气缸",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=578",
+    "models": []
+  },
+  {
+    "id": "482",
+    "code": "CE",
+    "title": "CE系列三轴气缸",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=482",
+    "models": []
+  },
+  {
+    "id": "616",
+    "code": "CEG",
+    "title": "CEG系列小型三轴气缸",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=616",
+    "models": []
+  },
+  {
+    "id": "480",
+    "code": "CFA",
+    "title": "CFA系列薄型气缸",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=480",
+    "models": []
+  },
+  {
+    "id": "548",
+    "code": "CFB",
+    "title": "CFB系列薄型气缸",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=548",
+    "models": []
+  },
+  {
+    "id": "576",
+    "code": "CFC",
+    "title": "CFC系列带导杆薄型气缸",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=576",
+    "models": []
+  },
+  {
+    "id": "577",
+    "code": "CFE",
+    "title": "CFE系列薄型气缸",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=577",
+    "models": []
+  },
+  {
+    "id": "483",
+    "code": "CGA",
+    "title": "CGA系列平行开闭气爪",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=483",
+    "models": []
+  },
+  {
+    "id": "546",
+    "code": "CGB",
+    "title": "CGB系列宽型气爪",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=546",
+    "models": []
+  },
+  {
+    "id": "567",
+    "code": "CGC",
+    "title": "CGC系列滑轨型平行开闭气爪",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=567",
+    "models": []
+  },
+  {
+    "id": "568",
+    "code": "CGD",
+    "title": "CGD系列圆型气爪",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=568",
+    "models": []
+  },
+  {
+    "id": "599",
+    "code": "CGK",
+    "title": "CGK系列平行开闭气爪",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=599",
+    "models": []
+  },
+  {
+    "id": "601",
+    "code": "CGR",
+    "title": "CGR系列180°开闭气爪",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=601",
+    "models": []
+  },
+  {
+    "id": "600",
+    "code": "CGS",
+    "title": "CGS系列薄型气爪",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=600",
+    "models": []
+  },
+  {
+    "id": "602",
+    "code": "CGY",
+    "title": "CGY系列Y型开闭气爪",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=602",
+    "models": []
+  },
+  {
+    "id": "631",
+    "code": "CJ",
+    "title": "CJ系列气缸杆端接头",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=631",
+    "models": []
+  },
+  {
+    "id": "479",
+    "code": "CMA",
+    "title": "CMA系列标准圆形气缸",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=479",
+    "models": []
+  },
+  {
+    "id": "547",
+    "code": "CMB",
+    "title": "CMB系列圆形气缸",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=547",
+    "models": []
+  },
+  {
+    "id": "579",
+    "code": "CMC",
+    "title": "CMC系列圆形气缸",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=579",
+    "models": []
+  },
+  {
+    "id": "867",
+    "code": "CMF",
+    "title": "CMF系列圆形气缸",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=867",
+    "models": []
+  },
+  {
+    "id": "569",
+    "code": "CQA",
+    "title": "CQA系列零回转夹紧气缸",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=569",
+    "models": []
+  },
+  {
+    "id": "570",
+    "code": "CQB",
+    "title": "CQB系列夹紧气缸",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=570",
+    "models": []
+  },
+  {
+    "id": "603",
+    "code": "CR",
+    "title": "CR系列摆动气缸",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=603",
+    "models": []
+  },
+  {
+    "id": "544",
+    "code": "CSA",
+    "title": "CSA系列标准方形气缸",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=544",
+    "models": []
+  },
+  {
+    "id": "545",
+    "code": "CSC",
+    "title": "CSC系列拉杆气缸",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=545",
+    "models": []
+  },
+  {
+    "id": "556",
+    "code": "CWA",
+    "title": "CWA系列磁耦合无杆气缸",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=556",
+    "models": []
+  },
+  {
+    "id": "573",
+    "code": "CWB",
+    "title": "CWB 系列磁耦合无杆气缸(导杆型)",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=573",
+    "models": []
+  },
+  {
+    "id": "574",
+    "code": "CWBL",
+    "title": "CWBL系列磁耦合无杆气缸(精密导杆型)",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=574",
+    "models": []
+  },
+  {
+    "id": "941",
+    "code": "IPCF100",
+    "title": "IPCF100系列电动球阀",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=941",
+    "models": []
+  },
+  {
+    "id": "642",
+    "code": "IPD-A",
+    "title": "IPD-A系列磁性开关",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=642",
+    "models": []
+  },
+  {
+    "id": "1010",
+    "code": "IPDCA",
+    "title": "IPDCA系列强力夹紧气缸",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=1010",
+    "models": []
+  },
+  {
+    "id": "563",
+    "code": "IPDGH",
+    "title": "IPDGH系列侧轨型滑台气缸",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=563",
+    "models": []
+  },
+  {
+    "id": "512",
+    "code": "IPDGQ",
+    "title": "IPDGQ系列滑台气缸",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=512",
+    "models": []
+  },
+  {
+    "id": "572",
+    "code": "IPDGS",
+    "title": "IPDGS系列滑台气缸",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=572",
+    "models": []
+  },
+  {
+    "id": "977",
+    "code": "IPDTH",
+    "title": "IPDTH系列止动气缸",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=977",
+    "models": []
+  },
+  {
+    "id": "768",
+    "code": "IPES200",
+    "title": "IPES200系列高精度直动式电气比例阀",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=768",
+    "models": []
+  },
+  {
+    "id": "554",
+    "code": "IPG-3C",
+    "title": "IPG-3C系列气控式气密性检测阀组",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=554",
+    "models": []
+  },
+  {
+    "id": "555",
+    "code": "IPG-J",
+    "title": "IPG-J系列激光切割机调压阀组",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=555",
+    "models": []
+  },
+  {
+    "id": "820",
+    "code": "IPN",
+    "title": "IPN系列管接头",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=820",
+    "models": []
+  },
+  {
+    "id": "871",
+    "code": "IPN",
+    "title": "IPN系列半不锈钢接头",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=871",
+    "models": []
+  },
+  {
+    "id": "872",
+    "code": "IPN",
+    "title": "IPN系列全不锈钢接头",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=872",
+    "models": []
+  },
+  {
+    "id": "873",
+    "code": "IPN",
+    "title": "IPN系列气管",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=873",
+    "models": []
+  },
+  {
+    "id": "874",
+    "code": "IPQ",
+    "title": "IPQ系列气源附件",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=874",
+    "models": []
+  },
+  {
+    "id": "813",
+    "code": "IPQ100",
+    "title": "IPQ100系列气源组合",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=813",
+    "models": []
+  },
+  {
+    "id": "815",
+    "code": "IPQF",
+    "title": "IPQF系列过滤器",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=815",
+    "models": []
+  },
+  {
+    "id": "817",
+    "code": "IPQFD",
+    "title": "IPQFD系列微雾分离器",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=817",
+    "models": []
+  },
+  {
+    "id": "816",
+    "code": "IPQFM",
+    "title": "IPQFM系列油雾分离器",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=816",
+    "models": []
+  },
+  {
+    "id": "819",
+    "code": "IPQL",
+    "title": "IPQL系列油雾器",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=819",
+    "models": []
+  },
+  {
+    "id": "823",
+    "code": "IPQP",
+    "title": "IPQP系列精密调压阀",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=823",
+    "models": []
+  },
+  {
+    "id": "866",
+    "code": "IPQR",
+    "title": "IPQR系列减压阀",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=866",
+    "models": []
+  },
+  {
+    "id": "821",
+    "code": "IPQRV",
+    "title": "IPQRV系列真空调压阀",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=821",
+    "models": []
+  },
+  {
+    "id": "824",
+    "code": "IPQS",
+    "title": "IPQS系列残压释放阀",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=824",
+    "models": []
+  },
+  {
+    "id": "822",
+    "code": "IPQV",
+    "title": "IPQV系列缓启动阀",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=822",
+    "models": []
+  },
+  {
+    "id": "814",
+    "code": "IPQW",
+    "title": "IPQW系列过滤减压阀",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=814",
+    "models": []
+  },
+  {
+    "id": "611",
+    "code": "IPSF100",
+    "title": "IPSF100系列数字式气体流量传感器",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=611",
+    "models": []
+  },
+  {
+    "id": "612",
+    "code": "IPSF110",
+    "title": "IPSF110系列数字式液体流量传感器",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=612",
+    "models": []
+  },
+  {
+    "id": "1011",
+    "code": "IPSP220",
+    "title": "IPSP220系列电子压力表",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=1011",
+    "models": []
+  },
+  {
+    "id": "1012",
+    "code": "IPSP230",
+    "title": "IPSP230系列耐腐蚀压力表",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=1012",
+    "models": []
+  },
+  {
+    "id": "1013",
+    "code": "IPSP231",
+    "title": "IPSP231系列高防护一体式压力表",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=1013",
+    "models": []
+  },
+  {
+    "id": "537",
+    "code": "IPT210",
+    "title": "IPT210系列总线阀岛",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=537",
+    "models": []
+  },
+  {
+    "id": "978",
+    "code": "IPT230",
+    "title": "IPT230系列总线阀岛",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=978",
+    "models": []
+  },
+  {
+    "id": "746",
+    "code": "IPT300",
+    "title": "IPT300系列分布式阀岛",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=746",
+    "models": []
+  },
+  {
+    "id": "716",
+    "code": "IPU300",
+    "title": "IPU300系列真空发生器组件",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=716",
+    "models": []
+  },
+  {
+    "id": "717",
+    "code": "IPU310",
+    "title": "IPU310系列真空泵组件",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=717",
+    "models": []
+  },
+  {
+    "id": "463",
+    "code": "IPV200",
+    "title": "IPV200系列先导五通电磁阀",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=463",
+    "models": []
+  },
+  {
+    "id": "551",
+    "code": "IPVD200",
+    "title": "IPVD200系列喷气织机高频阀",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=551",
+    "models": []
+  },
+  {
+    "id": "870",
+    "code": "IPVG200",
+    "title": "IPVG200系列低功耗电磁阀组",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=870",
+    "models": []
+  },
+  {
+    "id": "998",
+    "code": "IPVG210",
+    "title": "IPVG210系列先导阀多针阀组",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=998",
+    "models": []
+  },
+  {
+    "id": "478",
+    "code": "IPVHA",
+    "title": "IPVHA系列手滑阀",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=478",
+    "models": []
+  },
+  {
+    "id": "613",
+    "code": "IPVP100",
+    "title": "IPVP100系列高可靠先导式电气比例阀",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=613",
+    "models": []
+  },
+  {
+    "id": "538",
+    "code": "IPVP110L",
+    "title": "IPVP110L系列负压化成比例阀",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=538",
+    "models": []
+  },
+  {
+    "id": "552",
+    "code": "IPVQ100",
+    "title": "IPVQ100系列耐腐蚀气控两通阀",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=552",
+    "models": []
+  },
+  {
+    "id": "564",
+    "code": "JVC",
+    "title": "JVC系列五通电磁阀",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=564",
+    "models": []
+  },
+  {
+    "id": "610",
+    "code": "VB",
+    "title": "VB系列三通电磁阀",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=610",
+    "models": []
+  },
+  {
+    "id": "580",
+    "code": "VN",
+    "title": "VN系列三通直动阀",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=580",
+    "models": []
+  },
+  {
+    "id": "581",
+    "code": "VT",
+    "title": "VT系列多针阀岛",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=581",
+    "models": []
+  },
+  {
+    "id": "630",
+    "code": "YA",
+    "title": "YA系列油压缓冲器",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=630",
+    "models": []
+  },
+  {
+    "id": "604",
+    "code": "ZB",
+    "title": "ZB系列多级真空发生器",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=604",
+    "models": []
+  },
+  {
+    "id": "605",
+    "code": "ZC",
+    "title": "ZC系列真空发生器",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=605",
+    "models": []
+  },
+  {
+    "id": "619",
+    "code": "ZCV",
+    "title": "ZCV系列真空逻辑阀",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=619",
+    "models": []
+  },
+  {
+    "id": "606",
+    "code": "ZD",
+    "title": "ZD系列真空发生器",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=606",
+    "models": []
+  },
+  {
+    "id": "617",
+    "code": "ZE",
+    "title": "ZE系列真空发生器",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=617",
+    "models": []
+  },
+  {
+    "id": "607",
+    "code": "ZF",
+    "title": "ZF系列大流量真空发生器",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=607",
+    "models": []
+  },
+  {
+    "id": "485",
+    "code": "ZK",
+    "title": "ZK系列真空吸盘",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=485",
+    "models": []
+  },
+  {
+    "id": "608",
+    "code": "ZK2P",
+    "title": "ZK2P系列真空吸盘",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=608",
+    "models": []
+  },
+  {
+    "id": "609",
+    "code": "ZK2W",
+    "title": "ZK2W系列椭圆形真空吸盘",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=609",
+    "models": []
+  },
+  {
+    "id": "618",
+    "code": "ZPC",
+    "title": "ZPC系列真空过滤器",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=618",
+    "models": []
+  },
+  {
+    "id": "453",
+    "code": "气动产品3D选型软件",
+    "title": "气动产品3D选型软件",
+    "group": "气动",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=453",
+    "models": []
+  },
+  {
+    "id": "405",
+    "code": "ESMG",
+    "title": "ESMG",
+    "group": "电机",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=405",
+    "models": []
+  },
+  {
+    "id": "410",
+    "code": "ESMG",
+    "title": "ESMG",
+    "group": "电机",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=410",
+    "models": []
+  },
+  {
+    "id": "404",
+    "code": "ESMH系列电机",
+    "title": "ESMH",
+    "group": "电机",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=404",
+    "models": []
+  },
+  {
+    "id": "406",
+    "code": "ESMQ",
+    "title": "ESMQ",
+    "group": "电机",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=406",
+    "models": []
+  },
+  {
+    "id": "431",
+    "code": "ESMQ",
+    "title": "ESMQ",
+    "group": "电机",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=431",
+    "models": []
+  },
+  {
+    "id": "164",
+    "code": "ISMG",
+    "title": "ISMG系列大功率伺服电机",
+    "group": "电机",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=164",
+    "models": []
+  },
+  {
+    "id": "412",
+    "code": "ISMQ2",
+    "title": "ISMQ",
+    "group": "电机",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=412",
+    "models": []
+  },
+  {
+    "id": "373",
+    "code": "KC2000",
+    "title": "KC2000系列",
+    "group": "电机",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=373",
+    "models": []
+  },
+  {
+    "id": "892",
+    "code": "MAD",
+    "title": "MAD系列380V/10kV永磁同步变频调速一体机（直驱型）",
+    "group": "电机",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=892",
+    "models": []
+  },
+  {
+    "id": "944",
+    "code": "MCF",
+    "title": "MCF系列精密行星减速机",
+    "group": "电机",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=944",
+    "models": []
+  },
+  {
+    "id": "375",
+    "code": "MCS1",
+    "title": "MCS1系列",
+    "group": "电机",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=375",
+    "models": []
+  },
+  {
+    "id": "395",
+    "code": "MD100P",
+    "title": "MD100P系列",
+    "group": "电机",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=395",
+    "models": []
+  },
+  {
+    "id": "409",
+    "code": "MEG",
+    "title": "MEG",
+    "group": "电机",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=409",
+    "models": []
+  },
+  {
+    "id": "901",
+    "code": "MLDD",
+    "title": "MLDD系列380V~10kV 低速直驱电机（卧式）",
+    "group": "电机",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=901",
+    "models": []
+  },
+  {
+    "id": "902",
+    "code": "MM/MLDD",
+    "title": "MM/MLDD系列380V~10kV 中低速直驱电机（立式）",
+    "group": "电机",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=902",
+    "models": []
+  },
+  {
+    "id": "382",
+    "code": "MP",
+    "title": "MP系列",
+    "group": "电机",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=382",
+    "models": []
+  },
+  {
+    "id": "594",
+    "code": "MS1",
+    "title": "MS1系列低压伺服电机",
+    "group": "电机",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=594",
+    "models": []
+  },
+  {
+    "id": "758",
+    "code": "MS1-EX d",
+    "title": "MS1-EX d系列隔爆型免电池防爆伺服系统",
+    "group": "电机",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=758",
+    "models": []
+  },
+  {
+    "id": "415",
+    "code": "MS1-R",
+    "title": "MS1-R系列",
+    "group": "电机",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=415",
+    "models": []
+  },
+  {
+    "id": "908",
+    "code": "MS1-R",
+    "title": "真绝对值伺服系统",
+    "group": "电机",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=908",
+    "models": []
+  },
+  {
+    "id": "407",
+    "code": "MS1-R",
+    "title": "MS1-R系列增安型防爆电机",
+    "group": "电机",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=407",
+    "models": []
+  },
+  {
+    "id": "593",
+    "code": "MSA",
+    "title": "MSA系列伺服电机",
+    "group": "电机",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=593",
+    "models": []
+  },
+  {
+    "id": "450",
+    "code": "MV21",
+    "title": "MV21系列",
+    "group": "电机",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=450",
+    "models": []
+  },
+  {
+    "id": "980",
+    "code": "MV22",
+    "title": "MV22系列",
+    "group": "电机",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=980",
+    "models": []
+  },
+  {
+    "id": "928",
+    "code": "MV30",
+    "title": "MV30系列",
+    "group": "电机",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=928",
+    "models": []
+  },
+  {
+    "id": "379",
+    "code": "MV31",
+    "title": "MV31系列",
+    "group": "电机",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=379",
+    "models": []
+  },
+  {
+    "id": "854",
+    "code": "MV32",
+    "title": "MV32系列",
+    "group": "电机",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=854",
+    "models": []
+  },
+  {
+    "id": "560",
+    "code": "MV33",
+    "title": "MV33系列",
+    "group": "电机",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=560",
+    "models": []
+  },
+  {
+    "id": "413",
+    "code": "MVA",
+    "title": "MVA",
+    "group": "电机",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=413",
+    "models": []
+  },
+  {
+    "id": "402",
+    "code": "MVP",
+    "title": "P系列",
+    "group": "电机",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=402",
+    "models": []
+  },
+  {
+    "id": "1020",
+    "code": "MVSE",
+    "title": "MVSE系列EC风机专用电驱一体机",
+    "group": "电机",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=1020",
+    "models": []
+  },
+  {
+    "id": "396",
+    "code": "MVSY1",
+    "title": "MVSY1系列",
+    "group": "电机",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=396",
+    "models": []
+  },
+  {
+    "id": "399",
+    "code": "MX3",
+    "title": "MX3",
+    "group": "电机",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=399",
+    "models": []
+  },
+  {
+    "id": "906",
+    "code": "STYB",
+    "title": "STYB系列660V/1140V 永磁同步电动滚筒",
+    "group": "电机",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=906",
+    "models": []
+  },
+  {
+    "id": "905",
+    "code": "STYG",
+    "title": "STYG系列380V/690V 永磁同步电动滚筒",
+    "group": "电机",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=905",
+    "models": []
+  },
+  {
+    "id": "907",
+    "code": "STYJVFT",
+    "title": "STYJVFT系列660V/1140V 永磁一体式电动滚筒",
+    "group": "电机",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=907",
+    "models": []
+  },
+  {
+    "id": "903",
+    "code": "TBVF",
+    "title": "TBVF系列380V~10kV 永磁同步电机",
+    "group": "电机",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=903",
+    "models": []
+  },
+  {
+    "id": "904",
+    "code": "TIIIBVF",
+    "title": "TIIIBVF系列380V~10kV 永磁同步电机（粉尘防爆型）",
+    "group": "电机",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=904",
+    "models": []
+  },
+  {
+    "id": "897",
+    "code": "TYJVFT",
+    "title": "TYJVFT系列6kV/10kV高压永磁同步变频调速一体机（直驱型）",
+    "group": "电机",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=897",
+    "models": []
+  },
+  {
+    "id": "895",
+    "code": "TYJVFT",
+    "title": "TYJVFT系列3300V高压永磁同步变频调速一体机（直驱型）",
+    "group": "电机",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=895",
+    "models": []
+  },
+  {
+    "id": "896",
+    "code": "TYJVFT",
+    "title": "TYJVFT系列3300V高压永磁同步变频调速一体机（常速型）",
+    "group": "电机",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=896",
+    "models": []
+  },
+  {
+    "id": "893",
+    "code": "TYJVFT",
+    "title": "TYJVFT系列1140V永磁同步变频调速一体机（直驱型）",
+    "group": "电机",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=893",
+    "models": []
+  },
+  {
+    "id": "894",
+    "code": "TYJVFT",
+    "title": "TYJVFT系列1140V永磁同步变频调速一体机（常速型）",
+    "group": "电机",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=894",
+    "models": []
+  },
+  {
+    "id": "899",
+    "code": "YJVFT",
+    "title": "YJVFT系列3300V高压变频调速一体机（常速型）",
+    "group": "电机",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=899",
+    "models": []
+  },
+  {
+    "id": "419",
+    "code": "伺服驱动器",
+    "title": "伺服驱动器",
+    "group": "电机",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=419",
+    "models": []
+  },
+  {
+    "id": "384",
+    "code": "定制化平台",
+    "title": "PF系列",
+    "group": "电机",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=384",
+    "models": []
+  },
+  {
+    "id": "430",
+    "code": "步进驱动器",
+    "title": "步进驱动器",
+    "group": "电机",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=430",
+    "models": []
+  },
+  {
+    "id": "689",
+    "code": "GS",
+    "title": "GS-内嵌式丝杠电缸",
+    "group": "精密机械",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=689",
+    "models": []
+  },
+  {
+    "id": "687",
+    "code": "GY",
+    "title": "GY-轨道内嵌电推缸",
+    "group": "精密机械",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=687",
+    "models": []
+  },
+  {
+    "id": "690",
+    "code": "KS",
+    "title": "KS-钢基座丝杠电缸",
+    "group": "精密机械",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=690",
+    "models": []
+  },
+  {
+    "id": "691",
+    "code": "LB",
+    "title": "LB-标准皮带电缸",
+    "group": "精密机械",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=691",
+    "models": []
+  },
+  {
+    "id": "694",
+    "code": "LBC",
+    "title": "LBC-无尘皮带电缸",
+    "group": "精密机械",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=694",
+    "models": []
+  },
+  {
+    "id": "692",
+    "code": "LEB",
+    "title": "LEB-欧规皮带电缸",
+    "group": "精密机械",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=692",
+    "models": []
+  },
+  {
+    "id": "688",
+    "code": "LS",
+    "title": "LS-标准丝杠电缸",
+    "group": "精密机械",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=688",
+    "models": []
+  },
+  {
+    "id": "693",
+    "code": "LSC",
+    "title": "LSC-无尘丝杠电缸",
+    "group": "精密机械",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=693",
+    "models": []
+  },
+  {
+    "id": "686",
+    "code": "LY",
+    "title": "LY-丝杆电推缸",
+    "group": "精密机械",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=686",
+    "models": []
+  },
+  {
+    "id": "464",
+    "code": "SBI",
+    "title": "SBI系列滚珠直线导轨",
+    "group": "精密机械",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=464",
+    "models": []
+  },
+  {
+    "id": "465",
+    "code": "SBR",
+    "title": "SBR系列滚柱直线导轨",
+    "group": "精密机械",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=465",
+    "models": []
+  },
+  {
+    "id": "474",
+    "code": "SMN/SMW",
+    "title": "SMN/SMW系列微型直线导轨",
+    "group": "精密机械",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=474",
+    "models": []
+  },
+  {
+    "id": "340",
+    "code": "精密滚珠花键",
+    "title": "精密滚珠花键滚珠丝杠",
+    "group": "精密机械",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=340",
+    "models": []
+  },
+  {
+    "id": "339",
+    "code": "高负载驱动用",
+    "title": "高负载驱动用滚珠丝杠",
+    "group": "精密机械",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=339",
+    "models": []
+  },
+  {
+    "id": "449",
+    "code": "高速精密",
+    "title": "高速精密滚珠丝杠",
+    "group": "精密机械",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=449",
+    "models": []
+  },
+  {
+    "id": "332",
+    "code": "CL100",
+    "title": "CL100系列拉丝机电控柜",
+    "group": "运动控制系统",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=332",
+    "models": []
+  },
+  {
+    "id": "331",
+    "code": "ICS800",
+    "title": "ICS800系列切片机电控柜",
+    "group": "运动控制系统",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=331",
+    "models": []
+  },
+  {
+    "id": "353",
+    "code": "IMC30G-E",
+    "title": "IMC30G-E系列运动控制卡",
+    "group": "运动控制系统",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=353",
+    "models": []
+  },
+  {
+    "id": "549",
+    "code": "IMC60G-E",
+    "title": "IMC60G-E系列控制卡",
+    "group": "运动控制系统",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=549",
+    "models": []
+  },
+  {
+    "id": "992",
+    "code": "IO模块",
+    "title": "IO模块",
+    "group": "运动控制系统",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=992",
+    "models": []
+  },
+  {
+    "id": "197",
+    "code": "ITD500",
+    "title": "ITD500系列纺织专用变频器",
+    "group": "运动控制系统",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=197",
+    "models": []
+  },
+  {
+    "id": "333",
+    "code": "ITS620P",
+    "title": "ITS620P系列纺织专用伺服",
+    "group": "运动控制系统",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=333",
+    "models": []
+  },
+  {
+    "id": "335",
+    "code": "ITS620P",
+    "title": "ITS620P系列纺织专用双轴伺服",
+    "group": "运动控制系统",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=335",
+    "models": []
+  },
+  {
+    "id": "982",
+    "code": "MTC300",
+    "title": "MTC300系列数控系统",
+    "group": "运动控制系统",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=982",
+    "models": []
+  },
+  {
+    "id": "983",
+    "code": "MTC310",
+    "title": "MTC310系列数控系统",
+    "group": "运动控制系统",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=983",
+    "models": []
+  },
+  {
+    "id": "984",
+    "code": "MTC510",
+    "title": "MTC510系列数控系统",
+    "group": "运动控制系统",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=984",
+    "models": []
+  },
+  {
+    "id": "985",
+    "code": "MTC600",
+    "title": "MTC600系列数控系统",
+    "group": "运动控制系统",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=985",
+    "models": []
+  },
+  {
+    "id": "986",
+    "code": "MTC610",
+    "title": "MTC610系列数控系统",
+    "group": "运动控制系统",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=986",
+    "models": []
+  },
+  {
+    "id": "988",
+    "code": "MTD-EJ系列驱动",
+    "title": "MTD-EJ系列驱动",
+    "group": "运动控制系统",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=988",
+    "models": []
+  },
+  {
+    "id": "987",
+    "code": "MTD-E系列驱动",
+    "title": "MTD-E系列驱动",
+    "group": "运动控制系统",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=987",
+    "models": []
+  },
+  {
+    "id": "993",
+    "code": "MTK面板",
+    "title": "MTK面板",
+    "group": "运动控制系统",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=993",
+    "models": []
+  },
+  {
+    "id": "989",
+    "code": "MTM-ANM系列伺服电机",
+    "title": "MTM-ANM系列伺服电机",
+    "group": "运动控制系统",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=989",
+    "models": []
+  },
+  {
+    "id": "991",
+    "code": "MTM-S系列主轴电机",
+    "title": "MTM-S系列主轴电机",
+    "group": "运动控制系统",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=991",
+    "models": []
+  },
+  {
+    "id": "990",
+    "code": "MTMH系列伺服电机",
+    "title": "MTMH系列伺服电机",
+    "group": "运动控制系统",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=990",
+    "models": []
+  },
+  {
+    "id": "1001",
+    "code": "MTS4000-LP解决方案",
+    "title": "MTS4000中小功率激光平面切割解决方案",
+    "group": "运动控制系统",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=1001",
+    "models": []
+  },
+  {
+    "id": "996",
+    "code": "MTS8000-LP-G1方案",
+    "title": "激光平面切割高速机解决方案",
+    "group": "运动控制系统",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=996",
+    "models": []
+  },
+  {
+    "id": "329",
+    "code": "SC500",
+    "title": "SC500注塑机械手系统解决方案",
+    "group": "运动控制系统",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=329",
+    "models": []
+  },
+  {
+    "id": "428",
+    "code": "TAJ3",
+    "title": "TAJ3系列喷气织机电控系统",
+    "group": "运动控制系统",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=428",
+    "models": []
+  },
+  {
+    "id": "200",
+    "code": "TD340/TE340",
+    "title": "TD340/TE340系列粗纱机专用变频器",
+    "group": "运动控制系统",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=200",
+    "models": []
+  },
+  {
+    "id": "199",
+    "code": "TD510",
+    "title": "TD510系列防棉絮专机变频器",
+    "group": "运动控制系统",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=199",
+    "models": []
+  },
+  {
+    "id": "230",
+    "code": "TF100",
+    "title": "TF100系列倍捻机控制系统",
+    "group": "运动控制系统",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=230",
+    "models": []
+  },
+  {
+    "id": "330",
+    "code": "TF200",
+    "title": "TF200系列倍捻机电控柜",
+    "group": "运动控制系统",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=330",
+    "models": []
+  },
+  {
+    "id": "208",
+    "code": "TH100",
+    "title": "TH100系列单锭检测系统",
+    "group": "运动控制系统",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=208",
+    "models": []
+  },
+  {
+    "id": "203",
+    "code": "TW100",
+    "title": "TW100系列络筒并纱控制器",
+    "group": "运动控制系统",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=203",
+    "models": []
+  },
+  {
+    "id": "205",
+    "code": "TWJ3",
+    "title": "TWJ3系列喷水织机电控系统",
+    "group": "运动控制系统",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=205",
+    "models": []
+  },
+  {
+    "id": "994",
+    "code": "机床面板",
+    "title": "机床面板",
+    "group": "运动控制系统",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=994",
+    "models": []
+  },
+  {
+    "id": "595",
+    "code": "模板机电控系统",
+    "title": "TS200系列电控柜",
+    "group": "运动控制系统",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=595",
+    "models": []
+  },
+  {
+    "id": "995",
+    "code": "精雕机解决方案",
+    "title": "精雕机解决方案",
+    "group": "运动控制系统",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=995",
+    "models": []
+  },
+  {
+    "id": "1000",
+    "code": "高速钻铣加工中心解决方案",
+    "title": "钻铣加工中心解决方案",
+    "group": "运动控制系统",
+    "device": "",
+    "image": "",
+    "url": "https://www.inovance.com/portal/product/details?productId=1000",
+    "models": []
+  }
+]

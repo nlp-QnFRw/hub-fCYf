@@ -1,0 +1,659 @@
+{
+  "schema_version": 1,
+  "brand": "siemens",
+  "brand_cn": "西门子",
+  "created_at": "2026-12-24",
+  "updated_at": "2026-12-24",
+  "notes": "西门子竞品库基线。facts 为人工核对后的结构化字段；checks 为页面证据短语，抓取时逐条在官方页面正文中校验，缺失即标记需复核。",
+  "products": [
+    {
+      "id": "siemens_sinamics_v90",
+      "brand": "siemens",
+      "category": "servo",
+      "category_cn": "伺服驱动",
+      "series": "SINAMICS V90",
+      "product_name": "SINAMICS V90 伺服驱动系统（V90 + SIMOTICS S-1FL6）",
+      "positioning": "通用型伺服驱动系统，面向电子组装、印刷包装、物料搬运等标准运动控制；分 PN（PROFINET）与 PTI（脉冲）两个版本。",
+      "lifecycle": {
+        "status": "phase_out_announced",
+        "label": "PM400 停产公告",
+        "note": "西门子工业商城产品页显示 PM400，产品自 2025-10-01 起停产公告（以官方最新公告为准）；新项目应优先评估 S200 等后续系列。",
+        "source_url": "https://mall.industry.siemens.com/mall/en/kettanehjoown/Catalog/Product?mlfb=6SL3210-5FB10-8UA0&SiepCountryCode=OE",
+        "verified_at": "2026-12-24",
+        "verified_by": "browser"
+      },
+      "specs": {
+        "power_range": "0.05–7.0 kW（V90 伺服系统，含 1FL6 电机）",
+        "voltage": "1/3AC 200V：0.1–2kW；3AC 200V：1–2kW；3AC 400V：0.4–7kW",
+        "comms": "PN 版本：PROFINET（IO 设备，RT/IRT，循环时间 2ms 起）；PTI 版本：脉冲串输入 + Modbus/USS",
+        "overload": "300% 额定电流，每 10s 持续 300ms",
+        "safety": "端子 STO（SIL2）",
+        "brake": "集成制动电阻（200V 100W 除外）",
+        "encoder": "配合 1FL6 电机最高 21 位",
+        "software": "Startdrive / TIA Portal"
+      },
+      "highlights": [
+        "PN 版本可与 S7-1200/S7-1500 T-CPU 做 TIA 集成运动控制",
+        "集成制动电阻与 STO，接线简单",
+        "定位标准应用，性价比取向"
+      ],
+      "checks": [
+        "SIMOTICS S-1FL6",
+        "300%",
+        "SIL2",
+        "PROFINET",
+        "集成制动电阻"
+      ],
+      "sources": [
+        {
+          "url": "https://www.siemens.com/zh-cn/products/sinamics/v90/",
+          "title": "SINAMICS V90 | Siemens（中国官网产品页）",
+          "kind": "official_product_page",
+          "fetch": true,
+          "fetched_at": "2026-12-24 23:36:29",
+          "http_status": 200,
+          "content_hash": "783ef87c6aa9",
+          "chars": 1863,
+          "error": null
+        }
+      ],
+      "last_fetch": {
+        "at": "2026-12-24 23:36:29",
+        "sources_ok": 1,
+        "sources_fetched": 1,
+        "checks_total": 5,
+        "checks_missing": [],
+        "status": "ok"
+      },
+      "image": {
+        "url": "https://assets.new.siemens.com/siemens-disw-assets/public/6WrCerkMaDS81fDSitzcZ/en-US/bc4dcfbf-3cb5-4a5c-87b6-a66faaba9746%20-%20sinamics-v90-family-product-promo-640x480.png?auto=format,compress",
+        "path": "siemens/siemens_sinamics_v90.png",
+        "sha": "cfb090b7fcd7",
+        "bytes": 81117,
+        "content_type": "image/png",
+        "fetched_at": "2026-12-24 23:36:29"
+      },
+      "image_note": ""
+    },
+    {
+      "id": "siemens_sinamics_s200",
+      "brand": "siemens",
+      "category": "servo",
+      "category_cn": "伺服驱动",
+      "series": "SINAMICS S200",
+      "product_name": "SINAMICS S200 伺服驱动系统（含 S200 标准型 / S200 Basic）",
+      "positioning": "面向基本自动化的新一代标准伺服系统，替代 V90 定位；驱动器 + SIMOTICS S-1FL2 电机 + Motion Connect 电缆的整体方案。",
+      "lifecycle": {
+        "status": "active",
+        "label": "新系列",
+        "note": "官网列为在售系列，提供 S200 与 S200 Basic 两个档位。",
+        "source_url": "https://www.siemens.com/zh-cn/products/sinamics/s200/",
+        "verified_at": "2026-12-24",
+        "verified_by": "browser"
+      },
+      "specs": {
+        "power_range": "200–240V 1/3AC：0.1–1kW；380–480V 3AC：0.2–7kW",
+        "voltage": "1/3AC 200–240V；3AC 380–480V",
+        "comms": "PTI 或 PROFINET RT/IRT；电流环 62.5µs（PTI）/125µs（PN），速度环 125µs",
+        "overload": "最高 350%（0.75kW 及以下；其余最高 300%）",
+        "safety": "STO、SS1-t（SIL3/PL e，标准型）；Basic 型不具备",
+        "encoder": "17/21 位单圈绝对值；21+12 位多圈绝对值（标准型）",
+        "motor": "SIMOTICS S-1FL2 低/中/高惯量，额定转矩 0.16–33.4Nm",
+        "protection": "电机防护 IP65（轴高 20/30/40 为 IP54，可选 IP65）",
+        "software": "Startdrive / TIA Portal；Web 服务器"
+      },
+      "highlights": [
+        "350% 过载与 21 位编码器",
+        "STO/SS1-t 达到 SIL3/PL e",
+        "集成制动控制与制动电阻",
+        "支持 DriveSim 仿真与 TIA 生态"
+      ],
+      "checks": [
+        "SIMOTICS S-1FL2",
+        "350%",
+        "21 位",
+        "STO",
+        "0.1 kW",
+        "7 kW"
+      ],
+      "sources": [
+        {
+          "url": "https://www.siemens.com/zh-cn/products/sinamics/s200/",
+          "title": "SINAMICS S200 | Siemens（中国官网产品页）",
+          "kind": "official_product_page",
+          "fetch": true,
+          "fetched_at": "2026-12-24 23:36:29",
+          "http_status": 200,
+          "content_hash": "41c53077d8a5",
+          "chars": 1777,
+          "error": null
+        }
+      ],
+      "last_fetch": {
+        "at": "2026-12-24 23:36:29",
+        "sources_ok": 1,
+        "sources_fetched": 1,
+        "checks_total": 6,
+        "checks_missing": [],
+        "status": "ok"
+      },
+      "image": {
+        "url": "https://assets.new.siemens.com/siemens-disw-assets/public/3bcOrnjQNdCfm04jNSoe37/en-US/sinamics-s200-product-promo-640x480.jpg?auto=format,compress",
+        "path": "siemens/siemens_sinamics_s200.jpg",
+        "sha": "352fb72fd55e",
+        "bytes": 24638,
+        "content_type": "image/jpeg",
+        "fetched_at": "2026-12-24 23:36:29"
+      },
+      "image_note": ""
+    },
+    {
+      "id": "siemens_sinamics_g120c",
+      "brand": "siemens",
+      "category": "inverter",
+      "category_cn": "变频器",
+      "series": "SINAMICS G120C",
+      "product_name": "SINAMICS G120C 紧凑型变频器",
+      "positioning": "紧凑型通用变频器，面向机器制造商的输送、搅拌、泵、风机、压缩机等应用；强调高功率密度与调试克隆。",
+      "lifecycle": {
+        "status": "active",
+        "label": "在售",
+        "note": "官网列为在售产品，七种机架尺寸。",
+        "source_url": "https://www.siemens.com/zh-cn/products/sinamics/g120c/",
+        "verified_at": "2026-12-24",
+        "verified_by": "browser"
+      },
+      "specs": {
+        "power_range": "0.55–132 kW（七种机架尺寸）",
+        "voltage": "3AC 380–480V（官方样本）",
+        "control": "V/f（线性/平方/可编程/FCC/ECO）与无编码器矢量控制（SLVC）",
+        "comms": "PROFINET、EtherNet/IP、PROFIBUS、USS/Modbus RTU",
+        "safety": "集成 STO（安全扭矩关闭）",
+        "highlights": "并排安装不降额；BOP-2/IOP-2/SD 卡克隆；SINAMICS Smart Access 无线调试；TIA Portal 集成诊断"
+      },
+      "highlights": [
+        "集成 STO 省去外部安全组件",
+        "全功率段紧凑并排安装",
+        "总线覆盖 PROFINET/EtherNet/IP/PROFIBUS/Modbus RTU",
+        "TIA Portal 集成"
+      ],
+      "checks": [
+        "0.55",
+        "132 kW",
+        "PROFINET",
+        "EtherNet/IP",
+        "安全扭矩关闭"
+      ],
+      "sources": [
+        {
+          "url": "https://www.siemens.com/zh-cn/products/sinamics/g120c/",
+          "title": "SINAMICS G120C | Siemens（中国官网产品页）",
+          "kind": "official_product_page",
+          "fetch": true,
+          "fetched_at": "2026-12-24 23:36:29",
+          "http_status": 200,
+          "content_hash": "5c84e0b201e5",
+          "chars": 1004,
+          "error": null
+        }
+      ],
+      "last_fetch": {
+        "at": "2026-12-24 23:36:29",
+        "sources_ok": 1,
+        "sources_fetched": 1,
+        "checks_total": 5,
+        "checks_missing": [],
+        "status": "ok"
+      },
+      "image": {
+        "url": "https://assets.new.siemens.com/siemens-disw-assets/public/257xpKhbxxZTFhS92aj8DD/en-US/sinamics-g120c-product-promo-640x480.jpg?auto=format,compress",
+        "path": "siemens/siemens_sinamics_g120c.jpg",
+        "sha": "759b36e23aae",
+        "bytes": 20465,
+        "content_type": "image/jpeg",
+        "fetched_at": "2026-12-24 23:36:29"
+      },
+      "image_note": ""
+    },
+    {
+      "id": "siemens_sinamics_g120x",
+      "brand": "siemens",
+      "category": "inverter",
+      "category_cn": "变频器",
+      "series": "SINAMICS G120X",
+      "product_name": "SINAMICS G120X 基础设施变频器",
+      "positioning": "面向水/污水处理泵与风机、楼宇暖通空调（HVAC）的基础设施变频器，强调节能、旁路与泵控专用功能。",
+      "lifecycle": {
+        "status": "active",
+        "label": "在售",
+        "note": "官网列为在售基础设施系列。",
+        "source_url": "https://www.siemens.com/zh-cn/products/sinamics/g120x/",
+        "verified_at": "2026-12-24",
+        "verified_by": "browser"
+      },
+      "specs": {
+        "power_range": "0.75–630 kW（官方技术样本；产品页未列功率范围，按样本补）",
+        "voltage": "3AC 200–240V / 380–480V / 500–690V（样本）",
+        "comms": "PROFINET、EtherNet/IP、Modbus TCP（MultiFieldbus）；现场总线按选型配置",
+        "efficiency": "效率 >98%；ECO 模式；旁路功能；能量/流量计算",
+        "features": "集成直流电抗器（功率 ≤250kW）；多泵级联；管道填充；空化检测；保持运行模式；飞车重启（HVAC）",
+        "safety": "集成安全功能，样本/发布稿称 SIL3"
+      },
+      "highlights": [
+        "泵/风机/HVAC 专用功能集",
+        "≤250kW 集成直流电抗器降低谐波",
+        "ECO/旁路/多泵级联节能",
+        "IP20，可选 IP21"
+      ],
+      "checks": [
+        "水和废物处理",
+        "暖通空调",
+        "ECO",
+        "旁路",
+        "集成直流回路电抗器"
+      ],
+      "sources": [
+        {
+          "url": "https://www.siemens.com/zh-cn/products/sinamics/g120x/",
+          "title": "SINAMICS G120X 变频器 | Siemens（中国官网产品页）",
+          "kind": "official_product_page",
+          "fetch": true,
+          "fetched_at": "2026-12-24 23:36:29",
+          "http_status": 200,
+          "content_hash": "be7af7df8d8b",
+          "chars": 1480,
+          "error": null
+        },
+        {
+          "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:382de2c7-87dc-4382-af21-8b1847b95019/sinamics-g120x-technical-brochure.pdf",
+          "title": "SINAMICS G120X technical brochure（官方样本，功率范围来源）",
+          "kind": "official_brochure_pdf",
+          "fetch": false
+        }
+      ],
+      "last_fetch": {
+        "at": "2026-12-24 23:36:29",
+        "sources_ok": 1,
+        "sources_fetched": 1,
+        "checks_total": 5,
+        "checks_missing": [],
+        "status": "ok"
+      },
+      "image": {
+        "url": "https://assets.new.siemens.com/siemens-disw-assets/public/39QCUntQnmEs8jH0FflEga/en-US/sinamics-g120x-product-promo-640x480.jpg?auto=format,compress",
+        "path": "siemens/siemens_sinamics_g120x.jpg",
+        "sha": "9ade0cfa1afe",
+        "bytes": 17806,
+        "content_type": "image/jpeg",
+        "fetched_at": "2026-12-24 23:36:29"
+      },
+      "image_note": ""
+    },
+    {
+      "id": "siemens_sinamics_v20",
+      "brand": "siemens",
+      "category": "inverter",
+      "category_cn": "变频器",
+      "series": "SINAMICS V20",
+      "product_name": "SINAMICS V20 经济型变频器",
+      "positioning": "面向简单运动序列的经济型变频器，强调短调试时间、易用和节能，适合基础应用。",
+      "lifecycle": {
+        "status": "active",
+        "label": "在售",
+        "note": "官网列为在售入门系列。",
+        "source_url": "https://www.siemens.com/zh-cn/products/sinamics/v20/",
+        "verified_at": "2026-12-24",
+        "verified_by": "browser"
+      },
+      "specs": {
+        "power_range": "单相 230V：0.12–3kW；三相 400V：0.37–30kW",
+        "voltage": "1AC 200–240V；3AC 380–480V",
+        "overload": "15kW 及以下 HO：150% IH 持续 60s（300s 周期）；18.5kW 以上 LO：110% IL 60s，HO：150% IH 60s",
+        "comms": "USS、Modbus RTU",
+        "features": "U/f 与 u2/f ECO 模式、休眠模式、内置 PID、能量/水流监控、涂层电路板、-10~60°C",
+        "power_factor": "cos φ ≥0.95；λ 0.72"
+      },
+      "highlights": [
+        "价格/易用导向，调试快",
+        "内置 PID 与 ECO 节能",
+        "穿墙/壁挂/并排安装",
+        "移动面板与参数克隆"
+      ],
+      "checks": [
+        "0.12",
+        "30 kW",
+        "USS, Modbus RTU",
+        "150 %",
+        "ECO"
+      ],
+      "sources": [
+        {
+          "url": "https://www.siemens.com/zh-cn/products/sinamics/v20/",
+          "title": "SINAMICS V20 变频器 | 0.12–30 kW | Siemens（中国官网产品页）",
+          "kind": "official_product_page",
+          "fetch": true,
+          "fetched_at": "2026-12-24 23:36:29",
+          "http_status": 200,
+          "content_hash": "b6b3c4e9188c",
+          "chars": 1902,
+          "error": null
+        }
+      ],
+      "last_fetch": {
+        "at": "2026-12-24 23:36:29",
+        "sources_ok": 1,
+        "sources_fetched": 1,
+        "checks_total": 5,
+        "checks_missing": [],
+        "status": "ok"
+      },
+      "image": {
+        "url": "https://assets.new.siemens.com/siemens-disw-assets/public/1sgSLkxNiXihcdtY19UMBC/en-US/sinamics-v20-product-promo-640x480.jpg?auto=format,compress",
+        "path": "siemens/siemens_sinamics_v20.jpg",
+        "sha": "ba6cde76cf8d",
+        "bytes": 18171,
+        "content_type": "image/jpeg",
+        "fetched_at": "2026-12-24 23:36:29"
+      },
+      "image_note": ""
+    },
+    {
+      "id": "siemens_simatic_s7_1200",
+      "brand": "siemens",
+      "category": "plc",
+      "category_cn": "PLC / 控制器",
+      "series": "SIMATIC S7-1200 / S7-1200 G2",
+      "product_name": "SIMATIC S7-1200 系列小型 PLC（含新一代 S7-1200 G2）",
+      "positioning": "小型模块化 PLC，集成 PROFINET 与工艺功能；G2 为新一代产品，与上一代硬件不兼容，程序需迁移检查。",
+      "lifecycle": {
+        "status": "active",
+        "label": "在售（G2 新一代）",
+        "note": "官网列出了 S7-1200 G2；上一代 S7-1200 仍由官方参数门户维护。",
+        "source_url": "https://www.siemens.com/zh-cn/products/simatic/s7-1200-g2/",
+        "verified_at": "2026-12-24",
+        "verified_by": "browser"
+      },
+      "specs": {
+        "cpu": "上一代 CPU 1211C/1212C/1214C/1215C/1217C（含 F 安全型）；G2 为新一代",
+        "io": "本体数字量 I/O 6DI/4DO 起，集成 2AI（1211C）；可扩展信号板 SB、信号模块 SM、通信模块 CM",
+        "memory": "工作存储器 75–250KB（上一代标准型）；G2 内存与通信能力提升",
+        "motion": "开环脉冲轴最多 4 轴（100kHz）；闭环最多 8 轴（PROFIdrive/模拟量，固件 V4.1+）",
+        "comms": "集成 PROFINET（10/100Mb/s RJ45）；作为 IO 控制器最多 16 个 IO 设备；S7 通信/Modbus TCP/OPC UA（V4.4+）；串口可扩展",
+        "software": "TIA Portal / STEP 7 Basic；G2 支持 NFC 无线诊断"
+      },
+      "highlights": [
+        "TIA Portal 一体化组态",
+        "PROFINET 与 S7 生态",
+        "G2 增加 NFC 与更强通信/内存",
+        "故障安全型可选"
+      ],
+      "checks": [
+        "SIMATIC S7-1200 G2",
+        "NFC",
+        "故障保护",
+        "75kB",
+        "PROFINET IO 控制器",
+        "16 个 IO 设备",
+        "Modbus TCP"
+      ],
+      "sources": [
+        {
+          "url": "https://www.siemens.com/zh-cn/products/simatic/s7-1200-g2/",
+          "title": "SIMATIC S7-1200 G2 | Siemens（中国官网产品页）",
+          "kind": "official_product_page",
+          "fetch": true,
+          "fetched_at": "2026-12-24 23:36:29",
+          "http_status": 200,
+          "content_hash": "94ed1f8a5441",
+          "chars": 2622,
+          "error": null
+        },
+        {
+          "url": "https://ad.siemens.com.cn/Download/materialaggregation_871.html",
+          "title": "SIMATIC S7-1200 最新参数（西门子中国技术支持门户）",
+          "kind": "official_params_portal",
+          "fetch": true,
+          "fetched_at": "2026-12-24 23:36:29",
+          "http_status": 200,
+          "content_hash": "5c80bcc0668d",
+          "chars": 7034,
+          "error": null
+        }
+      ],
+      "last_fetch": {
+        "at": "2026-12-24 23:36:29",
+        "sources_ok": 2,
+        "sources_fetched": 2,
+        "checks_total": 7,
+        "checks_missing": [],
+        "status": "ok"
+      },
+      "image": {
+        "url": "https://assets.new.siemens.com/siemens-disw-assets/public/42h5cbYCoziOyw8EsAZnrP/en-US/simatc-s7-1200-g2-product-og-1200x630.jpg?auto=format%2Ccompress&w=1200&h=630&fit=crop&crop=faces%2Cedges&q=60",
+        "path": "siemens/siemens_simatic_s7_1200.jpg",
+        "sha": "9ef5bc74101d",
+        "bytes": 78628,
+        "content_type": "image/jpeg",
+        "fetched_at": "2026-12-24 23:36:29"
+      },
+      "image_note": ""
+    },
+    {
+      "id": "siemens_simatic_s7_200_smart",
+      "brand": "siemens",
+      "category": "plc",
+      "category_cn": "PLC / 控制器",
+      "series": "SIMATIC S7-200 SMART / G2",
+      "product_name": "SIMATIC S7-200 SMART 小型 PLC",
+      "positioning": "面向中国市场的经济型小型 PLC；官方称全新 S7-200 SMART G2，双网口、双信号板、16 个扩展模块、刀片式设计、迁移工具。",
+      "lifecycle": {
+        "status": "active",
+        "label": "在售",
+        "note": "官网列出 S7-200 SMART 与 S7-200 SMART G2。",
+        "source_url": "https://w2.siemens.com.cn/smart/Product/S7",
+        "verified_at": "2026-12-24",
+        "verified_by": "browser"
+      },
+      "specs": {
+        "cpu": "ST40/SR40/ST60/SR60 等（V3.0 参数）",
+        "io": "本体 24DI/16DO（ST40/SR40）或 36DI/24DO（ST60/SR60）",
+        "memory": "程序 80/100KB；数据 80/100KB；保持 40KB（V3.0）",
+        "high_speed": "8 路 200kHz 高速计数；DC 型 5 路 200kHz 高速脉冲输出",
+        "comms": "V3.0 双以太网口 + 1 路 RS485；PROFINET IO 控制器（最多 8 个 IO 设备）/智能设备；Modbus TCP、TCP/UDP、开放式以太网、Web 服务器",
+        "software": "STEP 7-Micro/WIN SMART；配 SMART LINE 面板",
+        "g2": "双网口、双信号板、16 个扩展模块、程序 120KB/数据 100KB、电子凸轮/同步"
+      },
+      "highlights": [
+        "为中国 OEM 定制的性价比 PLC",
+        "G2 扩展能力与刀片式设计",
+        "Micro/WIN SMART 迁移工具",
+        "PROFINET/S7-200 SMART 与 S200/V90 配套"
+      ],
+      "checks": [
+        "24输入/16输出",
+        "200 kHz",
+        "80KB",
+        "PROFINET",
+        "Modbus TCP",
+        "MicroWIN"
+      ],
+      "sources": [
+        {
+          "url": "https://ad.siemens.com.cn/Download/materialaggregation_3788.html",
+          "title": "SIMATIC S7-200 SMART V3.0 技术参数（西门子中国下载中心）",
+          "kind": "official_params_portal",
+          "fetch": true,
+          "fetched_at": "2026-12-24 23:36:29",
+          "http_status": 200,
+          "content_hash": "aba838e16331",
+          "chars": 4611,
+          "error": null
+        },
+        {
+          "url": "https://w2.siemens.com.cn/smart/Product/S7",
+          "title": "S7-200 SMART 产品页（西门子中国）",
+          "kind": "official_product_page",
+          "fetch": true,
+          "fetched_at": "2026-12-24 23:36:29",
+          "http_status": 200,
+          "content_hash": "978f500f4feb",
+          "chars": 1968,
+          "error": null
+        }
+      ],
+      "last_fetch": {
+        "at": "2026-12-24 23:36:29",
+        "sources_ok": 2,
+        "sources_fetched": 2,
+        "checks_total": 6,
+        "checks_missing": [],
+        "status": "ok"
+      },
+      "image": {
+        "url": "https://slc-di-cs-css-prod.oss-cn-beijing.aliyuncs.com/downloadcenterproduction/topicportal_page_floor_image/20265124118209797_S7-200%20SMART.png",
+        "path": "siemens/siemens_simatic_s7_200_smart.png",
+        "sha": "a51485c07c90",
+        "bytes": 198299,
+        "content_type": "image/png",
+        "fetched_at": "2026-12-24 23:36:29"
+      },
+      "image_note": ""
+    },
+    {
+      "id": "siemens_ktp700_basic",
+      "brand": "siemens",
+      "category": "hmi",
+      "category_cn": "人机界面",
+      "series": "SIMATIC HMI KTP700 Basic",
+      "product_name": "SIMATIC HMI KTP700 Basic（第二代精简面板，7 寸）",
+      "positioning": "按键+触摸的 7 寸精简面板，面向小型自动化的人机操作，WinCC Basic（TIA Portal）组态。",
+      "lifecycle": {
+        "status": "active",
+        "label": "在售",
+        "note": "西门子工业商城在售（PROFINET 版订货号 6AV2123-2GB03-0AX0）。",
+        "source_url": "https://mall.siemens.com.cn/pcweb/detailIndex/2100000926.html",
+        "verified_at": "2026-12-24",
+        "verified_by": "browser"
+      },
+      "specs": {
+        "display": "7 英寸 TFT 宽屏，800×480，65536 色，LED 背光（MTBF 20000h）",
+        "operation": "模拟电阻触摸 + 8 个功能键",
+        "memory": "用户数据 10MB；1 个 USB（≤16GB）；无 SD 卡槽",
+        "comms": "KTP700 Basic：PROFINET（支持 EtherNet/IP、Modbus TCP）；KTP700 Basic DP：PROFIBUS/MPI",
+        "protection": "前面板 IP65（后部 IP20）",
+        "power": "24V DC（19.2–28.8V），典型功耗 5.5W，额定电流 230mA",
+        "software": "WinCC Basic（TIA Portal V13 及以上）"
+      },
+      "highlights": [
+        "TIA Portal 统一组态",
+        "PROFINET 版支持 EtherNet/IP、Modbus TCP",
+        "10MB 用户内存，800×480 分辨率",
+        "前面板 IP65"
+      ],
+      "checks": [
+        "800 pixel",
+        "480 pixel",
+        "10 Mbyte",
+        "PROFINET",
+        "IP65"
+      ],
+      "sources": [
+        {
+          "url": "https://mall.industry.siemens.com/goos/catalog/Pages/mmpdata.ashx?lang=zh&MLFB1=6AV2123-2GB03-0AX0",
+          "title": "6AV2123-2GB03-0AX0 技术数据（西门子工业商城）",
+          "kind": "official_catalog_data",
+          "fetch": true,
+          "fetched_at": "2026-12-24 23:36:29",
+          "http_status": 200,
+          "content_hash": "dade51006d71",
+          "chars": 5472,
+          "error": null
+        }
+      ],
+      "last_fetch": {
+        "at": "2026-12-24 23:36:29",
+        "sources_ok": 1,
+        "sources_fetched": 1,
+        "checks_total": 5,
+        "checks_missing": [],
+        "status": "ok"
+      },
+      "image": null,
+      "image_note": "官方页面未找到可识别的产品图，或图片下载失败"
+    },
+    {
+      "id": "siemens_simatic_et200sp",
+      "brand": "siemens",
+      "category": "io",
+      "category_cn": "远程 I/O",
+      "series": "SIMATIC ET 200SP",
+      "product_name": "SIMATIC ET 200SP 分布式 I/O 系统",
+      "positioning": "面向紧凑控制柜的分布式 I/O 系统，支持 MultiFieldbus（PROFINET/EtherNet/IP/Modbus TCP），适合分散控制与热插拔维护。",
+      "lifecycle": {
+        "status": "active",
+        "label": "在售",
+        "note": "官网列为在售分布式 I/O 系统。",
+        "source_url": "https://www.siemens.com/zh-cn/products/simatic/et-200sp/",
+        "verified_at": "2026-12-24",
+        "verified_by": "browser"
+      },
+      "specs": {
+        "system_type": "分布式 I/O 系统（多现场总线）",
+        "comms": "PROFINET、EtherNet/IP、Modbus TCP",
+        "modules": "数字/模拟 I/O、故障安全 I/O、电机启动器、技术与通信模块；单 BaseUnit 16 通道（单线）/8 通道（三线带 AUX）",
+        "expansion": "标准型接口模块最多 32 模块、基本型最多 12 模块（官方样本）；支持多热插拔",
+        "size": "单模块高约 115mm，深度约 75mm（单线 16 通道配置）",
+        "safety": "安全模块符合 EN 61508（SIL3）",
+        "software": "TIA Portal 集成诊断"
+      },
+      "highlights": [
+        "MultiFieldbus 三协议",
+        "热插拔与模块级诊断",
+        "安全模块与 IO-Link 生态",
+        "TIA 集成"
+      ],
+      "checks": [
+        "Profinet",
+        "以太网/IP",
+        "Modbus TCP",
+        "故障安全",
+        "TIA Portal",
+        "DIN 导轨"
+      ],
+      "sources": [
+        {
+          "url": "https://www.siemens.com/zh-cn/products/simatic/et-200sp/",
+          "title": "SIMATIC ET 200SP | Siemens（中国官网产品页）",
+          "kind": "official_product_page",
+          "fetch": true,
+          "fetched_at": "2026-12-24 23:36:29",
+          "http_status": 200,
+          "content_hash": "c089ad6da256",
+          "chars": 1889,
+          "error": null
+        }
+      ],
+      "last_fetch": {
+        "at": "2026-12-24 23:36:29",
+        "sources_ok": 1,
+        "sources_fetched": 1,
+        "checks_total": 6,
+        "checks_missing": [],
+        "status": "ok"
+      },
+      "image": {
+        "url": "https://assets.new.siemens.com/siemens-disw-assets/public/6Y9Hf0C2mazh39lNzFckei/en-US/simatic-et-200sp-product-promo-640x480.jpg?auto=format,compress",
+        "path": "siemens/siemens_simatic_et200sp.jpg",
+        "sha": "24129ccf84b8",
+        "bytes": 33564,
+        "content_type": "image/jpeg",
+        "fetched_at": "2026-12-24 23:36:29"
+      },
+      "image_note": ""
+    }
+  ],
+  "meta": {
+    "last_fetch_at": "2026-12-24 23:36:29",
+    "last_brand": "siemens"
+  }
+}

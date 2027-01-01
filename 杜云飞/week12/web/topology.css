@@ -1,0 +1,66 @@
+body{height:100vh;min-height:0;overflow:hidden;background:white;color:#193756}
+.bar,.toolbar,nav{display:flex;align-items:center;gap:9px;padding:12px 20px;border-bottom:1px solid #dce4ec}
+.bar{background:#102b50;color:white}
+.bar a{color:#b6d9ff}
+.bar h1{font-size:18px;margin:0 auto 0 6px}
+button,select,input{padding:8px 11px;border:1px solid #d3deeb;border-radius:8px;background:white;color:#183757}
+button:hover{border-color:#3887dc;color:#1459ad}
+.bar button:not(.primary){background:#1e4169;color:white;border-color:#416086}
+.primary{background:#1369dc;color:white;border:0}
+.toolbar{padding-block:8px}
+.toolbar strong{margin-right:auto;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+main{display:flex;flex:1;min-height:0;position:relative}
+.board{flex:1;min-width:0;position:relative;background-color:#f5f8fc;background-image:radial-gradient(#cedbea 1px,transparent 1px);background-size:20px 20px}
+#viewport{position:absolute;top:0;bottom:38px;width:100%;overflow:auto}
+#paper,#canvas{position:relative;transform-origin:0 0}
+#paper{overflow:hidden}
+#wires{position:absolute;width:100%;height:100%;left:0;top:0}
+path{stroke:#4182bc;fill:none;stroke-width:2}
+path.chosen{stroke:#005ed6;stroke-width:3}
+path.hit{stroke:transparent;stroke-width:16}
+[data-edge]{cursor:pointer;font-size:13px;font-weight:600}
+.node{position:absolute;width:176px;height:94px;display:flex;align-items:center;border:1px solid #afc8e2;border-radius:12px;background:white;padding:8px;box-shadow:0 3px 9px #14345110;cursor:grab;touch-action:none;user-select:none}
+.node.active,.node:hover{border:2px solid #1466d5}
+.node img{width:45px;height:64px;object-fit:contain;margin-right:6px}
+.node div{min-width:0;flex:1}
+.node strong,.node small,.node em{display:block;line-height:1.5;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.node small{font-size:11px;color:#3c5874}
+.node em{font-style:normal;color:#08716e;font-size:12px}
+.node button{position:absolute;bottom:-13px;left:75px;border-radius:50%;height:26px;width:26px;font-size:18px;padding:0;background:#1466d5;color:white;cursor:crosshair;touch-action:none}
+#status{position:absolute;bottom:0;left:0;width:100%;background:#edf3fb;padding:10px 14px;color:#385778;font-size:12px}
+#empty{position:absolute;left:5%;top:32%;width:90%;text-align:center}
+#empty button{margin:4px}
+#panel{width:335px;display:flex;flex-direction:column;border-left:1px solid #d3dfeb;background:white}
+nav{padding:9px}
+nav button{flex:1;border:none}
+nav button.active{background:#e7f2ff;color:#145db5;font-weight:bold}
+#body{padding:15px;overflow:auto;flex:1}
+#body p,dialog p{line-height:1.65;font-size:13px;color:#50657b;overflow-wrap:anywhere}
+#body .warning,dialog .warning{color:#994d0a}
+#body input,#body select,dialog input{width:100%;margin:5px 0 10px}
+label{display:block;font-size:13px}
+.palette,.ports{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.palette button{padding:10px 6px;cursor:grab}
+.palette img{width:100%;height:53px;object-fit:contain}
+.palette strong,.palette small{display:block;overflow-wrap:anywhere;font-size:13px}
+.palette small{color:#5d7189;font-size:11px;margin-top:3px}
+.option{display:block;width:100%;text-align:left;margin:6px 0;line-height:1.7;overflow-wrap:anywhere}
+#remove{color:#a23b37;margin-left:6px}
+.preview{width:100%;object-fit:contain}
+#panel-toggle,#close-panel{display:none}
+#modal{width:92vw;max-width:585px;max-height:87vh;overflow:auto;position:fixed;top:0;bottom:0;margin:auto}
+#modal h2{font-size:19px}
+@media(max-width:820px){
+  #panel{position:absolute;right:0;top:0;height:100%;max-width:92vw;box-shadow:-10px 0 24px #15335a1a;display:none}
+  #panel.visible{display:flex}
+  #panel-toggle,#close-panel{display:block}
+  .bar,.toolbar{padding:7px;flex-wrap:wrap;gap:4px;font-size:12px}
+  .bar h1{display:none}
+  .bar select{margin-left:auto;max-width:102px}
+  .bar button,.bar select,.toolbar button{font-size:12px;padding:7px 5px}
+  .toolbar strong{width:100%;font-size:14px;padding:4px}
+  #viewport{bottom:60px}
+  #empty{top:18%}
+  #empty h2{font-size:19px}
+  .node button{transform:scale(1.25)}
+}
